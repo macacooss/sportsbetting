@@ -21,7 +21,7 @@ MAX_EV = 0.25          # +25% tope: valores superiores se descartan como posible
 MAX_RECOMENDADAS = 5   # 1 apuesta por partido, hasta 5 por deporte
 ODDS_REGIONS = "eu"    # Casas europeas (Pinnacle, Betfair, Unibet, 1xBet, etc.)
 ODDS_MARKETS = "h2h,spreads,totals"  # 3 mercados x 1 región = 3 créditos por liga activa
-VENTANA_DIAS = 2       # 1 = solo hoy; 2 = hoy + mañana (mismo coste de créditos por liga)
+VENTANA_HORAS=24       # 1 = solo hoy; 2 = hoy + mañana (mismo coste de créditos por liga)
 
 BASE_DIR = Path(__file__).resolve().parent
 DATOS_PATH = BASE_DIR / "datos.json"
@@ -61,6 +61,13 @@ def parse_iso_utc(fecha_iso: str) -> datetime | None:
 def fecha_madrid_str(fecha_iso: str) -> str:
     dt = parse_iso_utc(fecha_iso)
     return dt.astimezone(TZ_LOCAL).date().isoformat() if dt else ""
+
+def esta_en_rango_24h(fecha_iso: str, ahora_utc: datetime, horas: int = VENTANA_HORAS) -> bool:
+    dt = parse_iso_utc(fecha_iso)
+    if dt is None:
+        return False
+    dt_utc = dt.astimezone(timezone.utc)
+    return ahora_utc <= dt_utc <= (ahora_utc + timedelta(hours=horas))
 
 
 def fmt_odds_iso(dt_utc: datetime) -> str:
@@ -525,7 +532,7 @@ def analizar_spreads(ev: dict[str, Any], sport_key: str) -> dict[str, Any]:
     }
 
 
-def construir_partido_real(ev: dict[str, Any], info_liga: dict[str, Any], hoy_str: str) -> dict[str, Any]:
+def construir_partido_real(ev: dict[str, Any], info_liga: dict[str, Any], ahora_utc: datetime) -> dict[str, Any]:
     dep = info_liga["deporte"]
     sport_key = info_liga["sport_key"]
 
@@ -570,7 +577,7 @@ def construir_partido_real(ev: dict[str, Any], info_liga: dict[str, Any], hoy_st
         "visitante": ev["away_team"],
         "fecha_utc": ev["commence_time"],
         "fecha_madrid": f_mad,
-        "es_hoy": f_mad == hoy_str,
+        "es_hoy": esta_en_rango_24h(ev["commence_time"], ahora_utc),
         "estadisticas_resumen": stats_resumen,
         "jugadores": [],
         "mejor_apuesta": mejor,
@@ -579,16 +586,14 @@ def construir_partido_real(ev: dict[str, Any], info_liga: dict[str, Any], hoy_st
     }
 
 
-def obtener_desde_the_odds_api(hoy_date: Any, hoy_str: str, sports_pendientes: set[str]) -> tuple[dict[str, list[dict[str, Any]]], dict[str, Any], list[dict[str, Any]]]:
+def obtener_desde_the_odds_api(ahora_utc: datetime, sports_pendientes: set[str]) -> tuple[dict[str, list[dict[str, Any]]], dict[str, Any], list[dict[str, Any]]]:
     por_deporte: dict[str, list[dict[str, Any]]] = {"futbol": [], "americano": [], "balonmano": []}
     resultados_finales: dict[str, Any] = {}
     notas_fuente: list[str] = []
 
     ligas, resumen_ligas = descubrir_ligas_activas()
-    start_local = datetime.combine(hoy_date, time(0, 0, 0), tzinfo=TZ_LOCAL)
-    end_local = datetime.combine(hoy_date + timedelta(days=VENTANA_DIAS - 1), time(23, 59, 59), tzinfo=TZ_LOCAL)
-    ts_from = fmt_odds_iso(start_local)
-    ts_to = fmt_odds_iso(end_local)
+    ts_from = fmt_odds_iso(ahora_utc)
+    ts_to = fmt_odds_iso(ahora_utc + timedelta(hours=VENTANA_HORAS))
 
     total_ev = 0
     for info in ligas:
@@ -610,7 +615,7 @@ def obtener_desde_the_odds_api(hoy_date: Any, hoy_str: str, sports_pendientes: s
         eventos = resp.json()
         total_ev += len(eventos)
         for ev in eventos:
-            por_deporte[info["deporte"]].append(construir_partido_real(ev, info, hoy_str))
+            por_deporte[info["deporte"]].append(construir_partido_real(ev, info, ahora_utc))
 
     # Solo consultar /scores/ para ligas que tengan apuestas Pendientes en historial.json
     for sk in sorted(sports_pendientes):
@@ -636,7 +641,7 @@ def obtener_desde_the_odds_api(hoy_date: Any, hoy_str: str, sports_pendientes: s
                 resultados_finales[ev["id"]] = {"local": sc_h, "visitante": sc_a, "fuente_url": ""}
 
     rem_txt = f" | Créditos restantes: {cuota_api['remaining']}" if cuota_api["remaining"] is not None else ""
-    nota = f"Ligas activas detectadas: {resumen_ligas}. Partidos cargados (hoy+{VENTANA_DIAS-1}d): {total_ev}{rem_txt}."
+    nota = f"Ligas activas detectadas: {resumen_ligas}. Partidos cargados (próximas {VENTANA_HORAS}h): {total_ev}{rem_txt}."
     if notas_fuente:
         nota += " Avisos: " + "; ".join(notas_fuente)
 
@@ -870,7 +875,7 @@ def main() -> None:
     }
 
     try:
-        por_deporte, resultados_finales, fuentes = obtener_desde_the_odds_api(hoy_date, hoy_str, sports_pendientes)
+        por_deporte, resultados_finales, fuentes = obtener_desde_the_odds_api(ahora_utc, sports_pendientes)
     except Exception as exc:
         # Mensaje seguro sin volcar URLs ni apiKey
         msg = str(exc) if isinstance(exc, RuntimeError) else "Error de red al conectar con The Odds API."
@@ -894,8 +899,8 @@ def main() -> None:
         nombre = SPORT_KEY_TO_NAME[key]
         partidos = por_deporte[key]
         partidos_hoy = [p for p in partidos if p["es_hoy"]]
-        recs_hoy, dist_hoy = extraer_top_recomendadas(partidos_hoy, "hoy")
-        recs_todos, dist_todos = extraer_top_recomendadas(partidos, "hoy + mañana")
+        recs_hoy, dist_hoy = extraer_top_recomendadas(partidos_hoy, "próximas 24h")
+        recs_todos, dist_todos = extraer_top_recomendadas(partidos, "próximas 24h")
         recs_para_historial[nombre] = recs_hoy
 
         bloque_deportes[key] = {
