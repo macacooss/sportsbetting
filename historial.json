@@ -1,0 +1,11 @@
+{
+  "ultima_actualizacion": "pendiente",
+  "modo_demo": true,
+  "resumen": {
+    "futbol": { "acertadas": 0, "falladas": 0, "nulas": 0, "pendientes": 0, "sin_verificar": 0, "tasa_acierto_pct": null, "unidades_netas": 0, "roi_pct": null },
+    "americano": { "acertadas": 0, "falladas": 0, "nulas": 0, "pendientes": 0, "sin_verificar": 0, "tasa_acierto_pct": null, "unidades_netas": 0, "roi_pct": null },
+    "balonmano": { "acertadas": 0, "falladas": 0, "nulas": 0, "pendientes": 0, "sin_verificar": 0, "tasa_acierto_pct": null, "unidades_netas": 0, "roi_pct": null },
+    "total": { "acertadas": 0, "falladas": 0, "nulas": 0, "pendientes": 0, "sin_verificar": 0, "tasa_acierto_pct": null, "unidades_netas": 0, "roi_pct": null }
+  },
+  "registros": []
+}
