@@ -1,0 +1,15 @@
+{
+  "ultima_actualizacion": "pendiente",
+  "modo_demo": true,
+  "config": {
+    "min_ev_pct": 2.0,
+    "max_ev_pct": 25.0,
+    "max_recomendadas": 5
+  },
+  "fuentes": [],
+  "deportes": {
+    "futbol": { "nombre": "Fútbol", "imagen": "img/futbol.jpg", "recomendadas": [], "partidos": [] },
+    "americano": { "nombre": "Fútbol americano", "imagen": "img/nfl.jpg", "recomendadas": [], "partidos": [] },
+    "balonmano": { "nombre": "Balonmano", "imagen": "img/balonmano.jpg", "recomendadas": [], "partidos": [] }
+  }
+}
