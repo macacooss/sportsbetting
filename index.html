@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SportsBetting — Estadística, Probabilidad y Cuotas +EV</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">SB</span>
+        <div>
+          <h1>SportsBetting</h1>
+          <p class="subtitle">Análisis estadístico, probabilidad real y valor esperado (+EV)</p>
+        </div>
+      </div>
+      <div class="status-box">
+        <span id="demo-badge" class="badge badge-warn hidden">Modo demo</span>
+        <span id="last-updated" class="muted">Cargando datos...</span>
+      </div>
+    </div>
+
+    <nav class="tabs" role="tablist" aria-label="Secciones principales">
+      <button class="tab active" data-tab="fuentes" role="tab" aria-selected="true">Fuentes</button>
+      <button class="tab" data-tab="futbol" role="tab" aria-selected="false">Fútbol</button>
+      <button class="tab" data-tab="americano" role="tab" aria-selected="false">Fútbol americano</button>
+      <button class="tab" data-tab="balonmano" role="tab" aria-selected="false">Balonmano</button>
+      <button class="tab" data-tab="resultados" role="tab" aria-selected="false">Resultados</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="panel-fuentes" class="tab-panel active"></section>
+    <section id="panel-futbol" class="tab-panel"></section>
+    <section id="panel-americano" class="tab-panel"></section>
+    <section id="panel-balonmano" class="tab-panel"></section>
+    <section id="panel-resultados" class="tab-panel"></section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      SportsBetting ofrece estimaciones estadísticas orientativas basadas en modelos simplificados; no garantiza resultados.
+      Comprueba siempre cuotas, alineaciones y reglas de liquidación (tarjetas, córners y jugadores) en tu casa de apuestas.
+    </p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
