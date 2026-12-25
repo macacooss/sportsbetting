@@ -1,15 +1,1744 @@
 {
-  "ultima_actualizacion": "pendiente",
+  "ultima_actualizacion": "2026-12-25T22:04:05.638425+00:00",
   "modo_demo": true,
   "config": {
     "min_ev_pct": 2.0,
     "max_ev_pct": 25.0,
     "max_recomendadas": 5
   },
-  "fuentes": [],
+  "fuentes": [
+    {
+      "nombre": "The Odds API",
+      "tipo": "Cuotas",
+      "cobertura": "Fútbol, NFL, NCAAF y Bundesliga balonmano",
+      "estado": "Por conectar",
+      "variable_entorno": "ODDS_API_KEY",
+      "nota": "Consulta su documentación oficial para ligas y mercados activos."
+    },
+    {
+      "nombre": "API-Sports",
+      "tipo": "Estadísticas",
+      "cobertura": "Fútbol y Fútbol americano",
+      "estado": "Por conectar",
+      "variable_entorno": "API_SPORTS_KEY",
+      "nota": "Verifica si tu plan cubre córners, tarjetas y stats individuales."
+    },
+    {
+      "nombre": "CollegeFootballData",
+      "tipo": "Estadísticas",
+      "cobertura": "NCAA (NCAAF)",
+      "estado": "Por conectar",
+      "variable_entorno": "CFBD_API_KEY",
+      "nota": "Estadísticas avanzadas del fútbol americano universitario."
+    },
+    {
+      "nombre": "Highlightly",
+      "tipo": "Estadísticas",
+      "cobertura": "EHF Champions League, Bundesliga y Liga Asobal",
+      "estado": "Por conectar",
+      "variable_entorno": "HIGHLIGHTLY_API_KEY",
+      "nota": "Cobertura prevista para las tres competiciones de balonmano."
+    }
+  ],
   "deportes": {
-    "futbol": { "nombre": "Fútbol", "imagen": "img/futbol.jpg", "recomendadas": [], "partidos": [] },
-    "americano": { "nombre": "Fútbol americano", "imagen": "img/nfl.jpg", "recomendadas": [], "partidos": [] },
-    "balonmano": { "nombre": "Balonmano", "imagen": "img/balonmano.jpg", "recomendadas": [], "partidos": [] }
+    "futbol": {
+      "nombre": "Fútbol",
+      "imagen": "img/futbol.jpg",
+      "recomendadas": [
+        {
+          "partido_id": "demo-fut-1",
+          "liga": "LaLiga",
+          "destacada": true,
+          "local": "Real Madrid",
+          "visitante": "FC Barcelona",
+          "fecha_utc": "2026-12-27T20:00:00Z",
+          "mercado": "Ambos marcan",
+          "seleccion": "Sí",
+          "cuota": 1.68,
+          "prob_estimada": 0.6451,
+          "prob_implicita": 0.5952,
+          "ev": 0.0837,
+          "cuota_minima": 1.55,
+          "motivo": "Mayor +EV válido (+8.4% frente a +7.8% en Cantidad de tarjetas (amarillas y rojas): Más de 4.5), con 64.5% de prob. estimada.",
+          "fuente_url": ""
+        },
+        {
+          "partido_id": "demo-fut-4",
+          "liga": "Europa League",
+          "destacada": false,
+          "local": "Sevilla",
+          "visitante": "Roma",
+          "fecha_utc": "2026-12-30T19:00:00Z",
+          "mercado": "Más/menos de 2,5 goles",
+          "seleccion": "Menos de 2,5",
+          "cuota": 2.08,
+          "prob_estimada": 0.5184,
+          "prob_implicita": 0.4808,
+          "ev": 0.0783,
+          "cuota_minima": 1.93,
+          "motivo": "Única opción con valor positivo en rango (+7.8% EV y 51.8% de prob. estimada).",
+          "fuente_url": ""
+        },
+        {
+          "partido_id": "demo-fut-2",
+          "liga": "Champions League",
+          "destacada": true,
+          "local": "Bayern Munich",
+          "visitante": "Arsenal",
+          "fecha_utc": "2026-12-29T20:00:00Z",
+          "mercado": "Más/menos de 2,5 goles",
+          "seleccion": "Más de 2,5",
+          "cuota": 1.7,
+          "prob_estimada": 0.6304,
+          "prob_implicita": 0.5882,
+          "ev": 0.0717,
+          "cuota_minima": 1.59,
+          "motivo": "Mayor +EV válido (+7.2% frente a +6.1% en Ambos marcan: Sí), con 63.0% de prob. estimada.",
+          "fuente_url": ""
+        },
+        {
+          "partido_id": "demo-fut-3",
+          "liga": "Premier League",
+          "destacada": false,
+          "local": "Newcastle",
+          "visitante": "Man City",
+          "fecha_utc": "2026-12-28T16:30:00Z",
+          "mercado": "Ganador del partido",
+          "seleccion": "Man City",
+          "cuota": 2.28,
+          "prob_estimada": 0.4676,
+          "prob_implicita": 0.4386,
+          "ev": 0.0661,
+          "cuota_minima": 2.14,
+          "motivo": "Única opción con valor positivo en rango (+6.6% EV y 46.8% de prob. estimada).",
+          "fuente_url": ""
+        }
+      ],
+      "partidos": [
+        {
+          "id": "demo-fut-1",
+          "liga": "LaLiga",
+          "destacada": true,
+          "local": "Real Madrid",
+          "visitante": "FC Barcelona",
+          "fecha_utc": "2026-12-27T20:00:00Z",
+          "estadisticas_resumen": [
+            {
+              "label": "Goles esperados",
+              "local": "1.85",
+              "visitante": "1.45"
+            },
+            {
+              "label": "Córners esperados (total)",
+              "local": "10.5",
+              "visitante": "—"
+            },
+            {
+              "label": "Tarjetas esperadas (total)",
+              "local": "5.4",
+              "visitante": "—"
+            }
+          ],
+          "jugadores": [],
+          "mejor_apuesta": {
+            "estado": "Recomendada",
+            "mercado": "Ambos marcan",
+            "seleccion": "Sí",
+            "cuota": 1.68,
+            "prob_estimada": 0.6451,
+            "prob_implicita": 0.5952,
+            "ev": 0.0837,
+            "cuota_minima": 1.55,
+            "motivo": "Mayor +EV válido (+8.4% frente a +7.8% en Cantidad de tarjetas (amarillas y rojas): Más de 4.5), con 64.5% de prob. estimada."
+          },
+          "mercados": [
+            {
+              "nombre": "Ganador del partido",
+              "estado": "OK",
+              "nota": "Poisson por equipo (1.85 vs 1.45 goles esperados).",
+              "opciones": [
+                {
+                  "seleccion": "Real Madrid",
+                  "prob_estimada": 0.4709,
+                  "prob_push": 0.0,
+                  "cuota": 2.22,
+                  "prob_implicita": 0.4505,
+                  "ev": 0.0455,
+                  "cuota_minima": 2.12,
+                  "etiqueta": "Recomendada"
+                },
+                {
+                  "seleccion": "Empate",
+                  "prob_estimada": 0.2256,
+                  "prob_push": 0.0,
+                  "cuota": 3.55,
+                  "prob_implicita": 0.2817,
+                  "ev": -0.1989,
+                  "cuota_minima": 4.43,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "FC Barcelona",
+                  "prob_estimada": 0.3034,
+                  "prob_push": 0.0,
+                  "cuota": 3.3,
+                  "prob_implicita": 0.303,
+                  "ev": 0.0012,
+                  "cuota_minima": 3.3,
+                  "etiqueta": "Valor bajo"
+                }
+              ]
+            },
+            {
+              "nombre": "Ambos marcan",
+              "estado": "OK",
+              "nota": "Probabilidad independiente de anotar de cada equipo.",
+              "opciones": [
+                {
+                  "seleccion": "Sí",
+                  "prob_estimada": 0.6451,
+                  "prob_push": 0.0,
+                  "cuota": 1.68,
+                  "prob_implicita": 0.5952,
+                  "ev": 0.0837,
+                  "cuota_minima": 1.55,
+                  "etiqueta": "Recomendada"
+                },
+                {
+                  "seleccion": "No",
+                  "prob_estimada": 0.3549,
+                  "prob_push": 0.0,
+                  "cuota": 2.2,
+                  "prob_implicita": 0.4545,
+                  "ev": -0.2192,
+                  "cuota_minima": 2.82,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Más/menos de 2,5 goles",
+              "estado": "OK",
+              "nota": "Total esperado del partido: 3.30 goles.",
+              "opciones": [
+                {
+                  "seleccion": "Más de 2,5",
+                  "prob_estimada": 0.6406,
+                  "prob_push": 0.0,
+                  "cuota": 1.65,
+                  "prob_implicita": 0.6061,
+                  "ev": 0.0569,
+                  "cuota_minima": 1.56,
+                  "etiqueta": "Recomendada"
+                },
+                {
+                  "seleccion": "Menos de 2,5",
+                  "prob_estimada": 0.3594,
+                  "prob_push": 0.0,
+                  "cuota": 2.25,
+                  "prob_implicita": 0.4444,
+                  "ev": -0.1913,
+                  "cuota_minima": 2.78,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Cantidad de córners",
+              "estado": "OK",
+              "nota": "Media esperada: 10.5 córners.",
+              "opciones": [
+                {
+                  "seleccion": "Más de 9.5",
+                  "prob_estimada": 0.6029,
+                  "prob_push": 0.0,
+                  "cuota": 1.75,
+                  "prob_implicita": 0.5714,
+                  "ev": 0.055,
+                  "cuota_minima": 1.66,
+                  "etiqueta": "Recomendada"
+                },
+                {
+                  "seleccion": "Menos de 9.5",
+                  "prob_estimada": 0.3971,
+                  "prob_push": 0.0,
+                  "cuota": 2.0,
+                  "prob_implicita": 0.5,
+                  "ev": -0.2057,
+                  "cuota_minima": 2.52,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Cantidad de tarjetas (amarillas y rojas)",
+              "estado": "OK",
+              "nota": "Media esperada: 5.4. Cuenta 1 por amarilla y 1 por roja.",
+              "opciones": [
+                {
+                  "seleccion": "Más de 4.5",
+                  "prob_estimada": 0.6267,
+                  "prob_push": 0.0,
+                  "cuota": 1.72,
+                  "prob_implicita": 0.5814,
+                  "ev": 0.0779,
+                  "cuota_minima": 1.6,
+                  "etiqueta": "Recomendada"
+                },
+                {
+                  "seleccion": "Menos de 4.5",
+                  "prob_estimada": 0.3733,
+                  "prob_push": 0.0,
+                  "cuota": 2.05,
+                  "prob_implicita": 0.4878,
+                  "ev": -0.2347,
+                  "cuota_minima": 2.68,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            }
+          ],
+          "fuente_url": ""
+        },
+        {
+          "id": "demo-fut-2",
+          "liga": "Champions League",
+          "destacada": true,
+          "local": "Bayern Munich",
+          "visitante": "Arsenal",
+          "fecha_utc": "2026-12-29T20:00:00Z",
+          "estadisticas_resumen": [
+            {
+              "label": "Goles esperados",
+              "local": "2.00",
+              "visitante": "1.25"
+            },
+            {
+              "label": "Córners esperados (total)",
+              "local": "Sin datos",
+              "visitante": "—"
+            },
+            {
+              "label": "Tarjetas esperadas (total)",
+              "local": "Sin datos",
+              "visitante": "—"
+            }
+          ],
+          "jugadores": [],
+          "mejor_apuesta": {
+            "estado": "Recomendada",
+            "mercado": "Más/menos de 2,5 goles",
+            "seleccion": "Más de 2,5",
+            "cuota": 1.7,
+            "prob_estimada": 0.6304,
+            "prob_implicita": 0.5882,
+            "ev": 0.0717,
+            "cuota_minima": 1.59,
+            "motivo": "Mayor +EV válido (+7.2% frente a +6.1% en Ambos marcan: Sí), con 63.0% de prob. estimada."
+          },
+          "mercados": [
+            {
+              "nombre": "Ganador del partido",
+              "estado": "OK",
+              "nota": "Poisson por equipo (2.00 vs 1.25 goles esperados).",
+              "opciones": [
+                {
+                  "seleccion": "Bayern Munich",
+                  "prob_estimada": 0.5478,
+                  "prob_push": 0.0,
+                  "cuota": 1.92,
+                  "prob_implicita": 0.5208,
+                  "ev": 0.0518,
+                  "cuota_minima": 1.83,
+                  "etiqueta": "Recomendada"
+                },
+                {
+                  "seleccion": "Empate",
+                  "prob_estimada": 0.216,
+                  "prob_push": 0.0,
+                  "cuota": 3.6,
+                  "prob_implicita": 0.2778,
+                  "ev": -0.2223,
+                  "cuota_minima": 4.63,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "Arsenal",
+                  "prob_estimada": 0.2362,
+                  "prob_push": 0.0,
+                  "cuota": 3.9,
+                  "prob_implicita": 0.2564,
+                  "ev": -0.079,
+                  "cuota_minima": 4.23,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Ambos marcan",
+              "estado": "OK",
+              "nota": "Probabilidad independiente de anotar de cada equipo.",
+              "opciones": [
+                {
+                  "seleccion": "Sí",
+                  "prob_estimada": 0.6169,
+                  "prob_push": 0.0,
+                  "cuota": 1.72,
+                  "prob_implicita": 0.5814,
+                  "ev": 0.0611,
+                  "cuota_minima": 1.62,
+                  "etiqueta": "Recomendada"
+                },
+                {
+                  "seleccion": "No",
+                  "prob_estimada": 0.3831,
+                  "prob_push": 0.0,
+                  "cuota": 2.15,
+                  "prob_implicita": 0.4651,
+                  "ev": -0.1764,
+                  "cuota_minima": 2.61,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Más/menos de 2,5 goles",
+              "estado": "OK",
+              "nota": "Total esperado del partido: 3.25 goles.",
+              "opciones": [
+                {
+                  "seleccion": "Más de 2,5",
+                  "prob_estimada": 0.6304,
+                  "prob_push": 0.0,
+                  "cuota": 1.7,
+                  "prob_implicita": 0.5882,
+                  "ev": 0.0717,
+                  "cuota_minima": 1.59,
+                  "etiqueta": "Recomendada"
+                },
+                {
+                  "seleccion": "Menos de 2,5",
+                  "prob_estimada": 0.3696,
+                  "prob_push": 0.0,
+                  "cuota": 2.15,
+                  "prob_implicita": 0.4651,
+                  "ev": -0.2054,
+                  "cuota_minima": 2.71,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Cantidad de córners",
+              "estado": "Sin datos",
+              "nota": "Requiere media y línea de córners.",
+              "opciones": []
+            },
+            {
+              "nombre": "Cantidad de tarjetas (amarillas y rojas)",
+              "estado": "Sin datos",
+              "nota": "Requiere media y línea de tarjetas.",
+              "opciones": []
+            }
+          ],
+          "fuente_url": ""
+        },
+        {
+          "id": "demo-fut-3",
+          "liga": "Premier League",
+          "destacada": false,
+          "local": "Newcastle",
+          "visitante": "Man City",
+          "fecha_utc": "2026-12-28T16:30:00Z",
+          "estadisticas_resumen": [
+            {
+              "label": "Goles esperados",
+              "local": "1.25",
+              "visitante": "1.65"
+            },
+            {
+              "label": "Córners esperados (total)",
+              "local": "Sin datos",
+              "visitante": "—"
+            },
+            {
+              "label": "Tarjetas esperadas (total)",
+              "local": "Sin datos",
+              "visitante": "—"
+            }
+          ],
+          "jugadores": [],
+          "mejor_apuesta": {
+            "estado": "Recomendada",
+            "mercado": "Ganador del partido",
+            "seleccion": "Man City",
+            "cuota": 2.28,
+            "prob_estimada": 0.4676,
+            "prob_implicita": 0.4386,
+            "ev": 0.0661,
+            "cuota_minima": 2.14,
+            "motivo": "Única opción con valor positivo en rango (+6.6% EV y 46.8% de prob. estimada)."
+          },
+          "mercados": [
+            {
+              "nombre": "Ganador del partido",
+              "estado": "OK",
+              "nota": "Poisson por equipo (1.25 vs 1.65 goles esperados).",
+              "opciones": [
+                {
+                  "seleccion": "Newcastle",
+                  "prob_estimada": 0.2901,
+                  "prob_push": 0.0,
+                  "cuota": 3.45,
+                  "prob_implicita": 0.2899,
+                  "ev": 0.0009,
+                  "cuota_minima": 3.45,
+                  "etiqueta": "Valor bajo"
+                },
+                {
+                  "seleccion": "Empate",
+                  "prob_estimada": 0.2423,
+                  "prob_push": 0.0,
+                  "cuota": 3.45,
+                  "prob_implicita": 0.2899,
+                  "ev": -0.164,
+                  "cuota_minima": 4.13,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "Man City",
+                  "prob_estimada": 0.4676,
+                  "prob_push": 0.0,
+                  "cuota": 2.28,
+                  "prob_implicita": 0.4386,
+                  "ev": 0.0661,
+                  "cuota_minima": 2.14,
+                  "etiqueta": "Recomendada"
+                }
+              ]
+            },
+            {
+              "nombre": "Ambos marcan",
+              "estado": "OK",
+              "nota": "Probabilidad independiente de anotar de cada equipo.",
+              "opciones": [
+                {
+                  "seleccion": "Sí",
+                  "prob_estimada": 0.5765,
+                  "prob_push": 0.0,
+                  "cuota": 1.68,
+                  "prob_implicita": 0.5952,
+                  "ev": -0.0315,
+                  "cuota_minima": 1.73,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "No",
+                  "prob_estimada": 0.4235,
+                  "prob_push": 0.0,
+                  "cuota": 2.18,
+                  "prob_implicita": 0.4587,
+                  "ev": -0.0767,
+                  "cuota_minima": 2.36,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Más/menos de 2,5 goles",
+              "estado": "OK",
+              "nota": "Total esperado del partido: 2.90 goles.",
+              "opciones": [
+                {
+                  "seleccion": "Más de 2,5",
+                  "prob_estimada": 0.554,
+                  "prob_push": 0.0,
+                  "cuota": 1.76,
+                  "prob_implicita": 0.5682,
+                  "ev": -0.0249,
+                  "cuota_minima": 1.8,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "Menos de 2,5",
+                  "prob_estimada": 0.446,
+                  "prob_push": 0.0,
+                  "cuota": 2.05,
+                  "prob_implicita": 0.4878,
+                  "ev": -0.0858,
+                  "cuota_minima": 2.24,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Cantidad de córners",
+              "estado": "Sin datos",
+              "nota": "Requiere media y línea de córners.",
+              "opciones": []
+            },
+            {
+              "nombre": "Cantidad de tarjetas (amarillas y rojas)",
+              "estado": "Sin datos",
+              "nota": "Requiere media y línea de tarjetas.",
+              "opciones": []
+            }
+          ],
+          "fuente_url": ""
+        },
+        {
+          "id": "demo-fut-4",
+          "liga": "Europa League",
+          "destacada": false,
+          "local": "Sevilla",
+          "visitante": "Roma",
+          "fecha_utc": "2026-12-30T19:00:00Z",
+          "estadisticas_resumen": [
+            {
+              "label": "Goles esperados",
+              "local": "1.35",
+              "visitante": "1.25"
+            },
+            {
+              "label": "Córners esperados (total)",
+              "local": "Sin datos",
+              "visitante": "—"
+            },
+            {
+              "label": "Tarjetas esperadas (total)",
+              "local": "Sin datos",
+              "visitante": "—"
+            }
+          ],
+          "jugadores": [],
+          "mejor_apuesta": {
+            "estado": "Recomendada",
+            "mercado": "Más/menos de 2,5 goles",
+            "seleccion": "Menos de 2,5",
+            "cuota": 2.08,
+            "prob_estimada": 0.5184,
+            "prob_implicita": 0.4808,
+            "ev": 0.0783,
+            "cuota_minima": 1.93,
+            "motivo": "Única opción con valor positivo en rango (+7.8% EV y 51.8% de prob. estimada)."
+          },
+          "mercados": [
+            {
+              "nombre": "Ganador del partido",
+              "estado": "OK",
+              "nota": "Poisson por equipo (1.35 vs 1.25 goles esperados).",
+              "opciones": [
+                {
+                  "seleccion": "Sevilla",
+                  "prob_estimada": 0.3917,
+                  "prob_push": 0.0,
+                  "cuota": 2.55,
+                  "prob_implicita": 0.3922,
+                  "ev": -0.0013,
+                  "cuota_minima": 2.55,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "Empate",
+                  "prob_estimada": 0.2635,
+                  "prob_push": 0.0,
+                  "cuota": 3.15,
+                  "prob_implicita": 0.3175,
+                  "ev": -0.1699,
+                  "cuota_minima": 3.79,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "Roma",
+                  "prob_estimada": 0.3448,
+                  "prob_push": 0.0,
+                  "cuota": 2.95,
+                  "prob_implicita": 0.339,
+                  "ev": 0.0172,
+                  "cuota_minima": 2.9,
+                  "etiqueta": "Valor bajo"
+                }
+              ]
+            },
+            {
+              "nombre": "Ambos marcan",
+              "estado": "OK",
+              "nota": "Probabilidad independiente de anotar de cada equipo.",
+              "opciones": [
+                {
+                  "seleccion": "Sí",
+                  "prob_estimada": 0.5285,
+                  "prob_push": 0.0,
+                  "cuota": 1.85,
+                  "prob_implicita": 0.5405,
+                  "ev": -0.0222,
+                  "cuota_minima": 1.89,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "No",
+                  "prob_estimada": 0.4715,
+                  "prob_push": 0.0,
+                  "cuota": 1.92,
+                  "prob_implicita": 0.5208,
+                  "ev": -0.0948,
+                  "cuota_minima": 2.12,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Más/menos de 2,5 goles",
+              "estado": "OK",
+              "nota": "Total esperado del partido: 2.60 goles.",
+              "opciones": [
+                {
+                  "seleccion": "Más de 2,5",
+                  "prob_estimada": 0.4816,
+                  "prob_push": 0.0,
+                  "cuota": 1.98,
+                  "prob_implicita": 0.5051,
+                  "ev": -0.0465,
+                  "cuota_minima": 2.08,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "Menos de 2,5",
+                  "prob_estimada": 0.5184,
+                  "prob_push": 0.0,
+                  "cuota": 2.08,
+                  "prob_implicita": 0.4808,
+                  "ev": 0.0783,
+                  "cuota_minima": 1.93,
+                  "etiqueta": "Recomendada"
+                }
+              ]
+            },
+            {
+              "nombre": "Cantidad de córners",
+              "estado": "Sin datos",
+              "nota": "Requiere media y línea de córners.",
+              "opciones": []
+            },
+            {
+              "nombre": "Cantidad de tarjetas (amarillas y rojas)",
+              "estado": "Sin datos",
+              "nota": "Requiere media y línea de tarjetas.",
+              "opciones": []
+            }
+          ],
+          "fuente_url": ""
+        }
+      ]
+    },
+    "americano": {
+      "nombre": "Fútbol americano",
+      "imagen": "img/nfl.jpg",
+      "recomendadas": [
+        {
+          "partido_id": "demo-nfl-1",
+          "liga": "NFL",
+          "destacada": true,
+          "local": "Colts",
+          "visitante": "Bengals",
+          "fecha_utc": "2026-12-27T18:00:00Z",
+          "mercado": "Yardas de pase",
+          "seleccion": "Joe Burrow más de 265.5 yds",
+          "cuota": 1.85,
+          "prob_estimada": 0.6027,
+          "prob_implicita": 0.5405,
+          "ev": 0.115,
+          "cuota_minima": 1.66,
+          "motivo": "Mayor +EV válido (+11.5% frente a +9.0% en Anotador de touchdown: Ja'Marr Chase (Bengals)), con 60.3% de prob. estimada.",
+          "fuente_url": ""
+        },
+        {
+          "partido_id": "demo-ncaa-1",
+          "liga": "NCAA",
+          "destacada": false,
+          "local": "Georgia Bulldogs",
+          "visitante": "Texas Longhorns",
+          "fecha_utc": "2026-12-28T22:00:00Z",
+          "mercado": "Hándicap",
+          "seleccion": "Georgia Bulldogs -6",
+          "cuota": 2.05,
+          "prob_estimada": 0.5,
+          "prob_implicita": 0.4878,
+          "ev": 0.0545,
+          "cuota_minima": 1.94,
+          "motivo": "Única opción con valor positivo en rango (+5.5% EV y 50.0% de prob. estimada).",
+          "fuente_url": ""
+        }
+      ],
+      "partidos": [
+        {
+          "id": "demo-nfl-1",
+          "liga": "NFL",
+          "destacada": true,
+          "local": "Colts",
+          "visitante": "Bengals",
+          "fecha_utc": "2026-12-27T18:00:00Z",
+          "estadisticas_resumen": [
+            {
+              "label": "Puntos esperados",
+              "local": "21.0",
+              "visitante": "28.5"
+            },
+            {
+              "label": "Línea hándicap",
+              "local": "+7.5",
+              "visitante": "-7.5"
+            },
+            {
+              "label": "Total esperado",
+              "local": "49.5 pts",
+              "visitante": "—"
+            }
+          ],
+          "jugadores": [
+            {
+              "nombre": "Ja'Marr Chase",
+              "equipo": "Bengals",
+              "metrica": "TD/partido",
+              "valor": "0.80",
+              "linea": "Anytime"
+            },
+            {
+              "nombre": "Joe Burrow",
+              "equipo": "Bengals",
+              "metrica": "Yardas de pase",
+              "valor": "278.0 yds",
+              "linea": "265.5"
+            }
+          ],
+          "mejor_apuesta": {
+            "estado": "Recomendada",
+            "mercado": "Yardas de pase",
+            "seleccion": "Joe Burrow más de 265.5 yds",
+            "cuota": 1.85,
+            "prob_estimada": 0.6027,
+            "prob_implicita": 0.5405,
+            "ev": 0.115,
+            "cuota_minima": 1.66,
+            "motivo": "Mayor +EV válido (+11.5% frente a +9.0% en Anotador de touchdown: Ja'Marr Chase (Bengals)), con 60.3% de prob. estimada."
+          },
+          "mercados": [
+            {
+              "nombre": "Ganador del partido",
+              "estado": "OK",
+              "nota": "Diferencial esperado: -7.5 pts (σ=13.5).",
+              "opciones": [
+                {
+                  "seleccion": "Colts",
+                  "prob_estimada": 0.2893,
+                  "prob_push": 0.0,
+                  "cuota": 3.4,
+                  "prob_implicita": 0.2941,
+                  "ev": -0.0165,
+                  "cuota_minima": 3.46,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "Bengals",
+                  "prob_estimada": 0.7107,
+                  "prob_push": 0.0,
+                  "cuota": 1.36,
+                  "prob_implicita": 0.7353,
+                  "ev": -0.0334,
+                  "cuota_minima": 1.41,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Hándicap",
+              "estado": "OK",
+              "nota": "Incluye probabilidad de devolución (push) en líneas enteras.",
+              "opciones": [
+                {
+                  "seleccion": "Colts +7.5",
+                  "prob_estimada": 0.5,
+                  "prob_push": 0.0,
+                  "cuota": 1.91,
+                  "prob_implicita": 0.5236,
+                  "ev": -0.045,
+                  "cuota_minima": 2.0,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "Bengals -7.5",
+                  "prob_estimada": 0.5,
+                  "prob_push": 0.0,
+                  "cuota": 2.06,
+                  "prob_implicita": 0.4854,
+                  "ev": 0.03,
+                  "cuota_minima": 2.0,
+                  "etiqueta": "Recomendada"
+                }
+              ]
+            },
+            {
+              "nombre": "Over/Under total de puntos",
+              "estado": "OK",
+              "nota": "Total esperado: 49.5 pts.",
+              "opciones": [
+                {
+                  "seleccion": "Más de 47.5",
+                  "prob_estimada": 0.5589,
+                  "prob_push": 0.0,
+                  "cuota": 1.91,
+                  "prob_implicita": 0.5236,
+                  "ev": 0.0675,
+                  "cuota_minima": 1.79,
+                  "etiqueta": "Recomendada"
+                },
+                {
+                  "seleccion": "Menos de 47.5",
+                  "prob_estimada": 0.4411,
+                  "prob_push": 0.0,
+                  "cuota": 1.91,
+                  "prob_implicita": 0.5236,
+                  "ev": -0.1575,
+                  "cuota_minima": 2.27,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Anotador de touchdown",
+              "estado": "OK",
+              "nota": "Poisson sobre media del jugador.",
+              "opciones": [
+                {
+                  "seleccion": "Ja'Marr Chase (Bengals)",
+                  "prob_estimada": 0.5507,
+                  "prob_push": 0.0,
+                  "cuota": 1.98,
+                  "prob_implicita": 0.5051,
+                  "ev": 0.0903,
+                  "cuota_minima": 1.82,
+                  "etiqueta": "Recomendada"
+                }
+              ]
+            },
+            {
+              "nombre": "Yardas de pase",
+              "estado": "OK",
+              "nota": "Modelo Normal sobre media y desviación del jugador.",
+              "opciones": [
+                {
+                  "seleccion": "Joe Burrow más de 265.5 yds",
+                  "prob_estimada": 0.6027,
+                  "prob_push": 0.0,
+                  "cuota": 1.85,
+                  "prob_implicita": 0.5405,
+                  "ev": 0.115,
+                  "cuota_minima": 1.66,
+                  "etiqueta": "Recomendada"
+                },
+                {
+                  "seleccion": "Joe Burrow menos de 265.5 yds",
+                  "prob_estimada": 0.3973,
+                  "prob_push": 0.0,
+                  "cuota": 1.95,
+                  "prob_implicita": 0.5128,
+                  "ev": -0.2253,
+                  "cuota_minima": 2.52,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Yardas de recepción",
+              "estado": "Sin datos",
+              "nota": "Sin datos de yardas de recepción.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de rushing",
+              "estado": "Sin datos",
+              "nota": "Sin datos de yardas de rushing.",
+              "opciones": []
+            }
+          ],
+          "fuente_url": ""
+        },
+        {
+          "id": "demo-ncaa-1",
+          "liga": "NCAA",
+          "destacada": false,
+          "local": "Georgia Bulldogs",
+          "visitante": "Texas Longhorns",
+          "fecha_utc": "2026-12-28T22:00:00Z",
+          "estadisticas_resumen": [
+            {
+              "label": "Puntos esperados",
+              "local": "28.0",
+              "visitante": "21.5"
+            },
+            {
+              "label": "Línea hándicap",
+              "local": "-6",
+              "visitante": "+6"
+            },
+            {
+              "label": "Total esperado",
+              "local": "49.5 pts",
+              "visitante": "—"
+            }
+          ],
+          "jugadores": [],
+          "mejor_apuesta": {
+            "estado": "Recomendada",
+            "mercado": "Hándicap",
+            "seleccion": "Georgia Bulldogs -6",
+            "cuota": 2.05,
+            "prob_estimada": 0.5,
+            "prob_implicita": 0.4878,
+            "ev": 0.0545,
+            "cuota_minima": 1.94,
+            "motivo": "Única opción con valor positivo en rango (+5.5% EV y 50.0% de prob. estimada)."
+          },
+          "mercados": [
+            {
+              "nombre": "Ganador del partido",
+              "estado": "OK",
+              "nota": "Diferencial esperado: +6.5 pts (σ=13.5).",
+              "opciones": [
+                {
+                  "seleccion": "Georgia Bulldogs",
+                  "prob_estimada": 0.6849,
+                  "prob_push": 0.0,
+                  "cuota": 1.44,
+                  "prob_implicita": 0.6944,
+                  "ev": -0.0137,
+                  "cuota_minima": 1.46,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "Texas Longhorns",
+                  "prob_estimada": 0.3151,
+                  "prob_push": 0.0,
+                  "cuota": 2.85,
+                  "prob_implicita": 0.3509,
+                  "ev": -0.102,
+                  "cuota_minima": 3.17,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Hándicap",
+              "estado": "OK",
+              "nota": "Incluye probabilidad de devolución (push) en líneas enteras.",
+              "opciones": [
+                {
+                  "seleccion": "Georgia Bulldogs -6",
+                  "prob_estimada": 0.5,
+                  "prob_push": 0.0295,
+                  "cuota": 2.05,
+                  "prob_implicita": 0.4878,
+                  "ev": 0.0545,
+                  "cuota_minima": 1.94,
+                  "etiqueta": "Recomendada"
+                },
+                {
+                  "seleccion": "Texas Longhorns +6",
+                  "prob_estimada": 0.4705,
+                  "prob_push": 0.0295,
+                  "cuota": 1.85,
+                  "prob_implicita": 0.5405,
+                  "ev": -0.1001,
+                  "cuota_minima": 2.06,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Over/Under total de puntos",
+              "estado": "OK",
+              "nota": "Total esperado: 49.5 pts.",
+              "opciones": [
+                {
+                  "seleccion": "Más de 48.5",
+                  "prob_estimada": 0.5295,
+                  "prob_push": 0.0,
+                  "cuota": 1.91,
+                  "prob_implicita": 0.5236,
+                  "ev": 0.0114,
+                  "cuota_minima": 1.89,
+                  "etiqueta": "Valor bajo"
+                },
+                {
+                  "seleccion": "Menos de 48.5",
+                  "prob_estimada": 0.4705,
+                  "prob_push": 0.0,
+                  "cuota": 1.91,
+                  "prob_implicita": 0.5236,
+                  "ev": -0.1014,
+                  "cuota_minima": 2.13,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Anotador de touchdown",
+              "estado": "Sin datos",
+              "nota": "Sin props de TD.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de pase",
+              "estado": "Sin datos",
+              "nota": "Sin datos de yardas de pase.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de recepción",
+              "estado": "Sin datos",
+              "nota": "Sin datos de yardas de recepción.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de rushing",
+              "estado": "Sin datos",
+              "nota": "Sin datos de yardas de rushing.",
+              "opciones": []
+            }
+          ],
+          "fuente_url": ""
+        }
+      ]
+    },
+    "balonmano": {
+      "nombre": "Balonmano",
+      "imagen": "img/balonmano.jpg",
+      "recomendadas": [
+        {
+          "partido_id": "demo-hand-1",
+          "liga": "EHF Champions League",
+          "destacada": true,
+          "local": "THW Kiel",
+          "visitante": "FC Barcelona",
+          "fecha_utc": "2026-12-29T19:45:00Z",
+          "mercado": "Goleador del partido",
+          "seleccion": "Candidato B (FC Barcelona)",
+          "cuota": 2.25,
+          "prob_estimada": 0.5103,
+          "prob_implicita": 0.4444,
+          "ev": 0.1482,
+          "cuota_minima": 1.96,
+          "motivo": "Mayor +EV válido (+14.8% frente a +11.2% en Margen de victoria: FC Barcelona por 4+ goles), con 51.0% de prob. estimada.",
+          "fuente_url": ""
+        },
+        {
+          "partido_id": "demo-hand-2",
+          "liga": "Bundesliga",
+          "destacada": false,
+          "local": "Füchse Berlin",
+          "visitante": "SC Magdeburg",
+          "fecha_utc": "2026-12-30T17:30:00Z",
+          "mercado": "Ganador del partido",
+          "seleccion": "Füchse Berlin",
+          "cuota": 1.68,
+          "prob_estimada": 0.6419,
+          "prob_implicita": 0.5952,
+          "ev": 0.0785,
+          "cuota_minima": 1.56,
+          "motivo": "Mayor +EV válido (+7.8% frente a +4.7% en Over/Under total de goles: Más de 62.5), con 64.2% de prob. estimada.",
+          "fuente_url": ""
+        }
+      ],
+      "partidos": [
+        {
+          "id": "demo-hand-1",
+          "liga": "EHF Champions League",
+          "destacada": true,
+          "local": "THW Kiel",
+          "visitante": "FC Barcelona",
+          "fecha_utc": "2026-12-29T19:45:00Z",
+          "estadisticas_resumen": [
+            {
+              "label": "Goles esperados",
+              "local": "30.0",
+              "visitante": "32.5"
+            },
+            {
+              "label": "Total esperado",
+              "local": "62.5 goles",
+              "visitante": "—"
+            },
+            {
+              "label": "Margen esperado",
+              "local": "-2.5 goles",
+              "visitante": "—"
+            }
+          ],
+          "jugadores": [
+            {
+              "nombre": "Candidato A",
+              "equipo": "THW Kiel",
+              "metrica": "Goles/partido",
+              "valor": "6.2",
+              "linea": "Máximo"
+            },
+            {
+              "nombre": "Candidato B",
+              "equipo": "FC Barcelona",
+              "metrica": "Goles/partido",
+              "valor": "6.8",
+              "linea": "Máximo"
+            }
+          ],
+          "mejor_apuesta": {
+            "estado": "Recomendada",
+            "mercado": "Goleador del partido",
+            "seleccion": "Candidato B (FC Barcelona)",
+            "cuota": 2.25,
+            "prob_estimada": 0.5103,
+            "prob_implicita": 0.4444,
+            "ev": 0.1482,
+            "cuota_minima": 1.96,
+            "motivo": "Mayor +EV válido (+14.8% frente a +11.2% en Margen de victoria: FC Barcelona por 4+ goles), con 51.0% de prob. estimada."
+          },
+          "mercados": [
+            {
+              "nombre": "Ganador del partido",
+              "estado": "OK",
+              "nota": "Diferencial esperado: -2.5 goles.",
+              "opciones": [
+                {
+                  "seleccion": "THW Kiel",
+                  "prob_estimada": 0.2927,
+                  "prob_push": 0.0,
+                  "cuota": 2.75,
+                  "prob_implicita": 0.3636,
+                  "ev": -0.195,
+                  "cuota_minima": 3.42,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "Empate",
+                  "prob_estimada": 0.0653,
+                  "prob_push": 0.0,
+                  "cuota": 8.5,
+                  "prob_implicita": 0.1176,
+                  "ev": -0.4446,
+                  "cuota_minima": 15.3,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "FC Barcelona",
+                  "prob_estimada": 0.6419,
+                  "prob_push": 0.0,
+                  "cuota": 1.62,
+                  "prob_implicita": 0.6173,
+                  "ev": 0.0399,
+                  "cuota_minima": 1.56,
+                  "etiqueta": "Recomendada"
+                }
+              ]
+            },
+            {
+              "nombre": "Over/Under total de goles",
+              "estado": "OK",
+              "nota": "Total esperado: 62.5 goles.",
+              "opciones": [
+                {
+                  "seleccion": "Más de 60.5",
+                  "prob_estimada": 0.6125,
+                  "prob_push": 0.0,
+                  "cuota": 1.8,
+                  "prob_implicita": 0.5556,
+                  "ev": 0.1024,
+                  "cuota_minima": 1.63,
+                  "etiqueta": "Recomendada"
+                },
+                {
+                  "seleccion": "Menos de 60.5",
+                  "prob_estimada": 0.3875,
+                  "prob_push": 0.0,
+                  "cuota": 2.0,
+                  "prob_implicita": 0.5,
+                  "ev": -0.2249,
+                  "cuota_minima": 2.58,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Hándicap",
+              "estado": "OK",
+              "nota": "Distribución Normal del margen esperado.",
+              "opciones": [
+                {
+                  "seleccion": "THW Kiel +2.5",
+                  "prob_estimada": 0.5,
+                  "prob_push": 0.0,
+                  "cuota": 1.9,
+                  "prob_implicita": 0.5263,
+                  "ev": -0.05,
+                  "cuota_minima": 2.0,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "FC Barcelona -2.5",
+                  "prob_estimada": 0.5,
+                  "prob_push": 0.0,
+                  "cuota": 1.92,
+                  "prob_implicita": 0.5208,
+                  "ev": -0.04,
+                  "cuota_minima": 2.0,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Margen de victoria",
+              "estado": "OK",
+              "nota": "Diferencia de goles al término de los 60 minutos.",
+              "opciones": [
+                {
+                  "seleccion": "THW Kiel por 1-3 goles",
+                  "prob_estimada": 0.1551,
+                  "prob_push": 0.0,
+                  "cuota": 3.7,
+                  "prob_implicita": 0.2703,
+                  "ev": -0.4263,
+                  "cuota_minima": 6.45,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "THW Kiel por 4+ goles",
+                  "prob_estimada": 0.1377,
+                  "prob_push": 0.0,
+                  "cuota": 5.8,
+                  "prob_implicita": 0.1724,
+                  "ev": -0.2016,
+                  "cuota_minima": 7.26,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "FC Barcelona por 1-3 goles",
+                  "prob_estimada": 0.2141,
+                  "prob_push": 0.0,
+                  "cuota": 3.15,
+                  "prob_implicita": 0.3175,
+                  "ev": -0.3257,
+                  "cuota_minima": 4.67,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "FC Barcelona por 4+ goles",
+                  "prob_estimada": 0.4279,
+                  "prob_push": 0.0,
+                  "cuota": 2.6,
+                  "prob_implicita": 0.3846,
+                  "ev": 0.1124,
+                  "cuota_minima": 2.34,
+                  "etiqueta": "Recomendada"
+                }
+              ]
+            },
+            {
+              "nombre": "Goleador del partido",
+              "estado": "OK",
+              "nota": "Estimación entre 2 candidatos cargados (no incluye toda la plantilla).",
+              "opciones": [
+                {
+                  "seleccion": "Candidato A (THW Kiel)",
+                  "prob_estimada": 0.3794,
+                  "prob_push": 0.0,
+                  "cuota": 2.4,
+                  "prob_implicita": 0.4167,
+                  "ev": -0.0894,
+                  "cuota_minima": 2.64,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "Candidato B (FC Barcelona)",
+                  "prob_estimada": 0.5103,
+                  "prob_push": 0.0,
+                  "cuota": 2.25,
+                  "prob_implicita": 0.4444,
+                  "ev": 0.1482,
+                  "cuota_minima": 1.96,
+                  "etiqueta": "Recomendada"
+                }
+              ]
+            }
+          ],
+          "fuente_url": ""
+        },
+        {
+          "id": "demo-hand-2",
+          "liga": "Bundesliga",
+          "destacada": false,
+          "local": "Füchse Berlin",
+          "visitante": "SC Magdeburg",
+          "fecha_utc": "2026-12-30T17:30:00Z",
+          "estadisticas_resumen": [
+            {
+              "label": "Goles esperados",
+              "local": "33.0",
+              "visitante": "30.5"
+            },
+            {
+              "label": "Total esperado",
+              "local": "63.5 goles",
+              "visitante": "—"
+            },
+            {
+              "label": "Margen esperado",
+              "local": "+2.5 goles",
+              "visitante": "—"
+            }
+          ],
+          "jugadores": [],
+          "mejor_apuesta": {
+            "estado": "Recomendada",
+            "mercado": "Ganador del partido",
+            "seleccion": "Füchse Berlin",
+            "cuota": 1.68,
+            "prob_estimada": 0.6419,
+            "prob_implicita": 0.5952,
+            "ev": 0.0785,
+            "cuota_minima": 1.56,
+            "motivo": "Mayor +EV válido (+7.8% frente a +4.7% en Over/Under total de goles: Más de 62.5), con 64.2% de prob. estimada."
+          },
+          "mercados": [
+            {
+              "nombre": "Ganador del partido",
+              "estado": "OK",
+              "nota": "Diferencial esperado: +2.5 goles.",
+              "opciones": [
+                {
+                  "seleccion": "Füchse Berlin",
+                  "prob_estimada": 0.6419,
+                  "prob_push": 0.0,
+                  "cuota": 1.68,
+                  "prob_implicita": 0.5952,
+                  "ev": 0.0785,
+                  "cuota_minima": 1.56,
+                  "etiqueta": "Recomendada"
+                },
+                {
+                  "seleccion": "Empate",
+                  "prob_estimada": 0.0653,
+                  "prob_push": 0.0,
+                  "cuota": 8.5,
+                  "prob_implicita": 0.1176,
+                  "ev": -0.4446,
+                  "cuota_minima": 15.3,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "SC Magdeburg",
+                  "prob_estimada": 0.2927,
+                  "prob_push": 0.0,
+                  "cuota": 2.6,
+                  "prob_implicita": 0.3846,
+                  "ev": -0.2389,
+                  "cuota_minima": 3.42,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Over/Under total de goles",
+              "estado": "OK",
+              "nota": "Total esperado: 63.5 goles.",
+              "opciones": [
+                {
+                  "seleccion": "Más de 62.5",
+                  "prob_estimada": 0.5568,
+                  "prob_push": 0.0,
+                  "cuota": 1.88,
+                  "prob_implicita": 0.5319,
+                  "ev": 0.0468,
+                  "cuota_minima": 1.8,
+                  "etiqueta": "Recomendada"
+                },
+                {
+                  "seleccion": "Menos de 62.5",
+                  "prob_estimada": 0.4432,
+                  "prob_push": 0.0,
+                  "cuota": 1.92,
+                  "prob_implicita": 0.5208,
+                  "ev": -0.1491,
+                  "cuota_minima": 2.26,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Hándicap",
+              "estado": "OK",
+              "nota": "Distribución Normal del margen esperado.",
+              "opciones": [
+                {
+                  "seleccion": "Füchse Berlin -2.5",
+                  "prob_estimada": 0.5,
+                  "prob_push": 0.0,
+                  "cuota": 1.91,
+                  "prob_implicita": 0.5236,
+                  "ev": -0.045,
+                  "cuota_minima": 2.0,
+                  "etiqueta": "Sin ventaja"
+                },
+                {
+                  "seleccion": "SC Magdeburg +2.5",
+                  "prob_estimada": 0.5,
+                  "prob_push": 0.0,
+                  "cuota": 1.91,
+                  "prob_implicita": 0.5236,
+                  "ev": -0.045,
+                  "cuota_minima": 2.0,
+                  "etiqueta": "Sin ventaja"
+                }
+              ]
+            },
+            {
+              "nombre": "Margen de victoria",
+              "estado": "OK",
+              "nota": "Diferencia de goles al término de los 60 minutos.",
+              "opciones": [
+                {
+                  "seleccion": "Füchse Berlin por 1-3 goles",
+                  "prob_estimada": 0.2141,
+                  "prob_push": 0.0,
+                  "cuota": null,
+                  "prob_implicita": null,
+                  "ev": null,
+                  "cuota_minima": 4.67,
+                  "etiqueta": "Sin cuota"
+                },
+                {
+                  "seleccion": "Füchse Berlin por 4+ goles",
+                  "prob_estimada": 0.4279,
+                  "prob_push": 0.0,
+                  "cuota": null,
+                  "prob_implicita": null,
+                  "ev": null,
+                  "cuota_minima": 2.34,
+                  "etiqueta": "Sin cuota"
+                },
+                {
+                  "seleccion": "SC Magdeburg por 1-3 goles",
+                  "prob_estimada": 0.1551,
+                  "prob_push": 0.0,
+                  "cuota": null,
+                  "prob_implicita": null,
+                  "ev": null,
+                  "cuota_minima": 6.45,
+                  "etiqueta": "Sin cuota"
+                },
+                {
+                  "seleccion": "SC Magdeburg por 4+ goles",
+                  "prob_estimada": 0.1377,
+                  "prob_push": 0.0,
+                  "cuota": null,
+                  "prob_implicita": null,
+                  "ev": null,
+                  "cuota_minima": 7.26,
+                  "etiqueta": "Sin cuota"
+                }
+              ]
+            },
+            {
+              "nombre": "Goleador del partido",
+              "estado": "Sin datos",
+              "nota": "Faltan medias reales de goleadores.",
+              "opciones": []
+            }
+          ],
+          "fuente_url": ""
+        },
+        {
+          "id": "demo-hand-3",
+          "liga": "Liga Asobal",
+          "destacada": false,
+          "local": "BM Granollers",
+          "visitante": "Bidasoa Irun",
+          "fecha_utc": "2026-12-30T19:30:00Z",
+          "estadisticas_resumen": [
+            {
+              "label": "Goles esperados",
+              "local": "29.5",
+              "visitante": "28.0"
+            },
+            {
+              "label": "Total esperado",
+              "local": "57.5 goles",
+              "visitante": "—"
+            },
+            {
+              "label": "Margen esperado",
+              "local": "+1.5 goles",
+              "visitante": "—"
+            }
+          ],
+          "jugadores": [],
+          "mejor_apuesta": {
+            "estado": "Sin cuota",
+            "mercado": "Ganador del partido",
+            "seleccion": "BM Granollers",
+            "cuota": null,
+            "prob_estimada": 0.5721,
+            "prob_implicita": null,
+            "ev": null,
+            "cuota_minima": 1.75,
+            "motivo": "Sin cuota cargada. Compensaría a partir de cuota 1.75."
+          },
+          "mercados": [
+            {
+              "nombre": "Ganador del partido",
+              "estado": "OK",
+              "nota": "Diferencial esperado: +1.5 goles.",
+              "opciones": [
+                {
+                  "seleccion": "BM Granollers",
+                  "prob_estimada": 0.5721,
+                  "prob_push": 0.0,
+                  "cuota": null,
+                  "prob_implicita": null,
+                  "ev": null,
+                  "cuota_minima": 1.75,
+                  "etiqueta": "Sin cuota"
+                },
+                {
+                  "seleccion": "Empate",
+                  "prob_estimada": 0.0698,
+                  "prob_push": 0.0,
+                  "cuota": null,
+                  "prob_implicita": null,
+                  "ev": null,
+                  "cuota_minima": 14.33,
+                  "etiqueta": "Sin cuota"
+                },
+                {
+                  "seleccion": "Bidasoa Irun",
+                  "prob_estimada": 0.3581,
+                  "prob_push": 0.0,
+                  "cuota": null,
+                  "prob_implicita": null,
+                  "ev": null,
+                  "cuota_minima": 2.79,
+                  "etiqueta": "Sin cuota"
+                }
+              ]
+            },
+            {
+              "nombre": "Over/Under total de goles",
+              "estado": "OK",
+              "nota": "Total esperado: 57.5 goles.",
+              "opciones": [
+                {
+                  "seleccion": "Más de 56.5",
+                  "prob_estimada": 0.5568,
+                  "prob_push": 0.0,
+                  "cuota": null,
+                  "prob_implicita": null,
+                  "ev": null,
+                  "cuota_minima": 1.8,
+                  "etiqueta": "Sin cuota"
+                },
+                {
+                  "seleccion": "Menos de 56.5",
+                  "prob_estimada": 0.4432,
+                  "prob_push": 0.0,
+                  "cuota": null,
+                  "prob_implicita": null,
+                  "ev": null,
+                  "cuota_minima": 2.26,
+                  "etiqueta": "Sin cuota"
+                }
+              ]
+            },
+            {
+              "nombre": "Hándicap",
+              "estado": "OK",
+              "nota": "Distribución Normal del margen esperado.",
+              "opciones": [
+                {
+                  "seleccion": "BM Granollers -1.5",
+                  "prob_estimada": 0.5,
+                  "prob_push": 0.0,
+                  "cuota": null,
+                  "prob_implicita": null,
+                  "ev": null,
+                  "cuota_minima": 2.0,
+                  "etiqueta": "Sin cuota"
+                },
+                {
+                  "seleccion": "Bidasoa Irun +1.5",
+                  "prob_estimada": 0.5,
+                  "prob_push": 0.0,
+                  "cuota": null,
+                  "prob_implicita": null,
+                  "ev": null,
+                  "cuota_minima": 2.0,
+                  "etiqueta": "Sin cuota"
+                }
+              ]
+            },
+            {
+              "nombre": "Margen de victoria",
+              "estado": "OK",
+              "nota": "Diferencia de goles al término de los 60 minutos.",
+              "opciones": [
+                {
+                  "seleccion": "BM Granollers por 1-3 goles",
+                  "prob_estimada": 0.2141,
+                  "prob_push": 0.0,
+                  "cuota": null,
+                  "prob_implicita": null,
+                  "ev": null,
+                  "cuota_minima": 4.67,
+                  "etiqueta": "Sin cuota"
+                },
+                {
+                  "seleccion": "BM Granollers por 4+ goles",
+                  "prob_estimada": 0.3581,
+                  "prob_push": 0.0,
+                  "cuota": null,
+                  "prob_implicita": null,
+                  "ev": null,
+                  "cuota_minima": 2.79,
+                  "etiqueta": "Sin cuota"
+                },
+                {
+                  "seleccion": "Bidasoa Irun por 1-3 goles",
+                  "prob_estimada": 0.1764,
+                  "prob_push": 0.0,
+                  "cuota": null,
+                  "prob_implicita": null,
+                  "ev": null,
+                  "cuota_minima": 5.67,
+                  "etiqueta": "Sin cuota"
+                },
+                {
+                  "seleccion": "Bidasoa Irun por 4+ goles",
+                  "prob_estimada": 0.1817,
+                  "prob_push": 0.0,
+                  "cuota": null,
+                  "prob_implicita": null,
+                  "ev": null,
+                  "cuota_minima": 5.51,
+                  "etiqueta": "Sin cuota"
+                }
+              ]
+            },
+            {
+              "nombre": "Goleador del partido",
+              "estado": "Sin datos",
+              "nota": "Faltan medias reales de goleadores.",
+              "opciones": []
+            }
+          ],
+          "fuente_url": ""
+        }
+      ]
+    }
   }
 }

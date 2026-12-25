@@ -1,11 +1,227 @@
 {
-  "ultima_actualizacion": "pendiente",
+  "ultima_actualizacion": "2026-12-25T22:04:05.638425+00:00",
   "modo_demo": true,
   "resumen": {
-    "futbol": { "acertadas": 0, "falladas": 0, "nulas": 0, "pendientes": 0, "sin_verificar": 0, "tasa_acierto_pct": null, "unidades_netas": 0, "roi_pct": null },
-    "americano": { "acertadas": 0, "falladas": 0, "nulas": 0, "pendientes": 0, "sin_verificar": 0, "tasa_acierto_pct": null, "unidades_netas": 0, "roi_pct": null },
-    "balonmano": { "acertadas": 0, "falladas": 0, "nulas": 0, "pendientes": 0, "sin_verificar": 0, "tasa_acierto_pct": null, "unidades_netas": 0, "roi_pct": null },
-    "total": { "acertadas": 0, "falladas": 0, "nulas": 0, "pendientes": 0, "sin_verificar": 0, "tasa_acierto_pct": null, "unidades_netas": 0, "roi_pct": null }
+    "futbol": {
+      "acertadas": 0,
+      "falladas": 0,
+      "nulas": 0,
+      "pendientes": 4,
+      "sin_verificar": 0,
+      "tasa_acierto_pct": null,
+      "unidades_netas": 0,
+      "roi_pct": null
+    },
+    "americano": {
+      "acertadas": 0,
+      "falladas": 0,
+      "nulas": 0,
+      "pendientes": 2,
+      "sin_verificar": 0,
+      "tasa_acierto_pct": null,
+      "unidades_netas": 0,
+      "roi_pct": null
+    },
+    "balonmano": {
+      "acertadas": 0,
+      "falladas": 0,
+      "nulas": 0,
+      "pendientes": 2,
+      "sin_verificar": 0,
+      "tasa_acierto_pct": null,
+      "unidades_netas": 0,
+      "roi_pct": null
+    },
+    "total": {
+      "acertadas": 0,
+      "falladas": 0,
+      "nulas": 0,
+      "pendientes": 8,
+      "sin_verificar": 0,
+      "tasa_acierto_pct": null,
+      "unidades_netas": 0,
+      "roi_pct": null
+    }
   },
-  "registros": []
+  "registros": [
+    {
+      "partido_id": "demo-fut-4",
+      "deporte": "Fútbol",
+      "liga": "Europa League",
+      "local": "Sevilla",
+      "visitante": "Roma",
+      "fecha_utc": "2026-12-30T19:00:00Z",
+      "mercado": "Más/menos de 2,5 goles",
+      "seleccion": "Menos de 2,5",
+      "cuota_prepartido": 2.08,
+      "prob_estimada": 0.5184,
+      "ev_prepartido": 0.0783,
+      "marcador": null,
+      "estado": "Pendiente",
+      "unidades": null,
+      "fuente_url": "",
+      "meta_verificacion": {
+        "tipo": "total",
+        "metrica": "goles",
+        "lado": "under",
+        "linea": 2.5
+      },
+      "es_demo": true
+    },
+    {
+      "partido_id": "demo-hand-2",
+      "deporte": "Balonmano",
+      "liga": "Bundesliga",
+      "local": "Füchse Berlin",
+      "visitante": "SC Magdeburg",
+      "fecha_utc": "2026-12-30T17:30:00Z",
+      "mercado": "Ganador del partido",
+      "seleccion": "Füchse Berlin",
+      "cuota_prepartido": 1.68,
+      "prob_estimada": 0.6419,
+      "ev_prepartido": 0.0785,
+      "marcador": null,
+      "estado": "Pendiente",
+      "unidades": null,
+      "fuente_url": "",
+      "meta_verificacion": {
+        "tipo": "1x2",
+        "pick": "local"
+      },
+      "es_demo": true
+    },
+    {
+      "partido_id": "demo-fut-2",
+      "deporte": "Fútbol",
+      "liga": "Champions League",
+      "local": "Bayern Munich",
+      "visitante": "Arsenal",
+      "fecha_utc": "2026-12-29T20:00:00Z",
+      "mercado": "Más/menos de 2,5 goles",
+      "seleccion": "Más de 2,5",
+      "cuota_prepartido": 1.7,
+      "prob_estimada": 0.6304,
+      "ev_prepartido": 0.0717,
+      "marcador": null,
+      "estado": "Pendiente",
+      "unidades": null,
+      "fuente_url": "",
+      "meta_verificacion": {
+        "tipo": "total",
+        "metrica": "goles",
+        "lado": "over",
+        "linea": 2.5
+      },
+      "es_demo": true
+    },
+    {
+      "partido_id": "demo-hand-1",
+      "deporte": "Balonmano",
+      "liga": "EHF Champions League",
+      "local": "THW Kiel",
+      "visitante": "FC Barcelona",
+      "fecha_utc": "2026-12-29T19:45:00Z",
+      "mercado": "Goleador del partido",
+      "seleccion": "Candidato B (FC Barcelona)",
+      "cuota_prepartido": 2.25,
+      "prob_estimada": 0.5103,
+      "ev_prepartido": 0.1482,
+      "marcador": null,
+      "estado": "Pendiente",
+      "unidades": null,
+      "fuente_url": "",
+      "meta_verificacion": {
+        "tipo": "jugador"
+      },
+      "es_demo": true
+    },
+    {
+      "partido_id": "demo-ncaa-1",
+      "deporte": "Fútbol americano",
+      "liga": "NCAA",
+      "local": "Georgia Bulldogs",
+      "visitante": "Texas Longhorns",
+      "fecha_utc": "2026-12-28T22:00:00Z",
+      "mercado": "Hándicap",
+      "seleccion": "Georgia Bulldogs -6",
+      "cuota_prepartido": 2.05,
+      "prob_estimada": 0.5,
+      "ev_prepartido": 0.0545,
+      "marcador": null,
+      "estado": "Pendiente",
+      "unidades": null,
+      "fuente_url": "",
+      "meta_verificacion": {
+        "tipo": "handicap",
+        "lado": "local",
+        "linea": -6.0
+      },
+      "es_demo": true
+    },
+    {
+      "partido_id": "demo-fut-3",
+      "deporte": "Fútbol",
+      "liga": "Premier League",
+      "local": "Newcastle",
+      "visitante": "Man City",
+      "fecha_utc": "2026-12-28T16:30:00Z",
+      "mercado": "Ganador del partido",
+      "seleccion": "Man City",
+      "cuota_prepartido": 2.28,
+      "prob_estimada": 0.4676,
+      "ev_prepartido": 0.0661,
+      "marcador": null,
+      "estado": "Pendiente",
+      "unidades": null,
+      "fuente_url": "",
+      "meta_verificacion": {
+        "tipo": "1x2",
+        "pick": "visitante"
+      },
+      "es_demo": true
+    },
+    {
+      "partido_id": "demo-fut-1",
+      "deporte": "Fútbol",
+      "liga": "LaLiga",
+      "local": "Real Madrid",
+      "visitante": "FC Barcelona",
+      "fecha_utc": "2026-12-27T20:00:00Z",
+      "mercado": "Ambos marcan",
+      "seleccion": "Sí",
+      "cuota_prepartido": 1.68,
+      "prob_estimada": 0.6451,
+      "ev_prepartido": 0.0837,
+      "marcador": null,
+      "estado": "Pendiente",
+      "unidades": null,
+      "fuente_url": "",
+      "meta_verificacion": {
+        "tipo": "btts",
+        "pick": "si"
+      },
+      "es_demo": true
+    },
+    {
+      "partido_id": "demo-nfl-1",
+      "deporte": "Fútbol americano",
+      "liga": "NFL",
+      "local": "Colts",
+      "visitante": "Bengals",
+      "fecha_utc": "2026-12-27T18:00:00Z",
+      "mercado": "Yardas de pase",
+      "seleccion": "Joe Burrow más de 265.5 yds",
+      "cuota_prepartido": 1.85,
+      "prob_estimada": 0.6027,
+      "ev_prepartido": 0.115,
+      "marcador": null,
+      "estado": "Pendiente",
+      "unidades": null,
+      "fuente_url": "",
+      "meta_verificacion": {
+        "tipo": "jugador"
+      },
+      "es_demo": true
+    }
+  ]
 }
