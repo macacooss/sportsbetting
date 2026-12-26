@@ -1,12 +1,12 @@
 {
-  "ultima_actualizacion": "2026-12-25T23:19:14.132794Z",
+  "ultima_actualizacion": "2026-12-26T09:24:39.929567Z",
   "modo_demo": false,
   "resumen": {
     "futbol": {
       "acertadas": 0,
       "falladas": 0,
       "nulas": 0,
-      "pendientes": 5,
+      "pendientes": 6,
       "sin_verificar": 0,
       "tasa_acierto_pct": null,
       "unidades_netas": 0,
@@ -14,13 +14,13 @@
     },
     "americano": {
       "acertadas": 0,
-      "falladas": 0,
+      "falladas": 1,
       "nulas": 0,
       "pendientes": 3,
       "sin_verificar": 0,
-      "tasa_acierto_pct": null,
-      "unidades_netas": 0,
-      "roi_pct": null
+      "tasa_acierto_pct": 0.0,
+      "unidades_netas": -1.0,
+      "roi_pct": -100.0
     },
     "balonmano": {
       "acertadas": 0,
@@ -34,13 +34,13 @@
     },
     "total": {
       "acertadas": 0,
-      "falladas": 0,
+      "falladas": 1,
       "nulas": 0,
-      "pendientes": 8,
+      "pendientes": 9,
       "sin_verificar": 0,
-      "tasa_acierto_pct": null,
-      "unidades_netas": 0,
-      "roi_pct": null
+      "tasa_acierto_pct": 0.0,
+      "unidades_netas": -1.0,
+      "roi_pct": -100.0
     }
   },
   "registros": [
@@ -66,6 +66,31 @@
         "sport_key": "americanfootball_nfl",
         "home_team": "Indianapolis Colts",
         "away_team": "Cincinnati Bengals"
+      },
+      "es_demo": false
+    },
+    {
+      "partido_id": "81b0c9d71581164c4ad3a7649eb2eb90",
+      "deporte": "Fútbol americano",
+      "liga": "NCAA",
+      "local": "North Carolina Tar Heels",
+      "visitante": "Illinois Fighting Illini",
+      "fecha_utc": "2026-12-26T20:30:00Z",
+      "mercado": "Ganador del partido",
+      "seleccion": "Illinois Fighting Illini (Betfair)",
+      "cuota_prepartido": 3.6,
+      "prob_estimada": 0.2836,
+      "ev_prepartido": 0.021,
+      "marcador": null,
+      "estado": "Pendiente",
+      "unidades": null,
+      "fuente_url": "",
+      "meta_verificacion": {
+        "tipo": "1x2",
+        "pick": "visitante",
+        "sport_key": "americanfootball_ncaaf",
+        "home_team": "North Carolina Tar Heels",
+        "away_team": "Illinois Fighting Illini"
       },
       "es_demo": false
     },
@@ -116,6 +141,31 @@
         "sport_key": "americanfootball_ncaaf",
         "home_team": "Pittsburgh Panthers",
         "away_team": "James Madison Dukes"
+      },
+      "es_demo": false
+    },
+    {
+      "partido_id": "680ffa7384c1137e4ff2049506e55af2",
+      "deporte": "Fútbol",
+      "liga": "Premier League",
+      "local": "Hull City",
+      "visitante": "Liverpool",
+      "fecha_utc": "2026-12-26T17:30:00Z",
+      "mercado": "Ganador del partido",
+      "seleccion": "Liverpool (1xBet)",
+      "cuota_prepartido": 1.53,
+      "prob_estimada": 0.6633,
+      "ev_prepartido": 0.0149,
+      "marcador": null,
+      "estado": "Pendiente",
+      "unidades": null,
+      "fuente_url": "https://1xbet.com/en/line/football/88637-england-premier-league/400097225-hull-city-liverpool",
+      "meta_verificacion": {
+        "tipo": "1x2",
+        "pick": "visitante",
+        "sport_key": "soccer_epl",
+        "home_team": "Hull City",
+        "away_team": "Liverpool"
       },
       "es_demo": false
     },
@@ -231,9 +281,9 @@
       "cuota_prepartido": 2.88,
       "prob_estimada": 0.3545,
       "ev_prepartido": 0.0208,
-      "marcador": null,
-      "estado": "Pendiente",
-      "unidades": null,
+      "marcador": "20 - 13",
+      "estado": "Fallada",
+      "unidades": -1.0,
       "fuente_url": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33289648400000023/",
       "meta_verificacion": {
         "tipo": "1x2",
