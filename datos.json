@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-26T09:24:39.929567Z",
-  "fecha_hoy_madrid": "2026-12-26",
+  "ultima_actualizacion": "2026-12-27T09:24:13.653537Z",
+  "fecha_hoy_madrid": "2026-12-27",
   "zona_horaria": "Europe/Madrid",
   "modo_demo": false,
   "config": {
@@ -15,7 +15,7 @@
       "cobertura": "Fútbol (LaLiga, Premier, UCL/UEL si activas), NFL, NCAA y Bundesliga balonmano",
       "estado": "Conectada",
       "variable_entorno": "ODDS_API_KEY",
-      "nota": "Ligas activas detectadas: NCAA, NFL, Premier League, LaLiga, Champions League, Europa League. Partidos cargados (próximas 24h): 14 | Créditos restantes: 467."
+      "nota": "Ligas activas detectadas: NCAA, NFL, Premier League, LaLiga, Champions League, Europa League. Partidos cargados (próximas 24h): 12 | Créditos restantes: 455."
     },
     {
       "nombre": "API de estadísticas (córners, tarjetas, jugadores)",
@@ -30,273 +30,135 @@
     "futbol": {
       "nombre": "Fútbol",
       "imagen": "img/futbol.jpg",
-      "partidos_hoy_count": 7,
-      "partidos_total_count": 7,
+      "partidos_hoy_count": 3,
+      "partidos_total_count": 3,
       "recomendadas": [
         {
-          "partido_id": "a9308d139486c3c9767c76add61aada4",
+          "partido_id": "35e5fdddd98872b3c4efe4a58ce46563",
           "liga": "Premier League",
           "destacada": false,
-          "local": "Ipswich Town",
-          "visitante": "Brentford",
-          "fecha_utc": "2026-12-26T15:00:00Z",
+          "local": "Coventry City",
+          "visitante": "Chelsea",
+          "fecha_utc": "2026-12-27T14:00:00Z",
           "es_hoy": true,
           "mercado": "Ganador del partido",
-          "seleccion": "Ipswich Town (Betfair)",
-          "cuota": 5.0,
-          "prob_estimada": 0.2107,
-          "prob_implicita": 0.2,
+          "seleccion": "Coventry City (Betfair)",
+          "cuota": 5.5,
+          "prob_estimada": 0.1902,
+          "prob_implicita": 0.1818,
           "prob_push": 0.0,
-          "ev": 0.0533,
-          "cuota_minima": 4.75,
+          "ev": 0.0463,
+          "cuota_minima": 5.26,
           "mercados_activos": 2,
           "mercados_totales": 5,
           "opciones_evaluadas": 5,
-          "motivo": "Con cuota 5.00 (prob. implícita 20.0%), el consenso sin margen estima 21.1% de acierto (+1.1 pp de ventaja → +5.3% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Menos de 2.5 (1xBet), cuota 2.45, EV -1.4%).",
+          "motivo": "Con cuota 5.50 (prob. implícita 18.2%), el consenso sin margen estima 19.0% de acierto (+0.8 pp de ventaja → +4.6% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Menos de 2.5 (Matchbook), cuota 2.40, EV +1.8%).",
           "fuente_url": "",
-          "ranking_detalle": "Puesto #1 de 6 partidos con +EV (próximas 24h). Superó el corte del Top 5 frente a Tottenham Hotspur vs Bournemouth (Ganador del partido: +1.4% EV)."
+          "ranking_detalle": "Puesto #1 de 2 partidos con +EV (próximas 24h)."
         },
         {
-          "partido_id": "7064340b123ba9c9621fc6e531258efa",
+          "partido_id": "66cb0f1b125af7ca4659af3183762b24",
           "liga": "Premier League",
           "destacada": false,
-          "local": "Everton",
-          "visitante": "Sunderland",
-          "fecha_utc": "2026-12-26T15:00:00Z",
+          "local": "Crystal Palace",
+          "visitante": "Arsenal",
+          "fecha_utc": "2026-12-27T19:00:00Z",
           "es_hoy": true,
           "mercado": "Ganador del partido",
-          "seleccion": "Sunderland (Unibet (SE))",
-          "cuota": 4.7,
-          "prob_estimada": 0.2228,
-          "prob_implicita": 0.2128,
+          "seleccion": "Crystal Palace (Unibet (NL))",
+          "cuota": 9.0,
+          "prob_estimada": 0.114,
+          "prob_implicita": 0.1111,
           "prob_push": 0.0,
-          "ev": 0.0469,
-          "cuota_minima": 4.49,
+          "ev": 0.0259,
+          "cuota_minima": 8.77,
           "mercados_activos": 2,
           "mercados_totales": 5,
           "opciones_evaluadas": 5,
-          "motivo": "Con cuota 4.70 (prob. implícita 21.3%), el consenso sin margen estima 22.3% de acierto (+1.0 pp de ventaja → +4.7% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Más de 2.5 (BetAnything), cuota 2.20, EV +0.8%).",
-          "fuente_url": "https://www.unibet.se/betting/sports/event/1028072754",
-          "ranking_detalle": "Puesto #2 de 6 partidos con +EV (próximas 24h). Superó el corte del Top 5 frente a Tottenham Hotspur vs Bournemouth (Ganador del partido: +1.4% EV)."
-        },
-        {
-          "partido_id": "ea74062cacb8d0c5b9267b578f2c63db",
-          "liga": "Premier League",
-          "destacada": false,
-          "local": "Newcastle United",
-          "visitante": "Manchester City",
-          "fecha_utc": "2026-12-26T20:00:00Z",
-          "es_hoy": true,
-          "mercado": "Ganador del partido",
-          "seleccion": "Newcastle United (Unibet (NL))",
-          "cuota": 3.8,
-          "prob_estimada": 0.2754,
-          "prob_implicita": 0.2632,
-          "prob_push": 0.0,
-          "ev": 0.0466,
-          "cuota_minima": 3.63,
-          "mercados_activos": 2,
-          "mercados_totales": 5,
-          "opciones_evaluadas": 5,
-          "motivo": "Con cuota 3.80 (prob. implícita 26.3%), el consenso sin margen estima 27.5% de acierto (+1.2 pp de ventaja → +4.7% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Más de 2.5 (Unibet (SE)), cuota 1.56, EV -4.7%).",
+          "motivo": "Con cuota 9.00 (prob. implícita 11.1%), el consenso sin margen estima 11.4% de acierto (+0.3 pp de ventaja → +2.6% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Menos de 2.5 (1xBet), cuota 2.46, EV -0.2%).",
           "fuente_url": "",
-          "ranking_detalle": "Puesto #3 de 6 partidos con +EV (próximas 24h). Superó el corte del Top 5 frente a Tottenham Hotspur vs Bournemouth (Ganador del partido: +1.4% EV)."
-        },
-        {
-          "partido_id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
-          "liga": "Premier League",
-          "destacada": false,
-          "local": "Aston Villa",
-          "visitante": "Leeds United",
-          "fecha_utc": "2026-12-26T12:30:00Z",
-          "es_hoy": true,
-          "mercado": "Ganador del partido",
-          "seleccion": "Empate (Unibet (NL))",
-          "cuota": 3.7,
-          "prob_estimada": 0.2758,
-          "prob_implicita": 0.2703,
-          "prob_push": 0.0,
-          "ev": 0.0205,
-          "cuota_minima": 3.63,
-          "mercados_activos": 2,
-          "mercados_totales": 5,
-          "opciones_evaluadas": 5,
-          "motivo": "Con cuota 3.70 (prob. implícita 27.0%), el consenso sin margen estima 27.6% de acierto (+0.6 pp de ventaja → +2.1% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Más de 2.5 (1xBet), cuota 1.86, EV -0.4%).",
-          "fuente_url": "",
-          "ranking_detalle": "Puesto #4 de 6 partidos con +EV (próximas 24h). Superó el corte del Top 5 frente a Tottenham Hotspur vs Bournemouth (Ganador del partido: +1.4% EV)."
-        },
-        {
-          "partido_id": "680ffa7384c1137e4ff2049506e55af2",
-          "liga": "Premier League",
-          "destacada": false,
-          "local": "Hull City",
-          "visitante": "Liverpool",
-          "fecha_utc": "2026-12-26T17:30:00Z",
-          "es_hoy": true,
-          "mercado": "Ganador del partido",
-          "seleccion": "Liverpool (1xBet)",
-          "cuota": 1.53,
-          "prob_estimada": 0.6633,
-          "prob_implicita": 0.6536,
-          "prob_push": 0.0,
-          "ev": 0.0149,
-          "cuota_minima": 1.51,
-          "mercados_activos": 2,
-          "mercados_totales": 5,
-          "opciones_evaluadas": 5,
-          "motivo": "Con cuota 1.53 (prob. implícita 65.4%), el consenso sin margen estima 66.3% de acierto (+1.0 pp de ventaja → +1.5% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Más de 2.5 (Betsson), cuota 1.41, EV -4.4%).",
-          "fuente_url": "https://1xbet.com/en/line/football/88637-england-premier-league/400097225-hull-city-liverpool",
-          "ranking_detalle": "Puesto #5 de 6 partidos con +EV (próximas 24h). Superó el corte del Top 5 frente a Tottenham Hotspur vs Bournemouth (Ganador del partido: +1.4% EV)."
+          "ranking_detalle": "Puesto #2 de 2 partidos con +EV (próximas 24h)."
         }
       ],
       "mercados_en_top": {
-        "Ganador del partido": 5
+        "Ganador del partido": 2
       },
       "recomendadas_todos": [
         {
-          "partido_id": "a9308d139486c3c9767c76add61aada4",
+          "partido_id": "35e5fdddd98872b3c4efe4a58ce46563",
           "liga": "Premier League",
           "destacada": false,
-          "local": "Ipswich Town",
-          "visitante": "Brentford",
-          "fecha_utc": "2026-12-26T15:00:00Z",
+          "local": "Coventry City",
+          "visitante": "Chelsea",
+          "fecha_utc": "2026-12-27T14:00:00Z",
           "es_hoy": true,
           "mercado": "Ganador del partido",
-          "seleccion": "Ipswich Town (Betfair)",
-          "cuota": 5.0,
-          "prob_estimada": 0.2107,
-          "prob_implicita": 0.2,
+          "seleccion": "Coventry City (Betfair)",
+          "cuota": 5.5,
+          "prob_estimada": 0.1902,
+          "prob_implicita": 0.1818,
           "prob_push": 0.0,
-          "ev": 0.0533,
-          "cuota_minima": 4.75,
+          "ev": 0.0463,
+          "cuota_minima": 5.26,
           "mercados_activos": 2,
           "mercados_totales": 5,
           "opciones_evaluadas": 5,
-          "motivo": "Con cuota 5.00 (prob. implícita 20.0%), el consenso sin margen estima 21.1% de acierto (+1.1 pp de ventaja → +5.3% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Menos de 2.5 (1xBet), cuota 2.45, EV -1.4%).",
+          "motivo": "Con cuota 5.50 (prob. implícita 18.2%), el consenso sin margen estima 19.0% de acierto (+0.8 pp de ventaja → +4.6% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Menos de 2.5 (Matchbook), cuota 2.40, EV +1.8%).",
           "fuente_url": "",
-          "ranking_detalle": "Puesto #1 de 6 partidos con +EV (próximas 24h). Superó el corte del Top 5 frente a Tottenham Hotspur vs Bournemouth (Ganador del partido: +1.4% EV)."
+          "ranking_detalle": "Puesto #1 de 2 partidos con +EV (próximas 24h)."
         },
         {
-          "partido_id": "7064340b123ba9c9621fc6e531258efa",
+          "partido_id": "66cb0f1b125af7ca4659af3183762b24",
           "liga": "Premier League",
           "destacada": false,
-          "local": "Everton",
-          "visitante": "Sunderland",
-          "fecha_utc": "2026-12-26T15:00:00Z",
+          "local": "Crystal Palace",
+          "visitante": "Arsenal",
+          "fecha_utc": "2026-12-27T19:00:00Z",
           "es_hoy": true,
           "mercado": "Ganador del partido",
-          "seleccion": "Sunderland (Unibet (SE))",
-          "cuota": 4.7,
-          "prob_estimada": 0.2228,
-          "prob_implicita": 0.2128,
+          "seleccion": "Crystal Palace (Unibet (NL))",
+          "cuota": 9.0,
+          "prob_estimada": 0.114,
+          "prob_implicita": 0.1111,
           "prob_push": 0.0,
-          "ev": 0.0469,
-          "cuota_minima": 4.49,
+          "ev": 0.0259,
+          "cuota_minima": 8.77,
           "mercados_activos": 2,
           "mercados_totales": 5,
           "opciones_evaluadas": 5,
-          "motivo": "Con cuota 4.70 (prob. implícita 21.3%), el consenso sin margen estima 22.3% de acierto (+1.0 pp de ventaja → +4.7% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Más de 2.5 (BetAnything), cuota 2.20, EV +0.8%).",
-          "fuente_url": "https://www.unibet.se/betting/sports/event/1028072754",
-          "ranking_detalle": "Puesto #2 de 6 partidos con +EV (próximas 24h). Superó el corte del Top 5 frente a Tottenham Hotspur vs Bournemouth (Ganador del partido: +1.4% EV)."
-        },
-        {
-          "partido_id": "ea74062cacb8d0c5b9267b578f2c63db",
-          "liga": "Premier League",
-          "destacada": false,
-          "local": "Newcastle United",
-          "visitante": "Manchester City",
-          "fecha_utc": "2026-12-26T20:00:00Z",
-          "es_hoy": true,
-          "mercado": "Ganador del partido",
-          "seleccion": "Newcastle United (Unibet (NL))",
-          "cuota": 3.8,
-          "prob_estimada": 0.2754,
-          "prob_implicita": 0.2632,
-          "prob_push": 0.0,
-          "ev": 0.0466,
-          "cuota_minima": 3.63,
-          "mercados_activos": 2,
-          "mercados_totales": 5,
-          "opciones_evaluadas": 5,
-          "motivo": "Con cuota 3.80 (prob. implícita 26.3%), el consenso sin margen estima 27.5% de acierto (+1.2 pp de ventaja → +4.7% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Más de 2.5 (Unibet (SE)), cuota 1.56, EV -4.7%).",
+          "motivo": "Con cuota 9.00 (prob. implícita 11.1%), el consenso sin margen estima 11.4% de acierto (+0.3 pp de ventaja → +2.6% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Menos de 2.5 (1xBet), cuota 2.46, EV -0.2%).",
           "fuente_url": "",
-          "ranking_detalle": "Puesto #3 de 6 partidos con +EV (próximas 24h). Superó el corte del Top 5 frente a Tottenham Hotspur vs Bournemouth (Ganador del partido: +1.4% EV)."
-        },
-        {
-          "partido_id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
-          "liga": "Premier League",
-          "destacada": false,
-          "local": "Aston Villa",
-          "visitante": "Leeds United",
-          "fecha_utc": "2026-12-26T12:30:00Z",
-          "es_hoy": true,
-          "mercado": "Ganador del partido",
-          "seleccion": "Empate (Unibet (NL))",
-          "cuota": 3.7,
-          "prob_estimada": 0.2758,
-          "prob_implicita": 0.2703,
-          "prob_push": 0.0,
-          "ev": 0.0205,
-          "cuota_minima": 3.63,
-          "mercados_activos": 2,
-          "mercados_totales": 5,
-          "opciones_evaluadas": 5,
-          "motivo": "Con cuota 3.70 (prob. implícita 27.0%), el consenso sin margen estima 27.6% de acierto (+0.6 pp de ventaja → +2.1% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Más de 2.5 (1xBet), cuota 1.86, EV -0.4%).",
-          "fuente_url": "",
-          "ranking_detalle": "Puesto #4 de 6 partidos con +EV (próximas 24h). Superó el corte del Top 5 frente a Tottenham Hotspur vs Bournemouth (Ganador del partido: +1.4% EV)."
-        },
-        {
-          "partido_id": "680ffa7384c1137e4ff2049506e55af2",
-          "liga": "Premier League",
-          "destacada": false,
-          "local": "Hull City",
-          "visitante": "Liverpool",
-          "fecha_utc": "2026-12-26T17:30:00Z",
-          "es_hoy": true,
-          "mercado": "Ganador del partido",
-          "seleccion": "Liverpool (1xBet)",
-          "cuota": 1.53,
-          "prob_estimada": 0.6633,
-          "prob_implicita": 0.6536,
-          "prob_push": 0.0,
-          "ev": 0.0149,
-          "cuota_minima": 1.51,
-          "mercados_activos": 2,
-          "mercados_totales": 5,
-          "opciones_evaluadas": 5,
-          "motivo": "Con cuota 1.53 (prob. implícita 65.4%), el consenso sin margen estima 66.3% de acierto (+1.0 pp de ventaja → +1.5% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Más de 2.5 (Betsson), cuota 1.41, EV -4.4%).",
-          "fuente_url": "https://1xbet.com/en/line/football/88637-england-premier-league/400097225-hull-city-liverpool",
-          "ranking_detalle": "Puesto #5 de 6 partidos con +EV (próximas 24h). Superó el corte del Top 5 frente a Tottenham Hotspur vs Bournemouth (Ganador del partido: +1.4% EV)."
+          "ranking_detalle": "Puesto #2 de 2 partidos con +EV (próximas 24h)."
         }
       ],
       "mercados_en_top_todos": {
-        "Ganador del partido": 5
+        "Ganador del partido": 2
       },
       "partidos": [
         {
-          "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+          "id": "35e5fdddd98872b3c4efe4a58ce46563",
           "liga": "Premier League",
           "destacada": false,
-          "local": "Aston Villa",
-          "visitante": "Leeds United",
-          "fecha_utc": "2026-12-26T12:30:00Z",
-          "fecha_madrid": "2026-12-26",
+          "local": "Coventry City",
+          "visitante": "Chelsea",
+          "fecha_utc": "2026-12-27T14:00:00Z",
+          "fecha_madrid": "2026-12-27",
           "es_hoy": true,
           "estadisticas_resumen": [
             {
               "label": "Prob. justa (sin margen)",
-              "local": "45.0%",
-              "visitante": "27.4%"
+              "local": "19.0%",
+              "visitante": "58.1%"
             },
             {
               "label": "Prob. justa empate",
-              "local": "27.6%",
+              "local": "22.9%",
               "visitante": "—"
             },
             {
               "label": "Mejor cuota H2H",
-              "local": "2.20",
-              "visitante": "3.70"
+              "local": "5.50",
+              "visitante": "1.72"
             },
             {
               "label": "Casas comparadas",
@@ -308,17 +170,17 @@
           "mejor_apuesta": {
             "estado": "Recomendada",
             "mercado": "Ganador del partido",
-            "seleccion": "Empate (Unibet (NL))",
-            "cuota": 3.7,
-            "prob_estimada": 0.2758,
-            "prob_implicita": 0.2703,
+            "seleccion": "Coventry City (Betfair)",
+            "cuota": 5.5,
+            "prob_estimada": 0.1902,
+            "prob_implicita": 0.1818,
             "prob_push": 0.0,
-            "ev": 0.0205,
-            "cuota_minima": 3.63,
+            "ev": 0.0463,
+            "cuota_minima": 5.26,
             "mercados_activos": 2,
             "mercados_totales": 5,
             "opciones_evaluadas": 5,
-            "motivo": "Con cuota 3.70 (prob. implícita 27.0%), el consenso sin margen estima 27.6% de acierto (+0.6 pp de ventaja → +2.1% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Más de 2.5 (1xBet), cuota 1.86, EV -0.4%).",
+            "motivo": "Con cuota 5.50 (prob. implícita 18.2%), el consenso sin margen estima 19.0% de acierto (+0.8 pp de ventaja → +4.6% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Menos de 2.5 (Matchbook), cuota 2.40, EV +1.8%).",
             "link": ""
           },
           "mercados": [
@@ -328,183 +190,39 @@
               "nota": "Referencia sin margen: Pinnacle",
               "opciones": [
                 {
-                  "seleccion": "Aston Villa (GTbets)",
-                  "prob_estimada": 0.4499,
+                  "seleccion": "Coventry City (Betfair)",
+                  "prob_estimada": 0.1902,
                   "prob_push": 0.0,
-                  "cuota": 2.2,
-                  "prob_implicita": 0.4545,
-                  "ev": -0.0101,
-                  "cuota_minima": 2.22,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "GTbets",
-                  "link": ""
-                },
-                {
-                  "seleccion": "Empate (Unibet (NL))",
-                  "prob_estimada": 0.2758,
-                  "prob_push": 0.0,
-                  "cuota": 3.7,
-                  "prob_implicita": 0.2703,
-                  "ev": 0.0205,
-                  "cuota_minima": 3.63,
+                  "cuota": 5.5,
+                  "prob_implicita": 0.1818,
+                  "ev": 0.0463,
+                  "cuota_minima": 5.26,
                   "etiqueta": "Recomendada",
-                  "casa": "Unibet (NL)",
-                  "link": ""
-                },
-                {
-                  "seleccion": "Leeds United (Betfair)",
-                  "prob_estimada": 0.2743,
-                  "prob_push": 0.0,
-                  "cuota": 3.7,
-                  "prob_implicita": 0.2703,
-                  "ev": 0.0148,
-                  "cuota_minima": 3.65,
-                  "etiqueta": "Recomendada",
-                  "casa": "Betfair",
-                  "link": ""
-                }
-              ]
-            },
-            {
-              "nombre": "Ambos marcan",
-              "estado": "Sin datos",
-              "nota": "Requiere llamada extra por evento (/events/{id}/odds) en The Odds API.",
-              "opciones": []
-            },
-            {
-              "nombre": "Más/menos de 2,5 goles",
-              "estado": "OK",
-              "nota": "Línea principal 2.5 · Referencia sin margen: Pinnacle.",
-              "opciones": [
-                {
-                  "seleccion": "Más de 2.5 (1xBet)",
-                  "prob_estimada": 0.5357,
-                  "prob_push": 0.0,
-                  "cuota": 1.86,
-                  "prob_implicita": 0.5376,
-                  "ev": -0.0036,
-                  "cuota_minima": 1.87,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "1xBet",
-                  "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400097162-aston-villa-leeds-united"
-                },
-                {
-                  "seleccion": "Menos de 2.5 (1xBet)",
-                  "prob_estimada": 0.4643,
-                  "prob_push": 0.0,
-                  "cuota": 2.1,
-                  "prob_implicita": 0.4762,
-                  "ev": -0.025,
-                  "cuota_minima": 2.15,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "1xBet",
-                  "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400097162-aston-villa-leeds-united"
-                }
-              ]
-            },
-            {
-              "nombre": "Cantidad de córners",
-              "estado": "Sin datos",
-              "nota": "Requiere proveedor externo de estadísticas de córners.",
-              "opciones": []
-            },
-            {
-              "nombre": "Cantidad de tarjetas (amarillas y rojas)",
-              "estado": "Sin datos",
-              "nota": "Requiere proveedor externo de estadísticas de tarjetas.",
-              "opciones": []
-            }
-          ],
-          "fuente_url": ""
-        },
-        {
-          "id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
-          "liga": "Premier League",
-          "destacada": false,
-          "local": "Tottenham Hotspur",
-          "visitante": "Bournemouth",
-          "fecha_utc": "2026-12-26T15:00:00Z",
-          "fecha_madrid": "2026-12-26",
-          "es_hoy": true,
-          "estadisticas_resumen": [
-            {
-              "label": "Prob. justa (sin margen)",
-              "local": "42.1%",
-              "visitante": "30.3%"
-            },
-            {
-              "label": "Prob. justa empate",
-              "local": "27.6%",
-              "visitante": "—"
-            },
-            {
-              "label": "Mejor cuota H2H",
-              "local": "2.32",
-              "visitante": "3.30"
-            },
-            {
-              "label": "Casas comparadas",
-              "local": "25",
-              "visitante": "—"
-            }
-          ],
-          "jugadores": [],
-          "mejor_apuesta": {
-            "estado": "Recomendada",
-            "mercado": "Ganador del partido",
-            "seleccion": "Empate (1xBet)",
-            "cuota": 3.67,
-            "prob_estimada": 0.2764,
-            "prob_implicita": 0.2725,
-            "prob_push": 0.0,
-            "ev": 0.0144,
-            "cuota_minima": 3.62,
-            "mercados_activos": 2,
-            "mercados_totales": 5,
-            "opciones_evaluadas": 5,
-            "motivo": "Con cuota 3.67 (prob. implícita 27.3%), el consenso sin margen estima 27.6% de acierto (+0.4 pp de ventaja → +1.4% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Más de 2.5 (1xBet), cuota 1.83, EV +0.2%).",
-            "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400097160-tottenham-hotspur-bournemouth"
-          },
-          "mercados": [
-            {
-              "nombre": "Ganador del partido",
-              "estado": "OK",
-              "nota": "Referencia sin margen: Pinnacle",
-              "opciones": [
-                {
-                  "seleccion": "Tottenham Hotspur (Betfair)",
-                  "prob_estimada": 0.4206,
-                  "prob_push": 0.0,
-                  "cuota": 2.32,
-                  "prob_implicita": 0.431,
-                  "ev": -0.0243,
-                  "cuota_minima": 2.38,
-                  "etiqueta": "Sin ventaja",
                   "casa": "Betfair",
                   "link": ""
                 },
                 {
                   "seleccion": "Empate (1xBet)",
-                  "prob_estimada": 0.2764,
+                  "prob_estimada": 0.2288,
                   "prob_push": 0.0,
-                  "cuota": 3.67,
-                  "prob_implicita": 0.2725,
-                  "ev": 0.0144,
-                  "cuota_minima": 3.62,
-                  "etiqueta": "Recomendada",
+                  "cuota": 4.37,
+                  "prob_implicita": 0.2288,
+                  "ev": -0.0001,
+                  "cuota_minima": 4.37,
+                  "etiqueta": "Sin ventaja",
                   "casa": "1xBet",
-                  "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400097160-tottenham-hotspur-bournemouth"
+                  "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400097348-coventry-city-chelsea"
                 },
                 {
-                  "seleccion": "Bournemouth (Betfair)",
-                  "prob_estimada": 0.303,
+                  "seleccion": "Chelsea (GTbets)",
+                  "prob_estimada": 0.5809,
                   "prob_push": 0.0,
-                  "cuota": 3.3,
-                  "prob_implicita": 0.303,
-                  "ev": -0.0,
-                  "cuota_minima": 3.3,
+                  "cuota": 1.72,
+                  "prob_implicita": 0.5814,
+                  "ev": -0.0008,
+                  "cuota_minima": 1.72,
                   "etiqueta": "Sin ventaja",
-                  "casa": "Betfair",
+                  "casa": "GTbets",
                   "link": ""
                 }
               ]
@@ -518,175 +236,31 @@
             {
               "nombre": "Más/menos de 2,5 goles",
               "estado": "OK",
-              "nota": "Línea principal 2.5 · Consenso sin margen (15 casas).",
+              "nota": "Línea principal 2.5 · Consenso sin margen (13 casas).",
               "opciones": [
                 {
                   "seleccion": "Más de 2.5 (1xBet)",
-                  "prob_estimada": 0.5476,
+                  "prob_estimada": 0.5757,
                   "prob_push": 0.0,
-                  "cuota": 1.83,
-                  "prob_implicita": 0.5464,
-                  "ev": 0.0021,
-                  "cuota_minima": 1.83,
-                  "etiqueta": "Valor bajo",
+                  "cuota": 1.71,
+                  "prob_implicita": 0.5848,
+                  "ev": -0.0156,
+                  "cuota_minima": 1.74,
+                  "etiqueta": "Sin ventaja",
                   "casa": "1xBet",
-                  "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400097160-tottenham-hotspur-bournemouth"
+                  "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400097348-coventry-city-chelsea"
                 },
                 {
-                  "seleccion": "Menos de 2.5 (Tipico)",
-                  "prob_estimada": 0.4524,
+                  "seleccion": "Menos de 2.5 (Matchbook)",
+                  "prob_estimada": 0.4243,
                   "prob_push": 0.0,
-                  "cuota": 2.2,
-                  "prob_implicita": 0.4545,
-                  "ev": -0.0047,
-                  "cuota_minima": 2.21,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Tipico",
-                  "link": ""
-                }
-              ]
-            },
-            {
-              "nombre": "Cantidad de córners",
-              "estado": "Sin datos",
-              "nota": "Requiere proveedor externo de estadísticas de córners.",
-              "opciones": []
-            },
-            {
-              "nombre": "Cantidad de tarjetas (amarillas y rojas)",
-              "estado": "Sin datos",
-              "nota": "Requiere proveedor externo de estadísticas de tarjetas.",
-              "opciones": []
-            }
-          ],
-          "fuente_url": "https://1xbet.com/en/line/football/88637-england-premier-league/400097160-tottenham-hotspur-bournemouth"
-        },
-        {
-          "id": "a9308d139486c3c9767c76add61aada4",
-          "liga": "Premier League",
-          "destacada": false,
-          "local": "Ipswich Town",
-          "visitante": "Brentford",
-          "fecha_utc": "2026-12-26T15:00:00Z",
-          "fecha_madrid": "2026-12-26",
-          "es_hoy": true,
-          "estadisticas_resumen": [
-            {
-              "label": "Prob. justa (sin margen)",
-              "local": "21.1%",
-              "visitante": "55.8%"
-            },
-            {
-              "label": "Prob. justa empate",
-              "local": "23.1%",
-              "visitante": "—"
-            },
-            {
-              "label": "Mejor cuota H2H",
-              "local": "5.00",
-              "visitante": "1.76"
-            },
-            {
-              "label": "Casas comparadas",
-              "local": "25",
-              "visitante": "—"
-            }
-          ],
-          "jugadores": [],
-          "mejor_apuesta": {
-            "estado": "Recomendada",
-            "mercado": "Ganador del partido",
-            "seleccion": "Ipswich Town (Betfair)",
-            "cuota": 5.0,
-            "prob_estimada": 0.2107,
-            "prob_implicita": 0.2,
-            "prob_push": 0.0,
-            "ev": 0.0533,
-            "cuota_minima": 4.75,
-            "mercados_activos": 2,
-            "mercados_totales": 5,
-            "opciones_evaluadas": 5,
-            "motivo": "Con cuota 5.00 (prob. implícita 20.0%), el consenso sin margen estima 21.1% de acierto (+1.1 pp de ventaja → +5.3% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Menos de 2.5 (1xBet), cuota 2.45, EV -1.4%).",
-            "link": ""
-          },
-          "mercados": [
-            {
-              "nombre": "Ganador del partido",
-              "estado": "OK",
-              "nota": "Referencia sin margen: Pinnacle",
-              "opciones": [
-                {
-                  "seleccion": "Ipswich Town (Betfair)",
-                  "prob_estimada": 0.2107,
-                  "prob_push": 0.0,
-                  "cuota": 5.0,
-                  "prob_implicita": 0.2,
-                  "ev": 0.0533,
-                  "cuota_minima": 4.75,
+                  "cuota": 2.4,
+                  "prob_implicita": 0.4167,
+                  "ev": 0.0184,
+                  "cuota_minima": 2.36,
                   "etiqueta": "Recomendada",
-                  "casa": "Betfair",
-                  "link": ""
-                },
-                {
-                  "seleccion": "Empate (Unibet (SE))",
-                  "prob_estimada": 0.2312,
-                  "prob_push": 0.0,
-                  "cuota": 4.35,
-                  "prob_implicita": 0.2299,
-                  "ev": 0.0058,
-                  "cuota_minima": 4.32,
-                  "etiqueta": "Valor bajo",
-                  "casa": "Unibet (SE)",
-                  "link": "https://www.unibet.se/betting/sports/event/1028072762"
-                },
-                {
-                  "seleccion": "Brentford (Betfair)",
-                  "prob_estimada": 0.5581,
-                  "prob_push": 0.0,
-                  "cuota": 1.76,
-                  "prob_implicita": 0.5682,
-                  "ev": -0.0177,
-                  "cuota_minima": 1.79,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Betfair",
-                  "link": ""
-                }
-              ]
-            },
-            {
-              "nombre": "Ambos marcan",
-              "estado": "Sin datos",
-              "nota": "Requiere llamada extra por evento (/events/{id}/odds) en The Odds API.",
-              "opciones": []
-            },
-            {
-              "nombre": "Más/menos de 2,5 goles",
-              "estado": "OK",
-              "nota": "Línea principal 2.5 · Consenso sin margen (9 casas).",
-              "opciones": [
-                {
-                  "seleccion": "Más de 2.5 (1xBet)",
-                  "prob_estimada": 0.5974,
-                  "prob_push": 0.0,
-                  "cuota": 1.65,
-                  "prob_implicita": 0.6061,
-                  "ev": -0.0143,
-                  "cuota_minima": 1.67,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "1xBet",
-                  "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400097158-ipswich-town-brentford"
-                },
-                {
-                  "seleccion": "Menos de 2.5 (1xBet)",
-                  "prob_estimada": 0.4026,
-                  "prob_push": 0.0,
-                  "cuota": 2.45,
-                  "prob_implicita": 0.4082,
-                  "ev": -0.0137,
-                  "cuota_minima": 2.48,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "1xBet",
-                  "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400097158-ipswich-town-brentford"
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/soccer/england/english-premier-league/35113984885100002/"
                 }
               ]
             },
@@ -706,29 +280,29 @@
           "fuente_url": ""
         },
         {
-          "id": "e2a2fa09d2bd02cdc67c863c701b4d39",
+          "id": "5b74cd66d034e40568553b0e702b69f1",
           "liga": "Premier League",
           "destacada": false,
-          "local": "Fulham",
-          "visitante": "Brighton and Hove Albion",
-          "fecha_utc": "2026-12-26T15:00:00Z",
-          "fecha_madrid": "2026-12-26",
+          "local": "Manchester United",
+          "visitante": "Nottingham Forest",
+          "fecha_utc": "2026-12-27T16:30:00Z",
+          "fecha_madrid": "2026-12-27",
           "es_hoy": true,
           "estadisticas_resumen": [
             {
               "label": "Prob. justa (sin margen)",
-              "local": "21.5%",
-              "visitante": "53.0%"
+              "local": "46.2%",
+              "visitante": "27.3%"
             },
             {
               "label": "Prob. justa empate",
-              "local": "25.6%",
+              "local": "26.4%",
               "visitante": "—"
             },
             {
               "label": "Mejor cuota H2H",
-              "local": "4.70",
-              "visitante": "1.89"
+              "local": "2.14",
+              "visitante": "3.65"
             },
             {
               "label": "Casas comparadas",
@@ -751,40 +325,40 @@
               "nota": "Referencia sin margen: Pinnacle",
               "opciones": [
                 {
-                  "seleccion": "Fulham (Betfair)",
-                  "prob_estimada": 0.2146,
+                  "seleccion": "Manchester United (Betfair)",
+                  "prob_estimada": 0.4624,
                   "prob_push": 0.0,
-                  "cuota": 4.7,
-                  "prob_implicita": 0.2128,
-                  "ev": 0.0088,
-                  "cuota_minima": 4.66,
+                  "cuota": 2.14,
+                  "prob_implicita": 0.4673,
+                  "ev": -0.0106,
+                  "cuota_minima": 2.16,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Betfair",
+                  "link": ""
+                },
+                {
+                  "seleccion": "Empate (Betfair)",
+                  "prob_estimada": 0.2644,
+                  "prob_push": 0.0,
+                  "cuota": 3.8,
+                  "prob_implicita": 0.2632,
+                  "ev": 0.0046,
+                  "cuota_minima": 3.78,
                   "etiqueta": "Valor bajo",
                   "casa": "Betfair",
                   "link": ""
                 },
                 {
-                  "seleccion": "Empate (Unibet (NL))",
-                  "prob_estimada": 0.2558,
+                  "seleccion": "Nottingham Forest (Matchbook)",
+                  "prob_estimada": 0.2733,
                   "prob_push": 0.0,
-                  "cuota": 3.9,
-                  "prob_implicita": 0.2564,
-                  "ev": -0.0025,
-                  "cuota_minima": 3.91,
+                  "cuota": 3.65,
+                  "prob_implicita": 0.274,
+                  "ev": -0.0026,
+                  "cuota_minima": 3.66,
                   "etiqueta": "Sin ventaja",
-                  "casa": "Unibet (NL)",
-                  "link": ""
-                },
-                {
-                  "seleccion": "Brighton and Hove Albion (1xBet)",
-                  "prob_estimada": 0.5296,
-                  "prob_push": 0.0,
-                  "cuota": 1.89,
-                  "prob_implicita": 0.5291,
-                  "ev": 0.0009,
-                  "cuota_minima": 1.89,
-                  "etiqueta": "Valor bajo",
-                  "casa": "1xBet",
-                  "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400095233-fulham-brighton-&-hove-albion"
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/soccer/england/english-premier-league/35114077257600002/"
                 }
               ]
             },
@@ -797,31 +371,31 @@
             {
               "nombre": "Más/menos de 2,5 goles",
               "estado": "OK",
-              "nota": "Línea principal 2.5 · Consenso sin margen (16 casas).",
+              "nota": "Línea principal 2.5 · Consenso sin margen (12 casas).",
               "opciones": [
                 {
                   "seleccion": "Más de 2.5 (1xBet)",
-                  "prob_estimada": 0.5306,
+                  "prob_estimada": 0.5763,
                   "prob_push": 0.0,
-                  "cuota": 1.89,
-                  "prob_implicita": 0.5291,
-                  "ev": 0.0028,
-                  "cuota_minima": 1.88,
-                  "etiqueta": "Valor bajo",
+                  "cuota": 1.73,
+                  "prob_implicita": 0.578,
+                  "ev": -0.003,
+                  "cuota_minima": 1.74,
+                  "etiqueta": "Sin ventaja",
                   "casa": "1xBet",
-                  "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400095233-fulham-brighton-&-hove-albion"
+                  "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400097349-manchester-united-nottingham-forest"
                 },
                 {
-                  "seleccion": "Menos de 2.5 (Matchbook)",
-                  "prob_estimada": 0.4694,
+                  "seleccion": "Menos de 2.5 (1xBet)",
+                  "prob_estimada": 0.4237,
                   "prob_push": 0.0,
-                  "cuota": 2.12,
-                  "prob_implicita": 0.4717,
-                  "ev": -0.0048,
-                  "cuota_minima": 2.13,
+                  "cuota": 2.3,
+                  "prob_implicita": 0.4348,
+                  "ev": -0.0255,
+                  "cuota_minima": 2.36,
                   "etiqueta": "Sin ventaja",
-                  "casa": "Matchbook",
-                  "link": "https://www.matchbook.com/events/soccer/england/english-premier-league/35113915630200002/"
+                  "casa": "1xBet",
+                  "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400097349-manchester-united-nottingham-forest"
                 }
               ]
             },
@@ -841,29 +415,29 @@
           "fuente_url": ""
         },
         {
-          "id": "7064340b123ba9c9621fc6e531258efa",
+          "id": "66cb0f1b125af7ca4659af3183762b24",
           "liga": "Premier League",
           "destacada": false,
-          "local": "Everton",
-          "visitante": "Sunderland",
-          "fecha_utc": "2026-12-26T15:00:00Z",
-          "fecha_madrid": "2026-12-26",
+          "local": "Crystal Palace",
+          "visitante": "Arsenal",
+          "fecha_utc": "2026-12-27T19:00:00Z",
+          "fecha_madrid": "2026-12-27",
           "es_hoy": true,
           "estadisticas_resumen": [
             {
               "label": "Prob. justa (sin margen)",
-              "local": "49.5%",
-              "visitante": "22.3%"
+              "local": "11.4%",
+              "visitante": "69.4%"
             },
             {
               "label": "Prob. justa empate",
-              "local": "28.2%",
+              "local": "19.2%",
               "visitante": "—"
             },
             {
               "label": "Mejor cuota H2H",
-              "local": "1.99",
-              "visitante": "4.70"
+              "local": "9.00",
+              "visitante": "1.46"
             },
             {
               "label": "Casas comparadas",
@@ -875,305 +449,17 @@
           "mejor_apuesta": {
             "estado": "Recomendada",
             "mercado": "Ganador del partido",
-            "seleccion": "Sunderland (Unibet (SE))",
-            "cuota": 4.7,
-            "prob_estimada": 0.2228,
-            "prob_implicita": 0.2128,
+            "seleccion": "Crystal Palace (Unibet (NL))",
+            "cuota": 9.0,
+            "prob_estimada": 0.114,
+            "prob_implicita": 0.1111,
             "prob_push": 0.0,
-            "ev": 0.0469,
-            "cuota_minima": 4.49,
+            "ev": 0.0259,
+            "cuota_minima": 8.77,
             "mercados_activos": 2,
             "mercados_totales": 5,
             "opciones_evaluadas": 5,
-            "motivo": "Con cuota 4.70 (prob. implícita 21.3%), el consenso sin margen estima 22.3% de acierto (+1.0 pp de ventaja → +4.7% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Más de 2.5 (BetAnything), cuota 2.20, EV +0.8%).",
-            "link": "https://www.unibet.se/betting/sports/event/1028072754"
-          },
-          "mercados": [
-            {
-              "nombre": "Ganador del partido",
-              "estado": "OK",
-              "nota": "Referencia sin margen: Pinnacle",
-              "opciones": [
-                {
-                  "seleccion": "Everton (Betfair)",
-                  "prob_estimada": 0.4953,
-                  "prob_push": 0.0,
-                  "cuota": 1.99,
-                  "prob_implicita": 0.5025,
-                  "ev": -0.0144,
-                  "cuota_minima": 2.02,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Betfair",
-                  "link": ""
-                },
-                {
-                  "seleccion": "Empate (1xBet)",
-                  "prob_estimada": 0.282,
-                  "prob_push": 0.0,
-                  "cuota": 3.58,
-                  "prob_implicita": 0.2793,
-                  "ev": 0.0095,
-                  "cuota_minima": 3.55,
-                  "etiqueta": "Valor bajo",
-                  "casa": "1xBet",
-                  "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400097163-everton-sunderland"
-                },
-                {
-                  "seleccion": "Sunderland (Unibet (SE))",
-                  "prob_estimada": 0.2228,
-                  "prob_push": 0.0,
-                  "cuota": 4.7,
-                  "prob_implicita": 0.2128,
-                  "ev": 0.0469,
-                  "cuota_minima": 4.49,
-                  "etiqueta": "Recomendada",
-                  "casa": "Unibet (SE)",
-                  "link": "https://www.unibet.se/betting/sports/event/1028072754"
-                }
-              ]
-            },
-            {
-              "nombre": "Ambos marcan",
-              "estado": "Sin datos",
-              "nota": "Requiere llamada extra por evento (/events/{id}/odds) en The Odds API.",
-              "opciones": []
-            },
-            {
-              "nombre": "Más/menos de 2,5 goles",
-              "estado": "OK",
-              "nota": "Línea principal 2.5 · Consenso sin margen (16 casas).",
-              "opciones": [
-                {
-                  "seleccion": "Más de 2.5 (BetAnything)",
-                  "prob_estimada": 0.4584,
-                  "prob_push": 0.0,
-                  "cuota": 2.2,
-                  "prob_implicita": 0.4545,
-                  "ev": 0.0084,
-                  "cuota_minima": 2.18,
-                  "etiqueta": "Valor bajo",
-                  "casa": "BetAnything",
-                  "link": ""
-                },
-                {
-                  "seleccion": "Menos de 2.5 (1xBet)",
-                  "prob_estimada": 0.5416,
-                  "prob_push": 0.0,
-                  "cuota": 1.84,
-                  "prob_implicita": 0.5435,
-                  "ev": -0.0034,
-                  "cuota_minima": 1.85,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "1xBet",
-                  "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400097163-everton-sunderland"
-                }
-              ]
-            },
-            {
-              "nombre": "Cantidad de córners",
-              "estado": "Sin datos",
-              "nota": "Requiere proveedor externo de estadísticas de córners.",
-              "opciones": []
-            },
-            {
-              "nombre": "Cantidad de tarjetas (amarillas y rojas)",
-              "estado": "Sin datos",
-              "nota": "Requiere proveedor externo de estadísticas de tarjetas.",
-              "opciones": []
-            }
-          ],
-          "fuente_url": "https://www.unibet.se/betting/sports/event/1028072754"
-        },
-        {
-          "id": "680ffa7384c1137e4ff2049506e55af2",
-          "liga": "Premier League",
-          "destacada": false,
-          "local": "Hull City",
-          "visitante": "Liverpool",
-          "fecha_utc": "2026-12-26T17:30:00Z",
-          "fecha_madrid": "2026-12-26",
-          "es_hoy": true,
-          "estadisticas_resumen": [
-            {
-              "label": "Prob. justa (sin margen)",
-              "local": "14.8%",
-              "visitante": "66.3%"
-            },
-            {
-              "label": "Prob. justa empate",
-              "local": "18.9%",
-              "visitante": "—"
-            },
-            {
-              "label": "Mejor cuota H2H",
-              "local": "6.80",
-              "visitante": "1.53"
-            },
-            {
-              "label": "Casas comparadas",
-              "local": "25",
-              "visitante": "—"
-            }
-          ],
-          "jugadores": [],
-          "mejor_apuesta": {
-            "estado": "Recomendada",
-            "mercado": "Ganador del partido",
-            "seleccion": "Liverpool (1xBet)",
-            "cuota": 1.53,
-            "prob_estimada": 0.6633,
-            "prob_implicita": 0.6536,
-            "prob_push": 0.0,
-            "ev": 0.0149,
-            "cuota_minima": 1.51,
-            "mercados_activos": 2,
-            "mercados_totales": 5,
-            "opciones_evaluadas": 5,
-            "motivo": "Con cuota 1.53 (prob. implícita 65.4%), el consenso sin margen estima 66.3% de acierto (+1.0 pp de ventaja → +1.5% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Más de 2.5 (Betsson), cuota 1.41, EV -4.4%).",
-            "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400097225-hull-city-liverpool"
-          },
-          "mercados": [
-            {
-              "nombre": "Ganador del partido",
-              "estado": "OK",
-              "nota": "Referencia sin margen: Pinnacle",
-              "opciones": [
-                {
-                  "seleccion": "Hull City (Betfair)",
-                  "prob_estimada": 0.1479,
-                  "prob_push": 0.0,
-                  "cuota": 6.8,
-                  "prob_implicita": 0.1471,
-                  "ev": 0.0055,
-                  "cuota_minima": 6.76,
-                  "etiqueta": "Valor bajo",
-                  "casa": "Betfair",
-                  "link": ""
-                },
-                {
-                  "seleccion": "Empate (Pinnacle)",
-                  "prob_estimada": 0.1888,
-                  "prob_push": 0.0,
-                  "cuota": 5.13,
-                  "prob_implicita": 0.1949,
-                  "ev": -0.0315,
-                  "cuota_minima": 5.3,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Pinnacle",
-                  "link": "https://www.pinnacle.com/en/soccer/england-premier-league/liverpool-vs-hull-city/1642161568/"
-                },
-                {
-                  "seleccion": "Liverpool (1xBet)",
-                  "prob_estimada": 0.6633,
-                  "prob_push": 0.0,
-                  "cuota": 1.53,
-                  "prob_implicita": 0.6536,
-                  "ev": 0.0149,
-                  "cuota_minima": 1.51,
-                  "etiqueta": "Recomendada",
-                  "casa": "1xBet",
-                  "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400097225-hull-city-liverpool"
-                }
-              ]
-            },
-            {
-              "nombre": "Ambos marcan",
-              "estado": "Sin datos",
-              "nota": "Requiere llamada extra por evento (/events/{id}/odds) en The Odds API.",
-              "opciones": []
-            },
-            {
-              "nombre": "Más/menos de 2,5 goles",
-              "estado": "OK",
-              "nota": "Línea principal 2.5 · Consenso sin margen (2 casas).",
-              "opciones": [
-                {
-                  "seleccion": "Más de 2.5 (Betsson)",
-                  "prob_estimada": 0.6781,
-                  "prob_push": 0.0,
-                  "cuota": 1.41,
-                  "prob_implicita": 0.7092,
-                  "ev": -0.0438,
-                  "cuota_minima": 1.47,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Betsson",
-                  "link": "https://www.betsson.com/en/sportsbook/football/england/england-premier-league?tab=liveAndUpcoming&eventId=f-hFRwkzaoQ0GAeUmyFmj-Ug&eti=0&fs=true"
-                },
-                {
-                  "seleccion": "Menos de 2.5 (Betsson)",
-                  "prob_estimada": 0.3219,
-                  "prob_push": 0.0,
-                  "cuota": 2.97,
-                  "prob_implicita": 0.3367,
-                  "ev": -0.044,
-                  "cuota_minima": 3.11,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Betsson",
-                  "link": "https://www.betsson.com/en/sportsbook/football/england/england-premier-league?tab=liveAndUpcoming&eventId=f-hFRwkzaoQ0GAeUmyFmj-Ug&eti=0&fs=true"
-                }
-              ]
-            },
-            {
-              "nombre": "Cantidad de córners",
-              "estado": "Sin datos",
-              "nota": "Requiere proveedor externo de estadísticas de córners.",
-              "opciones": []
-            },
-            {
-              "nombre": "Cantidad de tarjetas (amarillas y rojas)",
-              "estado": "Sin datos",
-              "nota": "Requiere proveedor externo de estadísticas de tarjetas.",
-              "opciones": []
-            }
-          ],
-          "fuente_url": "https://1xbet.com/en/line/football/88637-england-premier-league/400097225-hull-city-liverpool"
-        },
-        {
-          "id": "ea74062cacb8d0c5b9267b578f2c63db",
-          "liga": "Premier League",
-          "destacada": false,
-          "local": "Newcastle United",
-          "visitante": "Manchester City",
-          "fecha_utc": "2026-12-26T20:00:00Z",
-          "fecha_madrid": "2026-12-26",
-          "es_hoy": true,
-          "estadisticas_resumen": [
-            {
-              "label": "Prob. justa (sin margen)",
-              "local": "27.5%",
-              "visitante": "47.3%"
-            },
-            {
-              "label": "Prob. justa empate",
-              "local": "25.1%",
-              "visitante": "—"
-            },
-            {
-              "label": "Mejor cuota H2H",
-              "local": "3.80",
-              "visitante": "2.08"
-            },
-            {
-              "label": "Casas comparadas",
-              "local": "25",
-              "visitante": "—"
-            }
-          ],
-          "jugadores": [],
-          "mejor_apuesta": {
-            "estado": "Recomendada",
-            "mercado": "Ganador del partido",
-            "seleccion": "Newcastle United (Unibet (NL))",
-            "cuota": 3.8,
-            "prob_estimada": 0.2754,
-            "prob_implicita": 0.2632,
-            "prob_push": 0.0,
-            "ev": 0.0466,
-            "cuota_minima": 3.63,
-            "mercados_activos": 2,
-            "mercados_totales": 5,
-            "opciones_evaluadas": 5,
-            "motivo": "Con cuota 3.80 (prob. implícita 26.3%), el consenso sin margen estima 27.5% de acierto (+1.2 pp de ventaja → +4.7% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Más de 2.5 (Unibet (SE)), cuota 1.56, EV -4.7%).",
+            "motivo": "Con cuota 9.00 (prob. implícita 11.1%), el consenso sin margen estima 11.4% de acierto (+0.3 pp de ventaja → +2.6% EV). Supera al resto de mercados del partido; la siguiente opción fue Más/menos de 2,5 goles (Menos de 2.5 (1xBet), cuota 2.46, EV -0.2%).",
             "link": ""
           },
           "mercados": [
@@ -1183,39 +469,39 @@
               "nota": "Referencia sin margen: Pinnacle",
               "opciones": [
                 {
-                  "seleccion": "Newcastle United (Unibet (NL))",
-                  "prob_estimada": 0.2754,
+                  "seleccion": "Crystal Palace (Unibet (NL))",
+                  "prob_estimada": 0.114,
                   "prob_push": 0.0,
-                  "cuota": 3.8,
-                  "prob_implicita": 0.2632,
-                  "ev": 0.0466,
-                  "cuota_minima": 3.63,
+                  "cuota": 9.0,
+                  "prob_implicita": 0.1111,
+                  "ev": 0.0259,
+                  "cuota_minima": 8.77,
                   "etiqueta": "Recomendada",
                   "casa": "Unibet (NL)",
                   "link": ""
                 },
                 {
-                  "seleccion": "Empate (Unibet (NL))",
-                  "prob_estimada": 0.2513,
+                  "seleccion": "Empate (Betfair)",
+                  "prob_estimada": 0.1923,
                   "prob_push": 0.0,
-                  "cuota": 4.1,
-                  "prob_implicita": 0.2439,
-                  "ev": 0.0303,
-                  "cuota_minima": 3.98,
+                  "cuota": 5.3,
+                  "prob_implicita": 0.1887,
+                  "ev": 0.0193,
+                  "cuota_minima": 5.2,
                   "etiqueta": "Recomendada",
-                  "casa": "Unibet (NL)",
-                  "link": ""
-                },
-                {
-                  "seleccion": "Manchester City (Betfair)",
-                  "prob_estimada": 0.4733,
-                  "prob_push": 0.0,
-                  "cuota": 2.08,
-                  "prob_implicita": 0.4808,
-                  "ev": -0.0155,
-                  "cuota_minima": 2.11,
-                  "etiqueta": "Sin ventaja",
                   "casa": "Betfair",
+                  "link": ""
+                },
+                {
+                  "seleccion": "Arsenal (GTbets)",
+                  "prob_estimada": 0.6937,
+                  "prob_push": 0.0,
+                  "cuota": 1.46,
+                  "prob_implicita": 0.6849,
+                  "ev": 0.0128,
+                  "cuota_minima": 1.44,
+                  "etiqueta": "Recomendada",
+                  "casa": "GTbets",
                   "link": ""
                 }
               ]
@@ -1232,28 +518,28 @@
               "nota": "Línea principal 2.5 · Consenso sin margen (6 casas).",
               "opciones": [
                 {
-                  "seleccion": "Más de 2.5 (Unibet (SE))",
-                  "prob_estimada": 0.6112,
+                  "seleccion": "Más de 2.5 (1xBet)",
+                  "prob_estimada": 0.5943,
                   "prob_push": 0.0,
-                  "cuota": 1.56,
-                  "prob_implicita": 0.641,
-                  "ev": -0.0465,
-                  "cuota_minima": 1.64,
+                  "cuota": 1.64,
+                  "prob_implicita": 0.6098,
+                  "ev": -0.0253,
+                  "cuota_minima": 1.68,
                   "etiqueta": "Sin ventaja",
-                  "casa": "Unibet (SE)",
-                  "link": "https://www.unibet.se/betting/sports/event/1028072763"
+                  "casa": "1xBet",
+                  "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400097350-crystal-palace-arsenal"
                 },
                 {
-                  "seleccion": "Menos de 2.5 (Unibet (SE))",
-                  "prob_estimada": 0.3888,
+                  "seleccion": "Menos de 2.5 (1xBet)",
+                  "prob_estimada": 0.4057,
                   "prob_push": 0.0,
-                  "cuota": 2.45,
-                  "prob_implicita": 0.4082,
-                  "ev": -0.0475,
-                  "cuota_minima": 2.57,
+                  "cuota": 2.46,
+                  "prob_implicita": 0.4065,
+                  "ev": -0.002,
+                  "cuota_minima": 2.46,
                   "etiqueta": "Sin ventaja",
-                  "casa": "Unibet (SE)",
-                  "link": "https://www.unibet.se/betting/sports/event/1028072763"
+                  "casa": "1xBet",
+                  "link": "https://1xbet.com/en/line/football/88637-england-premier-league/400097350-crystal-palace-arsenal"
                 }
               ]
             },
@@ -1277,828 +563,247 @@
     "americano": {
       "nombre": "Fútbol americano",
       "imagen": "img/nfl.jpg",
-      "partidos_hoy_count": 7,
-      "partidos_total_count": 7,
+      "partidos_hoy_count": 9,
+      "partidos_total_count": 9,
       "recomendadas": [
         {
-          "partido_id": "ca8982dccb6c3ae01525800317287f02",
+          "partido_id": "8fd00347b6d77ce384d83cba814430d7",
           "liga": "NFL",
           "destacada": true,
-          "local": "Indianapolis Colts",
-          "visitante": "Cincinnati Bengals",
-          "fecha_utc": "2026-12-26T21:30:00Z",
+          "local": "New Orleans Saints",
+          "visitante": "Arizona Cardinals",
+          "fecha_utc": "2026-12-27T18:00:00Z",
           "es_hoy": true,
           "mercado": "Ganador del partido",
-          "seleccion": "Indianapolis Colts (Matchbook)",
-          "cuota": 4.8,
-          "prob_estimada": 0.2242,
-          "prob_implicita": 0.2083,
+          "seleccion": "Arizona Cardinals (MyBookie.ag)",
+          "cuota": 3.8,
+          "prob_estimada": 0.2786,
+          "prob_implicita": 0.2632,
           "prob_push": 0.0,
-          "ev": 0.0763,
-          "cuota_minima": 4.46,
+          "ev": 0.0586,
+          "cuota_minima": 3.59,
           "mercados_activos": 3,
           "mercados_totales": 7,
           "opciones_evaluadas": 6,
-          "motivo": "Con cuota 4.80 (prob. implícita 20.8%), el consenso sin margen estima 22.4% de acierto (+1.6 pp de ventaja → +7.6% EV). Supera al resto de mercados del partido; la siguiente opción fue Over/Under total de puntos (Más de 53.5 (Matchbook), cuota 1.95, EV -1.2%).",
-          "fuente_url": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828859946700023/",
-          "ranking_detalle": "Puesto #1 de 3 partidos con +EV (próximas 24h)."
+          "motivo": "Con cuota 3.80 (prob. implícita 26.3%), el consenso sin margen estima 27.9% de acierto (+1.5 pp de ventaja → +5.9% EV). Supera al resto de mercados del partido; la siguiente opción fue Over/Under total de puntos (Menos de 44.5 (GTbets), cuota 1.96, EV -2.2%).",
+          "fuente_url": "",
+          "ranking_detalle": "Puesto #1 de 4 partidos con +EV (próximas 24h)."
         },
         {
-          "partido_id": "59f9bd5bf7d7825ad41dc7ac9d7a331d",
-          "liga": "NCAA",
-          "destacada": false,
-          "local": "Pittsburgh Panthers",
-          "visitante": "James Madison Dukes",
-          "fecha_utc": "2026-12-26T19:00:00Z",
+          "partido_id": "0f23afce92c2f0af28973c0a7533763e",
+          "liga": "NFL",
+          "destacada": true,
+          "local": "Baltimore Ravens",
+          "visitante": "Cleveland Browns",
+          "fecha_utc": "2026-12-27T18:00:00Z",
           "es_hoy": true,
-          "mercado": "Ganador del partido",
-          "seleccion": "Pittsburgh Panthers (Betfair)",
-          "cuota": 3.55,
-          "prob_estimada": 0.2981,
-          "prob_implicita": 0.2817,
+          "mercado": "Over/Under total de puntos",
+          "seleccion": "Más de 41.5 (Marathon Bet)",
+          "cuota": 1.95,
+          "prob_estimada": 0.5194,
+          "prob_implicita": 0.5128,
           "prob_push": 0.0,
-          "ev": 0.0581,
-          "cuota_minima": 3.36,
+          "ev": 0.0128,
+          "cuota_minima": 1.93,
           "mercados_activos": 3,
           "mercados_totales": 7,
           "opciones_evaluadas": 6,
-          "motivo": "Con cuota 3.55 (prob. implícita 28.2%), el consenso sin margen estima 29.8% de acierto (+1.6 pp de ventaja → +5.8% EV). Supera al resto de mercados del partido; la siguiente opción fue Hándicap (James Madison Dukes -7 (Coolbet), cuota 1.96, EV -1.8%).",
-          "fuente_url": "",
-          "ranking_detalle": "Puesto #2 de 3 partidos con +EV (próximas 24h)."
+          "motivo": "Con cuota 1.95 (prob. implícita 51.3%), el consenso sin margen estima 51.9% de acierto (+0.7 pp de ventaja → +1.3% EV). Supera al resto de mercados del partido; la siguiente opción fue Ganador del partido (Baltimore Ravens (Betfair), cuota 1.68, EV +0.8%).",
+          "fuente_url": "https://www.marathonbet.com/en/betting/event/american-football/nfl/baltimore-ravens-vs-cleveland-browns",
+          "ranking_detalle": "Puesto #2 de 4 partidos con +EV (próximas 24h)."
         },
         {
-          "partido_id": "81b0c9d71581164c4ad3a7649eb2eb90",
-          "liga": "NCAA",
-          "destacada": false,
-          "local": "North Carolina Tar Heels",
-          "visitante": "Illinois Fighting Illini",
-          "fecha_utc": "2026-12-26T20:30:00Z",
+          "partido_id": "b1c4ec04c3398a9efa25492000858384",
+          "liga": "NFL",
+          "destacada": true,
+          "local": "Dallas Cowboys",
+          "visitante": "Jacksonville Jaguars",
+          "fecha_utc": "2026-12-28T01:20:00Z",
           "es_hoy": true,
           "mercado": "Ganador del partido",
-          "seleccion": "Illinois Fighting Illini (Betfair)",
-          "cuota": 3.6,
-          "prob_estimada": 0.2836,
-          "prob_implicita": 0.2778,
+          "seleccion": "Dallas Cowboys (Matchbook)",
+          "cuota": 2.74,
+          "prob_estimada": 0.3696,
+          "prob_implicita": 0.365,
           "prob_push": 0.0,
-          "ev": 0.021,
-          "cuota_minima": 3.53,
+          "ev": 0.0127,
+          "cuota_minima": 2.71,
           "mercados_activos": 3,
           "mercados_totales": 7,
           "opciones_evaluadas": 6,
-          "motivo": "Con cuota 3.60 (prob. implícita 27.8%), el consenso sin margen estima 28.4% de acierto (+0.6 pp de ventaja → +2.1% EV). Supera al resto de mercados del partido; la siguiente opción fue Hándicap (North Carolina Tar Heels -7.5 (Betsson), cuota 1.99, EV -1.3%).",
+          "motivo": "Con cuota 2.74 (prob. implícita 36.5%), el consenso sin margen estima 37.0% de acierto (+0.5 pp de ventaja → +1.3% EV). Supera al resto de mercados del partido; la siguiente opción fue Hándicap (Jacksonville Jaguars -3.5 (Matchbook), cuota 2.06, EV +0.5%).",
+          "fuente_url": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828997856900023/",
+          "ranking_detalle": "Puesto #3 de 4 partidos con +EV (próximas 24h)."
+        },
+        {
+          "partido_id": "bd13d00f06ad222b0a1b6ea4d0add763",
+          "liga": "NFL",
+          "destacada": true,
+          "local": "Atlanta Falcons",
+          "visitante": "Tampa Bay Buccaneers",
+          "fecha_utc": "2026-12-27T18:00:00Z",
+          "es_hoy": true,
+          "mercado": "Ganador del partido",
+          "seleccion": "Tampa Bay Buccaneers (Betfair)",
+          "cuota": 1.62,
+          "prob_estimada": 0.6247,
+          "prob_implicita": 0.6173,
+          "prob_push": 0.0,
+          "ev": 0.012,
+          "cuota_minima": 1.6,
+          "mercados_activos": 3,
+          "mercados_totales": 7,
+          "opciones_evaluadas": 6,
+          "motivo": "Con cuota 1.62 (prob. implícita 61.7%), el consenso sin margen estima 62.5% de acierto (+0.7 pp de ventaja → +1.2% EV). Supera al resto de mercados del partido; la siguiente opción fue Hándicap (Tampa Bay Buccaneers -3.5 (Matchbook), cuota 2.08, EV -0.0%).",
           "fuente_url": "",
-          "ranking_detalle": "Puesto #3 de 3 partidos con +EV (próximas 24h)."
+          "ranking_detalle": "Puesto #4 de 4 partidos con +EV (próximas 24h)."
         }
       ],
       "mercados_en_top": {
-        "Ganador del partido": 3
+        "Ganador del partido": 3,
+        "Over/Under total de puntos": 1
       },
       "recomendadas_todos": [
         {
-          "partido_id": "ca8982dccb6c3ae01525800317287f02",
+          "partido_id": "8fd00347b6d77ce384d83cba814430d7",
           "liga": "NFL",
           "destacada": true,
-          "local": "Indianapolis Colts",
-          "visitante": "Cincinnati Bengals",
-          "fecha_utc": "2026-12-26T21:30:00Z",
+          "local": "New Orleans Saints",
+          "visitante": "Arizona Cardinals",
+          "fecha_utc": "2026-12-27T18:00:00Z",
           "es_hoy": true,
           "mercado": "Ganador del partido",
-          "seleccion": "Indianapolis Colts (Matchbook)",
-          "cuota": 4.8,
-          "prob_estimada": 0.2242,
-          "prob_implicita": 0.2083,
+          "seleccion": "Arizona Cardinals (MyBookie.ag)",
+          "cuota": 3.8,
+          "prob_estimada": 0.2786,
+          "prob_implicita": 0.2632,
           "prob_push": 0.0,
-          "ev": 0.0763,
-          "cuota_minima": 4.46,
+          "ev": 0.0586,
+          "cuota_minima": 3.59,
           "mercados_activos": 3,
           "mercados_totales": 7,
           "opciones_evaluadas": 6,
-          "motivo": "Con cuota 4.80 (prob. implícita 20.8%), el consenso sin margen estima 22.4% de acierto (+1.6 pp de ventaja → +7.6% EV). Supera al resto de mercados del partido; la siguiente opción fue Over/Under total de puntos (Más de 53.5 (Matchbook), cuota 1.95, EV -1.2%).",
-          "fuente_url": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828859946700023/",
-          "ranking_detalle": "Puesto #1 de 3 partidos con +EV (próximas 24h)."
+          "motivo": "Con cuota 3.80 (prob. implícita 26.3%), el consenso sin margen estima 27.9% de acierto (+1.5 pp de ventaja → +5.9% EV). Supera al resto de mercados del partido; la siguiente opción fue Over/Under total de puntos (Menos de 44.5 (GTbets), cuota 1.96, EV -2.2%).",
+          "fuente_url": "",
+          "ranking_detalle": "Puesto #1 de 4 partidos con +EV (próximas 24h)."
         },
         {
-          "partido_id": "59f9bd5bf7d7825ad41dc7ac9d7a331d",
-          "liga": "NCAA",
-          "destacada": false,
-          "local": "Pittsburgh Panthers",
-          "visitante": "James Madison Dukes",
-          "fecha_utc": "2026-12-26T19:00:00Z",
+          "partido_id": "0f23afce92c2f0af28973c0a7533763e",
+          "liga": "NFL",
+          "destacada": true,
+          "local": "Baltimore Ravens",
+          "visitante": "Cleveland Browns",
+          "fecha_utc": "2026-12-27T18:00:00Z",
           "es_hoy": true,
-          "mercado": "Ganador del partido",
-          "seleccion": "Pittsburgh Panthers (Betfair)",
-          "cuota": 3.55,
-          "prob_estimada": 0.2981,
-          "prob_implicita": 0.2817,
+          "mercado": "Over/Under total de puntos",
+          "seleccion": "Más de 41.5 (Marathon Bet)",
+          "cuota": 1.95,
+          "prob_estimada": 0.5194,
+          "prob_implicita": 0.5128,
           "prob_push": 0.0,
-          "ev": 0.0581,
-          "cuota_minima": 3.36,
+          "ev": 0.0128,
+          "cuota_minima": 1.93,
           "mercados_activos": 3,
           "mercados_totales": 7,
           "opciones_evaluadas": 6,
-          "motivo": "Con cuota 3.55 (prob. implícita 28.2%), el consenso sin margen estima 29.8% de acierto (+1.6 pp de ventaja → +5.8% EV). Supera al resto de mercados del partido; la siguiente opción fue Hándicap (James Madison Dukes -7 (Coolbet), cuota 1.96, EV -1.8%).",
-          "fuente_url": "",
-          "ranking_detalle": "Puesto #2 de 3 partidos con +EV (próximas 24h)."
+          "motivo": "Con cuota 1.95 (prob. implícita 51.3%), el consenso sin margen estima 51.9% de acierto (+0.7 pp de ventaja → +1.3% EV). Supera al resto de mercados del partido; la siguiente opción fue Ganador del partido (Baltimore Ravens (Betfair), cuota 1.68, EV +0.8%).",
+          "fuente_url": "https://www.marathonbet.com/en/betting/event/american-football/nfl/baltimore-ravens-vs-cleveland-browns",
+          "ranking_detalle": "Puesto #2 de 4 partidos con +EV (próximas 24h)."
         },
         {
-          "partido_id": "81b0c9d71581164c4ad3a7649eb2eb90",
-          "liga": "NCAA",
-          "destacada": false,
-          "local": "North Carolina Tar Heels",
-          "visitante": "Illinois Fighting Illini",
-          "fecha_utc": "2026-12-26T20:30:00Z",
+          "partido_id": "b1c4ec04c3398a9efa25492000858384",
+          "liga": "NFL",
+          "destacada": true,
+          "local": "Dallas Cowboys",
+          "visitante": "Jacksonville Jaguars",
+          "fecha_utc": "2026-12-28T01:20:00Z",
           "es_hoy": true,
           "mercado": "Ganador del partido",
-          "seleccion": "Illinois Fighting Illini (Betfair)",
-          "cuota": 3.6,
-          "prob_estimada": 0.2836,
-          "prob_implicita": 0.2778,
+          "seleccion": "Dallas Cowboys (Matchbook)",
+          "cuota": 2.74,
+          "prob_estimada": 0.3696,
+          "prob_implicita": 0.365,
           "prob_push": 0.0,
-          "ev": 0.021,
-          "cuota_minima": 3.53,
+          "ev": 0.0127,
+          "cuota_minima": 2.71,
           "mercados_activos": 3,
           "mercados_totales": 7,
           "opciones_evaluadas": 6,
-          "motivo": "Con cuota 3.60 (prob. implícita 27.8%), el consenso sin margen estima 28.4% de acierto (+0.6 pp de ventaja → +2.1% EV). Supera al resto de mercados del partido; la siguiente opción fue Hándicap (North Carolina Tar Heels -7.5 (Betsson), cuota 1.99, EV -1.3%).",
+          "motivo": "Con cuota 2.74 (prob. implícita 36.5%), el consenso sin margen estima 37.0% de acierto (+0.5 pp de ventaja → +1.3% EV). Supera al resto de mercados del partido; la siguiente opción fue Hándicap (Jacksonville Jaguars -3.5 (Matchbook), cuota 2.06, EV +0.5%).",
+          "fuente_url": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828997856900023/",
+          "ranking_detalle": "Puesto #3 de 4 partidos con +EV (próximas 24h)."
+        },
+        {
+          "partido_id": "bd13d00f06ad222b0a1b6ea4d0add763",
+          "liga": "NFL",
+          "destacada": true,
+          "local": "Atlanta Falcons",
+          "visitante": "Tampa Bay Buccaneers",
+          "fecha_utc": "2026-12-27T18:00:00Z",
+          "es_hoy": true,
+          "mercado": "Ganador del partido",
+          "seleccion": "Tampa Bay Buccaneers (Betfair)",
+          "cuota": 1.62,
+          "prob_estimada": 0.6247,
+          "prob_implicita": 0.6173,
+          "prob_push": 0.0,
+          "ev": 0.012,
+          "cuota_minima": 1.6,
+          "mercados_activos": 3,
+          "mercados_totales": 7,
+          "opciones_evaluadas": 6,
+          "motivo": "Con cuota 1.62 (prob. implícita 61.7%), el consenso sin margen estima 62.5% de acierto (+0.7 pp de ventaja → +1.2% EV). Supera al resto de mercados del partido; la siguiente opción fue Hándicap (Tampa Bay Buccaneers -3.5 (Matchbook), cuota 2.08, EV -0.0%).",
           "fuente_url": "",
-          "ranking_detalle": "Puesto #3 de 3 partidos con +EV (próximas 24h)."
+          "ranking_detalle": "Puesto #4 de 4 partidos con +EV (próximas 24h)."
         }
       ],
       "mercados_en_top_todos": {
-        "Ganador del partido": 3
+        "Ganador del partido": 3,
+        "Over/Under total de puntos": 1
       },
       "partidos": [
         {
-          "id": "e69eb022c3cc916714a48e311539e72e",
-          "liga": "NCAA",
-          "destacada": false,
-          "local": "Northwestern Wildcats",
-          "visitante": "Virginia Cavaliers",
-          "fecha_utc": "2026-12-26T17:00:00Z",
-          "fecha_madrid": "2026-12-26",
-          "es_hoy": true,
-          "estadisticas_resumen": [
-            {
-              "label": "Prob. justa (sin margen)",
-              "local": "57.7%",
-              "visitante": "42.3%"
-            },
-            {
-              "label": "Mejor cuota H2H",
-              "local": "1.71",
-              "visitante": "2.38"
-            },
-            {
-              "label": "Casas comparadas",
-              "local": "14",
-              "visitante": "—"
-            }
-          ],
-          "jugadores": [],
-          "mejor_apuesta": {
-            "estado": "No apostar",
-            "mercados_activos": 3,
-            "mercados_totales": 7,
-            "opciones_evaluadas": 6,
-            "motivo": "No apostar: evaluadas 6 opciones en 3 mercados y ninguna alcanza +1.0% EV."
-          },
-          "mercados": [
-            {
-              "nombre": "Ganador del partido",
-              "estado": "OK",
-              "nota": "Referencia sin margen: Pinnacle",
-              "opciones": [
-                {
-                  "seleccion": "Northwestern Wildcats (BetOnline.ag)",
-                  "prob_estimada": 0.5768,
-                  "prob_push": 0.0,
-                  "cuota": 1.71,
-                  "prob_implicita": 0.5848,
-                  "ev": -0.0136,
-                  "cuota_minima": 1.73,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "BetOnline.ag",
-                  "link": "https://sports.betonline.ag/sportsbook/football/ncaa/game/491201201"
-                },
-                {
-                  "seleccion": "Virginia Cavaliers (Unibet (NL))",
-                  "prob_estimada": 0.4232,
-                  "prob_push": 0.0,
-                  "cuota": 2.38,
-                  "prob_implicita": 0.4202,
-                  "ev": 0.0072,
-                  "cuota_minima": 2.36,
-                  "etiqueta": "Valor bajo",
-                  "casa": "Unibet (NL)",
-                  "link": ""
-                }
-              ]
-            },
-            {
-              "nombre": "Hándicap",
-              "estado": "OK",
-              "nota": "Línea principal Northwestern Wildcats -2.5 · Consenso sin margen (7 casas).",
-              "opciones": [
-                {
-                  "seleccion": "Northwestern Wildcats -2.5 (BetAnything)",
-                  "prob_estimada": 0.5213,
-                  "prob_push": 0.0,
-                  "cuota": 1.87,
-                  "prob_implicita": 0.5348,
-                  "ev": -0.0251,
-                  "cuota_minima": 1.92,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "BetAnything",
-                  "link": ""
-                },
-                {
-                  "seleccion": "Virginia Cavaliers +2.5 (Marathon Bet)",
-                  "prob_estimada": 0.4787,
-                  "prob_push": 0.0,
-                  "cuota": 2.03,
-                  "prob_implicita": 0.4926,
-                  "ev": -0.0283,
-                  "cuota_minima": 2.09,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Marathon Bet",
-                  "link": "https://www.marathonbet.com/en/betting/event/american-football/ncaa/northwestern-wildcats-vs-virginia-cavaliers"
-                }
-              ]
-            },
-            {
-              "nombre": "Over/Under total de puntos",
-              "estado": "OK",
-              "nota": "Línea principal 42.5 · Referencia sin margen: Pinnacle.",
-              "opciones": [
-                {
-                  "seleccion": "Más de 42.5 (BetAnything)",
-                  "prob_estimada": 0.513,
-                  "prob_push": 0.0,
-                  "cuota": 1.91,
-                  "prob_implicita": 0.5236,
-                  "ev": -0.0203,
-                  "cuota_minima": 1.95,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "BetAnything",
-                  "link": ""
-                },
-                {
-                  "seleccion": "Menos de 42.5 (Pinnacle)",
-                  "prob_estimada": 0.487,
-                  "prob_push": 0.0,
-                  "cuota": 1.98,
-                  "prob_implicita": 0.5051,
-                  "ev": -0.0356,
-                  "cuota_minima": 2.05,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Pinnacle",
-                  "link": "https://www.pinnacle.com/en/football/ncaa/virginia-vs-northwestern/1641857840/"
-                }
-              ]
-            },
-            {
-              "nombre": "Anotador de touchdown",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            },
-            {
-              "nombre": "Yardas de pase",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            },
-            {
-              "nombre": "Yardas de recepción",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            },
-            {
-              "nombre": "Yardas de rushing",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            }
-          ],
-          "fuente_url": ""
-        },
-        {
-          "id": "59f9bd5bf7d7825ad41dc7ac9d7a331d",
-          "liga": "NCAA",
-          "destacada": false,
-          "local": "Pittsburgh Panthers",
-          "visitante": "James Madison Dukes",
-          "fecha_utc": "2026-12-26T19:00:00Z",
-          "fecha_madrid": "2026-12-26",
-          "es_hoy": true,
-          "estadisticas_resumen": [
-            {
-              "label": "Prob. justa (sin margen)",
-              "local": "29.8%",
-              "visitante": "70.2%"
-            },
-            {
-              "label": "Mejor cuota H2H",
-              "local": "3.55",
-              "visitante": "1.38"
-            },
-            {
-              "label": "Casas comparadas",
-              "local": "14",
-              "visitante": "—"
-            }
-          ],
-          "jugadores": [],
-          "mejor_apuesta": {
-            "estado": "Recomendada",
-            "mercado": "Ganador del partido",
-            "seleccion": "Pittsburgh Panthers (Betfair)",
-            "cuota": 3.55,
-            "prob_estimada": 0.2981,
-            "prob_implicita": 0.2817,
-            "prob_push": 0.0,
-            "ev": 0.0581,
-            "cuota_minima": 3.36,
-            "mercados_activos": 3,
-            "mercados_totales": 7,
-            "opciones_evaluadas": 6,
-            "motivo": "Con cuota 3.55 (prob. implícita 28.2%), el consenso sin margen estima 29.8% de acierto (+1.6 pp de ventaja → +5.8% EV). Supera al resto de mercados del partido; la siguiente opción fue Hándicap (James Madison Dukes -7 (Coolbet), cuota 1.96, EV -1.8%).",
-            "link": ""
-          },
-          "mercados": [
-            {
-              "nombre": "Ganador del partido",
-              "estado": "OK",
-              "nota": "Referencia sin margen: Pinnacle",
-              "opciones": [
-                {
-                  "seleccion": "Pittsburgh Panthers (Betfair)",
-                  "prob_estimada": 0.2981,
-                  "prob_push": 0.0,
-                  "cuota": 3.55,
-                  "prob_implicita": 0.2817,
-                  "ev": 0.0581,
-                  "cuota_minima": 3.36,
-                  "etiqueta": "Recomendada",
-                  "casa": "Betfair",
-                  "link": ""
-                },
-                {
-                  "seleccion": "James Madison Dukes (Pinnacle)",
-                  "prob_estimada": 0.7019,
-                  "prob_push": 0.0,
-                  "cuota": 1.38,
-                  "prob_implicita": 0.7246,
-                  "ev": -0.0313,
-                  "cuota_minima": 1.42,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Pinnacle",
-                  "link": "https://www.pinnacle.com/en/football/ncaa/james-madison-vs-pittsburgh/1641857842/"
-                }
-              ]
-            },
-            {
-              "nombre": "Hándicap",
-              "estado": "OK",
-              "nota": "Línea principal Pittsburgh Panthers +7 · Referencia sin margen: Pinnacle. Línea entera: prob. condicional si no hay push.",
-              "opciones": [
-                {
-                  "seleccion": "Pittsburgh Panthers +7 (Pinnacle)",
-                  "prob_estimada": 0.4987,
-                  "prob_push": 0.0,
-                  "cuota": 1.94,
-                  "prob_implicita": 0.5155,
-                  "ev": -0.0325,
-                  "cuota_minima": 2.01,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Pinnacle",
-                  "link": "https://www.pinnacle.com/en/football/ncaa/james-madison-vs-pittsburgh/1641857842/"
-                },
-                {
-                  "seleccion": "James Madison Dukes -7 (Coolbet)",
-                  "prob_estimada": 0.5013,
-                  "prob_push": 0.0,
-                  "cuota": 1.96,
-                  "prob_implicita": 0.5102,
-                  "ev": -0.0175,
-                  "cuota_minima": 1.99,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Coolbet",
-                  "link": "https://www.coolbet.com/en/sports/match/6649355"
-                }
-              ]
-            },
-            {
-              "nombre": "Over/Under total de puntos",
-              "estado": "OK",
-              "nota": "Línea principal 50.5 · Consenso sin margen (4 casas).",
-              "opciones": [
-                {
-                  "seleccion": "Más de 50.5 (1xBet)",
-                  "prob_estimada": 0.5036,
-                  "prob_push": 0.0,
-                  "cuota": 1.89,
-                  "prob_implicita": 0.5291,
-                  "ev": -0.0482,
-                  "cuota_minima": 1.99,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "1xBet",
-                  "link": "https://1xbet.com/en/line/football/93369-ncaa/399130890-pittsburgh-panthers-james-madison-university"
-                },
-                {
-                  "seleccion": "Menos de 50.5 (1xBet)",
-                  "prob_estimada": 0.4964,
-                  "prob_push": 0.0,
-                  "cuota": 1.93,
-                  "prob_implicita": 0.5181,
-                  "ev": -0.042,
-                  "cuota_minima": 2.01,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "1xBet",
-                  "link": "https://1xbet.com/en/line/football/93369-ncaa/399130890-pittsburgh-panthers-james-madison-university"
-                }
-              ]
-            },
-            {
-              "nombre": "Anotador de touchdown",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            },
-            {
-              "nombre": "Yardas de pase",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            },
-            {
-              "nombre": "Yardas de recepción",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            },
-            {
-              "nombre": "Yardas de rushing",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            }
-          ],
-          "fuente_url": ""
-        },
-        {
-          "id": "81b0c9d71581164c4ad3a7649eb2eb90",
-          "liga": "NCAA",
-          "destacada": false,
-          "local": "North Carolina Tar Heels",
-          "visitante": "Illinois Fighting Illini",
-          "fecha_utc": "2026-12-26T20:30:00Z",
-          "fecha_madrid": "2026-12-26",
-          "es_hoy": true,
-          "estadisticas_resumen": [
-            {
-              "label": "Prob. justa (sin margen)",
-              "local": "71.6%",
-              "visitante": "28.4%"
-            },
-            {
-              "label": "Mejor cuota H2H",
-              "local": "1.38",
-              "visitante": "3.60"
-            },
-            {
-              "label": "Casas comparadas",
-              "local": "14",
-              "visitante": "—"
-            }
-          ],
-          "jugadores": [],
-          "mejor_apuesta": {
-            "estado": "Recomendada",
-            "mercado": "Ganador del partido",
-            "seleccion": "Illinois Fighting Illini (Betfair)",
-            "cuota": 3.6,
-            "prob_estimada": 0.2836,
-            "prob_implicita": 0.2778,
-            "prob_push": 0.0,
-            "ev": 0.021,
-            "cuota_minima": 3.53,
-            "mercados_activos": 3,
-            "mercados_totales": 7,
-            "opciones_evaluadas": 6,
-            "motivo": "Con cuota 3.60 (prob. implícita 27.8%), el consenso sin margen estima 28.4% de acierto (+0.6 pp de ventaja → +2.1% EV). Supera al resto de mercados del partido; la siguiente opción fue Hándicap (North Carolina Tar Heels -7.5 (Betsson), cuota 1.99, EV -1.3%).",
-            "link": ""
-          },
-          "mercados": [
-            {
-              "nombre": "Ganador del partido",
-              "estado": "OK",
-              "nota": "Referencia sin margen: Pinnacle",
-              "opciones": [
-                {
-                  "seleccion": "North Carolina Tar Heels (Unibet (NL))",
-                  "prob_estimada": 0.7164,
-                  "prob_push": 0.0,
-                  "cuota": 1.38,
-                  "prob_implicita": 0.7246,
-                  "ev": -0.0114,
-                  "cuota_minima": 1.4,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Unibet (NL)",
-                  "link": ""
-                },
-                {
-                  "seleccion": "Illinois Fighting Illini (Betfair)",
-                  "prob_estimada": 0.2836,
-                  "prob_push": 0.0,
-                  "cuota": 3.6,
-                  "prob_implicita": 0.2778,
-                  "ev": 0.021,
-                  "cuota_minima": 3.53,
-                  "etiqueta": "Recomendada",
-                  "casa": "Betfair",
-                  "link": ""
-                }
-              ]
-            },
-            {
-              "nombre": "Hándicap",
-              "estado": "OK",
-              "nota": "Línea principal North Carolina Tar Heels -7.5 · Referencia sin margen: Pinnacle.",
-              "opciones": [
-                {
-                  "seleccion": "North Carolina Tar Heels -7.5 (Betsson)",
-                  "prob_estimada": 0.4961,
-                  "prob_push": 0.0,
-                  "cuota": 1.99,
-                  "prob_implicita": 0.5025,
-                  "ev": -0.0127,
-                  "cuota_minima": 2.02,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Betsson",
-                  "link": "https://www.betsson.com/en/sportsbook/american-football/ncaa/ncaaf?tab=liveAndUpcoming&eventId=f-vTvki8mwWEaT9KNzLPlNxw&eti=0&fs=true"
-                },
-                {
-                  "seleccion": "Illinois Fighting Illini +7.5 (GTbets)",
-                  "prob_estimada": 0.5039,
-                  "prob_push": 0.0,
-                  "cuota": 1.92,
-                  "prob_implicita": 0.5208,
-                  "ev": -0.0326,
-                  "cuota_minima": 1.98,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "GTbets",
-                  "link": ""
-                }
-              ]
-            },
-            {
-              "nombre": "Over/Under total de puntos",
-              "estado": "OK",
-              "nota": "Línea principal 47 · Referencia sin margen: Pinnacle. Línea entera: prob. condicional si no hay push.",
-              "opciones": [
-                {
-                  "seleccion": "Más de 47 (BetOnline.ag)",
-                  "prob_estimada": 0.4987,
-                  "prob_push": 0.0,
-                  "cuota": 1.93,
-                  "prob_implicita": 0.5181,
-                  "ev": -0.0375,
-                  "cuota_minima": 2.01,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "BetOnline.ag",
-                  "link": "https://sports.betonline.ag/sportsbook/football/ncaa/game/491201203"
-                },
-                {
-                  "seleccion": "Menos de 47 (GTbets)",
-                  "prob_estimada": 0.5013,
-                  "prob_push": 0.0,
-                  "cuota": 1.92,
-                  "prob_implicita": 0.5208,
-                  "ev": -0.0375,
-                  "cuota_minima": 1.99,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "GTbets",
-                  "link": ""
-                }
-              ]
-            },
-            {
-              "nombre": "Anotador de touchdown",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            },
-            {
-              "nombre": "Yardas de pase",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            },
-            {
-              "nombre": "Yardas de recepción",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            },
-            {
-              "nombre": "Yardas de rushing",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            }
-          ],
-          "fuente_url": ""
-        },
-        {
-          "id": "68a4f15bd92b2fba6805710e62db9180",
-          "liga": "NCAA",
-          "destacada": false,
-          "local": "Central Michigan Chippewas",
-          "visitante": "Marshall Thundering Herd",
-          "fecha_utc": "2026-12-26T22:30:00Z",
-          "fecha_madrid": "2026-12-26",
-          "es_hoy": true,
-          "estadisticas_resumen": [
-            {
-              "label": "Prob. justa (sin margen)",
-              "local": "37.0%",
-              "visitante": "63.0%"
-            },
-            {
-              "label": "Mejor cuota H2H",
-              "local": "2.64",
-              "visitante": "1.57"
-            },
-            {
-              "label": "Casas comparadas",
-              "local": "14",
-              "visitante": "—"
-            }
-          ],
-          "jugadores": [],
-          "mejor_apuesta": {
-            "estado": "No apostar",
-            "mercados_activos": 3,
-            "mercados_totales": 7,
-            "opciones_evaluadas": 6,
-            "motivo": "No apostar: evaluadas 6 opciones en 3 mercados y ninguna alcanza +1.0% EV."
-          },
-          "mercados": [
-            {
-              "nombre": "Ganador del partido",
-              "estado": "OK",
-              "nota": "Referencia sin margen: Pinnacle",
-              "opciones": [
-                {
-                  "seleccion": "Central Michigan Chippewas (Betfair)",
-                  "prob_estimada": 0.3702,
-                  "prob_push": 0.0,
-                  "cuota": 2.64,
-                  "prob_implicita": 0.3788,
-                  "ev": -0.0227,
-                  "cuota_minima": 2.7,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Betfair",
-                  "link": ""
-                },
-                {
-                  "seleccion": "Marshall Thundering Herd (Everygame)",
-                  "prob_estimada": 0.6298,
-                  "prob_push": 0.0,
-                  "cuota": 1.57,
-                  "prob_implicita": 0.6369,
-                  "ev": -0.0112,
-                  "cuota_minima": 1.59,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Everygame",
-                  "link": "https://sports.everygame.eu/en/Bets/American-Football/NCAAF-Lines/Marshall-at-Central-Michigan/2928567"
-                }
-              ]
-            },
-            {
-              "nombre": "Hándicap",
-              "estado": "OK",
-              "nota": "Línea principal Central Michigan Chippewas +3.5 · Consenso sin margen (8 casas).",
-              "opciones": [
-                {
-                  "seleccion": "Central Michigan Chippewas +3.5 (BetOnline.ag)",
-                  "prob_estimada": 0.491,
-                  "prob_push": 0.0,
-                  "cuota": 1.97,
-                  "prob_implicita": 0.5076,
-                  "ev": -0.0328,
-                  "cuota_minima": 2.04,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "BetOnline.ag",
-                  "link": "https://sports.betonline.ag/sportsbook/football/ncaa/game/491201204"
-                },
-                {
-                  "seleccion": "Marshall Thundering Herd -3.5 (BetAnything)",
-                  "prob_estimada": 0.509,
-                  "prob_push": 0.0,
-                  "cuota": 1.91,
-                  "prob_implicita": 0.5236,
-                  "ev": -0.0277,
-                  "cuota_minima": 1.96,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "BetAnything",
-                  "link": ""
-                }
-              ]
-            },
-            {
-              "nombre": "Over/Under total de puntos",
-              "estado": "OK",
-              "nota": "Línea principal 44 · Consenso sin margen (7 casas). Línea entera: prob. condicional si no hay push.",
-              "opciones": [
-                {
-                  "seleccion": "Más de 44 (GTbets)",
-                  "prob_estimada": 0.5028,
-                  "prob_push": 0.0,
-                  "cuota": 1.92,
-                  "prob_implicita": 0.5208,
-                  "ev": -0.0346,
-                  "cuota_minima": 1.99,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "GTbets",
-                  "link": ""
-                },
-                {
-                  "seleccion": "Menos de 44 (Coolbet)",
-                  "prob_estimada": 0.4972,
-                  "prob_push": 0.0,
-                  "cuota": 1.92,
-                  "prob_implicita": 0.5208,
-                  "ev": -0.0454,
-                  "cuota_minima": 2.01,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Coolbet",
-                  "link": "https://www.coolbet.com/en/sports/match/6648546"
-                }
-              ]
-            },
-            {
-              "nombre": "Anotador de touchdown",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            },
-            {
-              "nombre": "Yardas de pase",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            },
-            {
-              "nombre": "Yardas de recepción",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            },
-            {
-              "nombre": "Yardas de rushing",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            }
-          ],
-          "fuente_url": ""
-        },
-        {
-          "id": "91cd365f6b05c2b79cfade8a41549b89",
-          "liga": "NCAA",
-          "destacada": false,
-          "local": "UCF Knights",
-          "visitante": "Minnesota Golden Gophers",
-          "fecha_utc": "2026-12-27T00:30:00Z",
+          "id": "8fd00347b6d77ce384d83cba814430d7",
+          "liga": "NFL",
+          "destacada": true,
+          "local": "New Orleans Saints",
+          "visitante": "Arizona Cardinals",
+          "fecha_utc": "2026-12-27T18:00:00Z",
           "fecha_madrid": "2026-12-27",
           "es_hoy": true,
           "estadisticas_resumen": [
             {
               "label": "Prob. justa (sin margen)",
-              "local": "62.0%",
-              "visitante": "38.0%"
+              "local": "72.1%",
+              "visitante": "27.9%"
             },
             {
               "label": "Mejor cuota H2H",
-              "local": "1.58",
-              "visitante": "2.66"
+              "local": "1.35",
+              "visitante": "3.80"
             },
             {
               "label": "Casas comparadas",
-              "local": "14",
+              "local": "20",
               "visitante": "—"
             }
           ],
           "jugadores": [],
           "mejor_apuesta": {
-            "estado": "No apostar",
+            "estado": "Recomendada",
+            "mercado": "Ganador del partido",
+            "seleccion": "Arizona Cardinals (MyBookie.ag)",
+            "cuota": 3.8,
+            "prob_estimada": 0.2786,
+            "prob_implicita": 0.2632,
+            "prob_push": 0.0,
+            "ev": 0.0586,
+            "cuota_minima": 3.59,
             "mercados_activos": 3,
             "mercados_totales": 7,
             "opciones_evaluadas": 6,
-            "motivo": "No apostar: evaluadas 6 opciones en 3 mercados y ninguna alcanza +1.0% EV."
+            "motivo": "Con cuota 3.80 (prob. implícita 26.3%), el consenso sin margen estima 27.9% de acierto (+1.5 pp de ventaja → +5.9% EV). Supera al resto de mercados del partido; la siguiente opción fue Over/Under total de puntos (Menos de 44.5 (GTbets), cuota 1.96, EV -2.2%).",
+            "link": ""
           },
           "mercados": [
             {
@@ -2107,26 +812,190 @@
               "nota": "Referencia sin margen: Pinnacle",
               "opciones": [
                 {
-                  "seleccion": "UCF Knights (BetOnline.ag)",
-                  "prob_estimada": 0.6204,
+                  "seleccion": "New Orleans Saints (Betfair)",
+                  "prob_estimada": 0.7214,
                   "prob_push": 0.0,
-                  "cuota": 1.58,
-                  "prob_implicita": 0.6329,
-                  "ev": -0.0197,
-                  "cuota_minima": 1.61,
+                  "cuota": 1.35,
+                  "prob_implicita": 0.7407,
+                  "ev": -0.0261,
+                  "cuota_minima": 1.39,
                   "etiqueta": "Sin ventaja",
-                  "casa": "BetOnline.ag",
-                  "link": "https://sports.betonline.ag/sportsbook/football/ncaa/game/491201206"
+                  "casa": "Betfair",
+                  "link": ""
                 },
                 {
-                  "seleccion": "Minnesota Golden Gophers (Betfair)",
-                  "prob_estimada": 0.3796,
+                  "seleccion": "Arizona Cardinals (MyBookie.ag)",
+                  "prob_estimada": 0.2786,
                   "prob_push": 0.0,
-                  "cuota": 2.66,
-                  "prob_implicita": 0.3759,
-                  "ev": 0.0096,
-                  "cuota_minima": 2.63,
-                  "etiqueta": "Valor bajo",
+                  "cuota": 3.8,
+                  "prob_implicita": 0.2632,
+                  "ev": 0.0586,
+                  "cuota_minima": 3.59,
+                  "etiqueta": "Recomendada",
+                  "casa": "MyBookie.ag",
+                  "link": ""
+                }
+              ]
+            },
+            {
+              "nombre": "Hándicap",
+              "estado": "OK",
+              "nota": "Línea principal New Orleans Saints -7.5 · Referencia sin margen: Pinnacle.",
+              "opciones": [
+                {
+                  "seleccion": "New Orleans Saints -7.5 (Pinnacle)",
+                  "prob_estimada": 0.4821,
+                  "prob_push": 0.0,
+                  "cuota": 2.02,
+                  "prob_implicita": 0.495,
+                  "ev": -0.0263,
+                  "cuota_minima": 2.07,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Pinnacle",
+                  "link": "https://www.pinnacle.com/en/football/nfl/arizona-cardinals-vs-new-orleans-saints/1642077237/"
+                },
+                {
+                  "seleccion": "Arizona Cardinals +7.5 (Pinnacle)",
+                  "prob_estimada": 0.5179,
+                  "prob_push": 0.0,
+                  "cuota": 1.88,
+                  "prob_implicita": 0.5319,
+                  "ev": -0.0263,
+                  "cuota_minima": 1.93,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Pinnacle",
+                  "link": "https://www.pinnacle.com/en/football/nfl/arizona-cardinals-vs-new-orleans-saints/1642077237/"
+                }
+              ]
+            },
+            {
+              "nombre": "Over/Under total de puntos",
+              "estado": "OK",
+              "nota": "Línea principal 44.5 · Referencia sin margen: Pinnacle.",
+              "opciones": [
+                {
+                  "seleccion": "Más de 44.5 (Pinnacle)",
+                  "prob_estimada": 0.5013,
+                  "prob_push": 0.0,
+                  "cuota": 1.93,
+                  "prob_implicita": 0.5181,
+                  "ev": -0.0325,
+                  "cuota_minima": 1.99,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Pinnacle",
+                  "link": "https://www.pinnacle.com/en/football/nfl/arizona-cardinals-vs-new-orleans-saints/1642077237/"
+                },
+                {
+                  "seleccion": "Menos de 44.5 (GTbets)",
+                  "prob_estimada": 0.4987,
+                  "prob_push": 0.0,
+                  "cuota": 1.96,
+                  "prob_implicita": 0.5102,
+                  "ev": -0.0225,
+                  "cuota_minima": 2.01,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "GTbets",
+                  "link": ""
+                }
+              ]
+            },
+            {
+              "nombre": "Anotador de touchdown",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de pase",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de recepción",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de rushing",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            }
+          ],
+          "fuente_url": ""
+        },
+        {
+          "id": "bd13d00f06ad222b0a1b6ea4d0add763",
+          "liga": "NFL",
+          "destacada": true,
+          "local": "Atlanta Falcons",
+          "visitante": "Tampa Bay Buccaneers",
+          "fecha_utc": "2026-12-27T18:00:00Z",
+          "fecha_madrid": "2026-12-27",
+          "es_hoy": true,
+          "estadisticas_resumen": [
+            {
+              "label": "Prob. justa (sin margen)",
+              "local": "37.5%",
+              "visitante": "62.5%"
+            },
+            {
+              "label": "Mejor cuota H2H",
+              "local": "2.60",
+              "visitante": "1.62"
+            },
+            {
+              "label": "Casas comparadas",
+              "local": "21",
+              "visitante": "—"
+            }
+          ],
+          "jugadores": [],
+          "mejor_apuesta": {
+            "estado": "Recomendada",
+            "mercado": "Ganador del partido",
+            "seleccion": "Tampa Bay Buccaneers (Betfair)",
+            "cuota": 1.62,
+            "prob_estimada": 0.6247,
+            "prob_implicita": 0.6173,
+            "prob_push": 0.0,
+            "ev": 0.012,
+            "cuota_minima": 1.6,
+            "mercados_activos": 3,
+            "mercados_totales": 7,
+            "opciones_evaluadas": 6,
+            "motivo": "Con cuota 1.62 (prob. implícita 61.7%), el consenso sin margen estima 62.5% de acierto (+0.7 pp de ventaja → +1.2% EV). Supera al resto de mercados del partido; la siguiente opción fue Hándicap (Tampa Bay Buccaneers -3.5 (Matchbook), cuota 2.08, EV -0.0%).",
+            "link": ""
+          },
+          "mercados": [
+            {
+              "nombre": "Ganador del partido",
+              "estado": "OK",
+              "nota": "Referencia sin margen: Pinnacle",
+              "opciones": [
+                {
+                  "seleccion": "Atlanta Falcons (BetOnline.ag)",
+                  "prob_estimada": 0.3753,
+                  "prob_push": 0.0,
+                  "cuota": 2.6,
+                  "prob_implicita": 0.3846,
+                  "ev": -0.0242,
+                  "cuota_minima": 2.66,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "BetOnline.ag",
+                  "link": "https://sports.betonline.ag/sportsbook/football/nfl/game/491207921"
+                },
+                {
+                  "seleccion": "Tampa Bay Buccaneers (Betfair)",
+                  "prob_estimada": 0.6247,
+                  "prob_push": 0.0,
+                  "cuota": 1.62,
+                  "prob_implicita": 0.6173,
+                  "ev": 0.012,
+                  "cuota_minima": 1.6,
+                  "etiqueta": "Recomendada",
                   "casa": "Betfair",
                   "link": ""
                 }
@@ -2135,31 +1004,195 @@
             {
               "nombre": "Hándicap",
               "estado": "OK",
-              "nota": "Línea principal UCF Knights -3.5 · Referencia sin margen: Pinnacle.",
+              "nota": "Línea principal Atlanta Falcons +3.5 · Referencia sin margen: Pinnacle.",
               "opciones": [
                 {
-                  "seleccion": "UCF Knights -3.5 (1xBet)",
-                  "prob_estimada": 0.5039,
+                  "seleccion": "Atlanta Falcons +3.5 (BetAnything)",
+                  "prob_estimada": 0.5193,
                   "prob_push": 0.0,
-                  "cuota": 1.92,
-                  "prob_implicita": 0.5208,
-                  "ev": -0.0326,
-                  "cuota_minima": 1.98,
+                  "cuota": 1.91,
+                  "prob_implicita": 0.5236,
+                  "ev": -0.0082,
+                  "cuota_minima": 1.93,
                   "etiqueta": "Sin ventaja",
-                  "casa": "1xBet",
-                  "link": "https://1xbet.com/en/line/football/93369-ncaa/399133614-ucf-knights-minnesota-golden-gophers"
+                  "casa": "BetAnything",
+                  "link": ""
                 },
                 {
-                  "seleccion": "Minnesota Golden Gophers +3.5 (BetOnline.ag)",
-                  "prob_estimada": 0.4961,
+                  "seleccion": "Tampa Bay Buccaneers -3.5 (Matchbook)",
+                  "prob_estimada": 0.4807,
                   "prob_push": 0.0,
-                  "cuota": 1.95,
-                  "prob_implicita": 0.5128,
-                  "ev": -0.0326,
-                  "cuota_minima": 2.02,
+                  "cuota": 2.08,
+                  "prob_implicita": 0.4808,
+                  "ev": -0.0001,
+                  "cuota_minima": 2.08,
                   "etiqueta": "Sin ventaja",
-                  "casa": "BetOnline.ag",
-                  "link": "https://sports.betonline.ag/sportsbook/football/ncaa/game/491201206"
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828843094400023/"
+                }
+              ]
+            },
+            {
+              "nombre": "Over/Under total de puntos",
+              "estado": "OK",
+              "nota": "Línea principal 41 · Referencia sin margen: Pinnacle. Línea entera: prob. condicional si no hay push.",
+              "opciones": [
+                {
+                  "seleccion": "Más de 41 (Matchbook)",
+                  "prob_estimada": 0.4987,
+                  "prob_push": 0.0,
+                  "cuota": 1.96,
+                  "prob_implicita": 0.5102,
+                  "ev": -0.0225,
+                  "cuota_minima": 2.01,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828843094400023/"
+                },
+                {
+                  "seleccion": "Menos de 41 (Matchbook)",
+                  "prob_estimada": 0.5013,
+                  "prob_push": 0.0,
+                  "cuota": 1.94,
+                  "prob_implicita": 0.5155,
+                  "ev": -0.0275,
+                  "cuota_minima": 1.99,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828843094400023/"
+                }
+              ]
+            },
+            {
+              "nombre": "Anotador de touchdown",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de pase",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de recepción",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de rushing",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            }
+          ],
+          "fuente_url": ""
+        },
+        {
+          "id": "0f23afce92c2f0af28973c0a7533763e",
+          "liga": "NFL",
+          "destacada": true,
+          "local": "Baltimore Ravens",
+          "visitante": "Cleveland Browns",
+          "fecha_utc": "2026-12-27T18:00:00Z",
+          "fecha_madrid": "2026-12-27",
+          "es_hoy": true,
+          "estadisticas_resumen": [
+            {
+              "label": "Prob. justa (sin margen)",
+              "local": "60.0%",
+              "visitante": "40.0%"
+            },
+            {
+              "label": "Mejor cuota H2H",
+              "local": "1.68",
+              "visitante": "2.50"
+            },
+            {
+              "label": "Casas comparadas",
+              "local": "21",
+              "visitante": "—"
+            }
+          ],
+          "jugadores": [],
+          "mejor_apuesta": {
+            "estado": "Recomendada",
+            "mercado": "Over/Under total de puntos",
+            "seleccion": "Más de 41.5 (Marathon Bet)",
+            "cuota": 1.95,
+            "prob_estimada": 0.5194,
+            "prob_implicita": 0.5128,
+            "prob_push": 0.0,
+            "ev": 0.0128,
+            "cuota_minima": 1.93,
+            "mercados_activos": 3,
+            "mercados_totales": 7,
+            "opciones_evaluadas": 6,
+            "motivo": "Con cuota 1.95 (prob. implícita 51.3%), el consenso sin margen estima 51.9% de acierto (+0.7 pp de ventaja → +1.3% EV). Supera al resto de mercados del partido; la siguiente opción fue Ganador del partido (Baltimore Ravens (Betfair), cuota 1.68, EV +0.8%).",
+            "link": "https://www.marathonbet.com/en/betting/event/american-football/nfl/baltimore-ravens-vs-cleveland-browns"
+          },
+          "mercados": [
+            {
+              "nombre": "Ganador del partido",
+              "estado": "OK",
+              "nota": "Referencia sin margen: Pinnacle",
+              "opciones": [
+                {
+                  "seleccion": "Baltimore Ravens (Betfair)",
+                  "prob_estimada": 0.6,
+                  "prob_push": 0.0,
+                  "cuota": 1.68,
+                  "prob_implicita": 0.5952,
+                  "ev": 0.008,
+                  "cuota_minima": 1.67,
+                  "etiqueta": "Valor bajo",
+                  "casa": "Betfair",
+                  "link": ""
+                },
+                {
+                  "seleccion": "Cleveland Browns (Unibet (SE))",
+                  "prob_estimada": 0.4,
+                  "prob_push": 0.0,
+                  "cuota": 2.5,
+                  "prob_implicita": 0.4,
+                  "ev": -0.0,
+                  "cuota_minima": 2.5,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Unibet (SE)",
+                  "link": "https://www.unibet.se/betting/sports/event/1028825154"
+                }
+              ]
+            },
+            {
+              "nombre": "Hándicap",
+              "estado": "OK",
+              "nota": "Línea principal Baltimore Ravens -3.5 · Consenso sin margen (8 casas).",
+              "opciones": [
+                {
+                  "seleccion": "Baltimore Ravens -3.5 (1xBet)",
+                  "prob_estimada": 0.4808,
+                  "prob_push": 0.0,
+                  "cuota": 2.06,
+                  "prob_implicita": 0.4854,
+                  "ev": -0.0095,
+                  "cuota_minima": 2.08,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "1xBet",
+                  "link": "https://1xbet.com/en/line/football/68315-usa-nfl/400583699-baltimore-ravens-cleveland-browns"
+                },
+                {
+                  "seleccion": "Cleveland Browns +3.5 (Marathon Bet)",
+                  "prob_estimada": 0.5192,
+                  "prob_push": 0.0,
+                  "cuota": 1.86,
+                  "prob_implicita": 0.5376,
+                  "ev": -0.0343,
+                  "cuota_minima": 1.93,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Marathon Bet",
+                  "link": "https://www.marathonbet.com/en/betting/event/american-football/nfl/baltimore-ravens-vs-cleveland-browns"
                 }
               ]
             },
@@ -2169,192 +1202,28 @@
               "nota": "Línea principal 41.5 · Referencia sin margen: Pinnacle.",
               "opciones": [
                 {
-                  "seleccion": "Más de 41.5 (Pinnacle)",
-                  "prob_estimada": 0.5,
-                  "prob_push": 0.0,
-                  "cuota": 1.93,
-                  "prob_implicita": 0.5181,
-                  "ev": -0.035,
-                  "cuota_minima": 2.0,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Pinnacle",
-                  "link": "https://www.pinnacle.com/en/football/ncaa/minnesota-vs-central-florida/1641849824/"
-                },
-                {
-                  "seleccion": "Menos de 41.5 (Pinnacle)",
-                  "prob_estimada": 0.5,
-                  "prob_push": 0.0,
-                  "cuota": 1.93,
-                  "prob_implicita": 0.5181,
-                  "ev": -0.035,
-                  "cuota_minima": 2.0,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Pinnacle",
-                  "link": "https://www.pinnacle.com/en/football/ncaa/minnesota-vs-central-florida/1641849824/"
-                }
-              ]
-            },
-            {
-              "nombre": "Anotador de touchdown",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            },
-            {
-              "nombre": "Yardas de pase",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            },
-            {
-              "nombre": "Yardas de recepción",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            },
-            {
-              "nombre": "Yardas de rushing",
-              "estado": "Sin datos",
-              "nota": "Requiere props de jugadores por evento y API de stats.",
-              "opciones": []
-            }
-          ],
-          "fuente_url": ""
-        },
-        {
-          "id": "ca8982dccb6c3ae01525800317287f02",
-          "liga": "NFL",
-          "destacada": true,
-          "local": "Indianapolis Colts",
-          "visitante": "Cincinnati Bengals",
-          "fecha_utc": "2026-12-26T21:30:00Z",
-          "fecha_madrid": "2026-12-26",
-          "es_hoy": true,
-          "estadisticas_resumen": [
-            {
-              "label": "Prob. justa (sin margen)",
-              "local": "22.4%",
-              "visitante": "77.6%"
-            },
-            {
-              "label": "Mejor cuota H2H",
-              "local": "4.80",
-              "visitante": "1.25"
-            },
-            {
-              "label": "Casas comparadas",
-              "local": "21",
-              "visitante": "—"
-            }
-          ],
-          "jugadores": [],
-          "mejor_apuesta": {
-            "estado": "Recomendada",
-            "mercado": "Ganador del partido",
-            "seleccion": "Indianapolis Colts (Matchbook)",
-            "cuota": 4.8,
-            "prob_estimada": 0.2242,
-            "prob_implicita": 0.2083,
-            "prob_push": 0.0,
-            "ev": 0.0763,
-            "cuota_minima": 4.46,
-            "mercados_activos": 3,
-            "mercados_totales": 7,
-            "opciones_evaluadas": 6,
-            "motivo": "Con cuota 4.80 (prob. implícita 20.8%), el consenso sin margen estima 22.4% de acierto (+1.6 pp de ventaja → +7.6% EV). Supera al resto de mercados del partido; la siguiente opción fue Over/Under total de puntos (Más de 53.5 (Matchbook), cuota 1.95, EV -1.2%).",
-            "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828859946700023/"
-          },
-          "mercados": [
-            {
-              "nombre": "Ganador del partido",
-              "estado": "OK",
-              "nota": "Referencia sin margen: Pinnacle",
-              "opciones": [
-                {
-                  "seleccion": "Indianapolis Colts (Matchbook)",
-                  "prob_estimada": 0.2242,
-                  "prob_push": 0.0,
-                  "cuota": 4.8,
-                  "prob_implicita": 0.2083,
-                  "ev": 0.0763,
-                  "cuota_minima": 4.46,
-                  "etiqueta": "Recomendada",
-                  "casa": "Matchbook",
-                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828859946700023/"
-                },
-                {
-                  "seleccion": "Cincinnati Bengals (Matchbook)",
-                  "prob_estimada": 0.7758,
-                  "prob_push": 0.0,
-                  "cuota": 1.25,
-                  "prob_implicita": 0.8,
-                  "ev": -0.0303,
-                  "cuota_minima": 1.29,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Matchbook",
-                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828859946700023/"
-                }
-              ]
-            },
-            {
-              "nombre": "Hándicap",
-              "estado": "OK",
-              "nota": "Línea principal Indianapolis Colts +8.5 · Consenso sin margen (10 casas).",
-              "opciones": [
-                {
-                  "seleccion": "Indianapolis Colts +8.5 (Tipico)",
-                  "prob_estimada": 0.5022,
-                  "prob_push": 0.0,
-                  "cuota": 1.93,
-                  "prob_implicita": 0.5181,
-                  "ev": -0.0308,
-                  "cuota_minima": 1.99,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Tipico",
-                  "link": ""
-                },
-                {
-                  "seleccion": "Cincinnati Bengals -8.5 (LeoVegas (SE))",
-                  "prob_estimada": 0.4978,
-                  "prob_push": 0.0,
-                  "cuota": 1.93,
-                  "prob_implicita": 0.5181,
-                  "ev": -0.0392,
-                  "cuota_minima": 2.01,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "LeoVegas (SE)",
-                  "link": "https://www.leovegas.com/sv-se/betting#event/1030231057"
-                }
-              ]
-            },
-            {
-              "nombre": "Over/Under total de puntos",
-              "estado": "OK",
-              "nota": "Línea principal 53.5 · Referencia sin margen: Pinnacle.",
-              "opciones": [
-                {
-                  "seleccion": "Más de 53.5 (Matchbook)",
-                  "prob_estimada": 0.5065,
+                  "seleccion": "Más de 41.5 (Marathon Bet)",
+                  "prob_estimada": 0.5194,
                   "prob_push": 0.0,
                   "cuota": 1.95,
                   "prob_implicita": 0.5128,
-                  "ev": -0.0124,
-                  "cuota_minima": 1.97,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Matchbook",
-                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828859946700023/"
+                  "ev": 0.0128,
+                  "cuota_minima": 1.93,
+                  "etiqueta": "Recomendada",
+                  "casa": "Marathon Bet",
+                  "link": "https://www.marathonbet.com/en/betting/event/american-football/nfl/baltimore-ravens-vs-cleveland-browns"
                 },
                 {
-                  "seleccion": "Menos de 53.5 (Matchbook)",
-                  "prob_estimada": 0.4935,
+                  "seleccion": "Menos de 41.5 (Pinnacle)",
+                  "prob_estimada": 0.4806,
                   "prob_push": 0.0,
-                  "cuota": 2.0,
-                  "prob_implicita": 0.5,
-                  "ev": -0.0129,
-                  "cuota_minima": 2.03,
+                  "cuota": 2.01,
+                  "prob_implicita": 0.4975,
+                  "ev": -0.034,
+                  "cuota_minima": 2.08,
                   "etiqueta": "Sin ventaja",
-                  "casa": "Matchbook",
-                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828859946700023/"
+                  "casa": "Pinnacle",
+                  "link": "https://www.pinnacle.com/en/football/nfl/cleveland-browns-vs-baltimore-ravens/1642070130/"
                 }
               ]
             },
@@ -2383,27 +1252,27 @@
               "opciones": []
             }
           ],
-          "fuente_url": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828859946700023/"
+          "fuente_url": "https://www.marathonbet.com/en/betting/event/american-football/nfl/baltimore-ravens-vs-cleveland-browns"
         },
         {
-          "id": "cf5cefa5556bcd0156bd394171ef6c8e",
+          "id": "74cb0e112d069cdbda1671ae85531f43",
           "liga": "NFL",
           "destacada": true,
-          "local": "Minnesota Vikings",
-          "visitante": "Washington Commanders",
-          "fecha_utc": "2026-12-27T01:00:00Z",
+          "local": "Pittsburgh Steelers",
+          "visitante": "Carolina Panthers",
+          "fecha_utc": "2026-12-27T18:00:00Z",
           "fecha_madrid": "2026-12-27",
           "es_hoy": true,
           "estadisticas_resumen": [
             {
               "label": "Prob. justa (sin margen)",
-              "local": "74.8%",
-              "visitante": "25.2%"
+              "local": "40.9%",
+              "visitante": "59.1%"
             },
             {
               "label": "Mejor cuota H2H",
-              "local": "1.33",
-              "visitante": "3.90"
+              "local": "2.42",
+              "visitante": "1.69"
             },
             {
               "label": "Casas comparadas",
@@ -2426,90 +1295,90 @@
               "nota": "Referencia sin margen: Pinnacle",
               "opciones": [
                 {
-                  "seleccion": "Minnesota Vikings (Matchbook)",
-                  "prob_estimada": 0.7476,
+                  "seleccion": "Pittsburgh Steelers (Matchbook)",
+                  "prob_estimada": 0.409,
                   "prob_push": 0.0,
-                  "cuota": 1.33,
-                  "prob_implicita": 0.7519,
-                  "ev": -0.0058,
-                  "cuota_minima": 1.34,
+                  "cuota": 2.42,
+                  "prob_implicita": 0.4132,
+                  "ev": -0.0103,
+                  "cuota_minima": 2.45,
                   "etiqueta": "Sin ventaja",
                   "casa": "Matchbook",
-                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828866466000023/"
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828874118700023/"
                 },
                 {
-                  "seleccion": "Washington Commanders (Matchbook)",
-                  "prob_estimada": 0.2524,
+                  "seleccion": "Carolina Panthers (BetAnything)",
+                  "prob_estimada": 0.591,
                   "prob_push": 0.0,
-                  "cuota": 3.9,
-                  "prob_implicita": 0.2564,
-                  "ev": -0.0155,
-                  "cuota_minima": 3.96,
+                  "cuota": 1.69,
+                  "prob_implicita": 0.5917,
+                  "ev": -0.0012,
+                  "cuota_minima": 1.69,
                   "etiqueta": "Sin ventaja",
-                  "casa": "Matchbook",
-                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828866466000023/"
+                  "casa": "BetAnything",
+                  "link": ""
                 }
               ]
             },
             {
               "nombre": "Hándicap",
               "estado": "OK",
-              "nota": "Línea principal Minnesota Vikings -7.5 · Referencia sin margen: Pinnacle.",
+              "nota": "Línea principal Pittsburgh Steelers +3 · Referencia sin margen: Pinnacle. Línea entera: prob. condicional si no hay push.",
               "opciones": [
                 {
-                  "seleccion": "Minnesota Vikings -7.5 (Unibet (NL))",
-                  "prob_estimada": 0.4833,
+                  "seleccion": "Pittsburgh Steelers +3 (Matchbook)",
+                  "prob_estimada": 0.5193,
+                  "prob_push": 0.0,
+                  "cuota": 1.9,
+                  "prob_implicita": 0.5263,
+                  "ev": -0.0134,
+                  "cuota_minima": 1.93,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828874118700023/"
+                },
+                {
+                  "seleccion": "Carolina Panthers -3 (Matchbook)",
+                  "prob_estimada": 0.4807,
                   "prob_push": 0.0,
                   "cuota": 2.04,
                   "prob_implicita": 0.4902,
-                  "ev": -0.0141,
-                  "cuota_minima": 2.07,
+                  "ev": -0.0193,
+                  "cuota_minima": 2.08,
                   "etiqueta": "Sin ventaja",
-                  "casa": "Unibet (NL)",
-                  "link": ""
-                },
-                {
-                  "seleccion": "Washington Commanders +7.5 (Pinnacle)",
-                  "prob_estimada": 0.5167,
-                  "prob_push": 0.0,
-                  "cuota": 1.88,
-                  "prob_implicita": 0.5319,
-                  "ev": -0.0286,
-                  "cuota_minima": 1.94,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Pinnacle",
-                  "link": "https://www.pinnacle.com/en/football/nfl/washington-commanders-vs-minnesota-vikings/1642070131/"
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828874118700023/"
                 }
               ]
             },
             {
               "nombre": "Over/Under total de puntos",
               "estado": "OK",
-              "nota": "Línea principal 43 · Referencia sin margen: Pinnacle. Línea entera: prob. condicional si no hay push.",
+              "nota": "Línea principal 42.5 · Consenso sin margen (10 casas).",
               "opciones": [
                 {
-                  "seleccion": "Más de 43 (Matchbook)",
-                  "prob_estimada": 0.4961,
-                  "prob_push": 0.0,
-                  "cuota": 1.95,
-                  "prob_implicita": 0.5128,
-                  "ev": -0.0326,
-                  "cuota_minima": 2.02,
-                  "etiqueta": "Sin ventaja",
-                  "casa": "Matchbook",
-                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828866466000023/"
-                },
-                {
-                  "seleccion": "Menos de 43 (Matchbook)",
-                  "prob_estimada": 0.5039,
+                  "seleccion": "Más de 42.5 (Matchbook)",
+                  "prob_estimada": 0.5065,
                   "prob_push": 0.0,
                   "cuota": 1.94,
                   "prob_implicita": 0.5155,
-                  "ev": -0.0225,
-                  "cuota_minima": 1.98,
+                  "ev": -0.0174,
+                  "cuota_minima": 1.97,
                   "etiqueta": "Sin ventaja",
                   "casa": "Matchbook",
-                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828866466000023/"
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828874118700023/"
+                },
+                {
+                  "seleccion": "Menos de 42.5 (Matchbook)",
+                  "prob_estimada": 0.4935,
+                  "prob_push": 0.0,
+                  "cuota": 1.98,
+                  "prob_implicita": 0.5051,
+                  "ev": -0.0229,
+                  "cuota_minima": 2.03,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828874118700023/"
                 }
               ]
             },
@@ -2539,6 +1408,790 @@
             }
           ],
           "fuente_url": ""
+        },
+        {
+          "id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+          "liga": "NFL",
+          "destacada": true,
+          "local": "Miami Dolphins",
+          "visitante": "Los Angeles Chargers",
+          "fecha_utc": "2026-12-27T18:00:00Z",
+          "fecha_madrid": "2026-12-27",
+          "es_hoy": true,
+          "estadisticas_resumen": [
+            {
+              "label": "Prob. justa (sin margen)",
+              "local": "33.2%",
+              "visitante": "66.8%"
+            },
+            {
+              "label": "Mejor cuota H2H",
+              "local": "3.00",
+              "visitante": "1.48"
+            },
+            {
+              "label": "Casas comparadas",
+              "local": "21",
+              "visitante": "—"
+            }
+          ],
+          "jugadores": [],
+          "mejor_apuesta": {
+            "estado": "No apostar",
+            "mercados_activos": 3,
+            "mercados_totales": 7,
+            "opciones_evaluadas": 6,
+            "motivo": "No apostar: evaluadas 6 opciones en 3 mercados y ninguna alcanza +1.0% EV."
+          },
+          "mercados": [
+            {
+              "nombre": "Ganador del partido",
+              "estado": "OK",
+              "nota": "Referencia sin margen: Pinnacle",
+              "opciones": [
+                {
+                  "seleccion": "Miami Dolphins (Matchbook)",
+                  "prob_estimada": 0.3318,
+                  "prob_push": 0.0,
+                  "cuota": 3.0,
+                  "prob_implicita": 0.3333,
+                  "ev": -0.0046,
+                  "cuota_minima": 3.01,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828887187800023/"
+                },
+                {
+                  "seleccion": "Los Angeles Chargers (Matchbook)",
+                  "prob_estimada": 0.6682,
+                  "prob_push": 0.0,
+                  "cuota": 1.48,
+                  "prob_implicita": 0.6757,
+                  "ev": -0.0111,
+                  "cuota_minima": 1.5,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828887187800023/"
+                }
+              ]
+            },
+            {
+              "nombre": "Hándicap",
+              "estado": "OK",
+              "nota": "Línea principal Miami Dolphins +4.5 · Consenso sin margen (8 casas).",
+              "opciones": [
+                {
+                  "seleccion": "Miami Dolphins +4.5 (888sport)",
+                  "prob_estimada": 0.5047,
+                  "prob_push": 0.0,
+                  "cuota": 1.91,
+                  "prob_implicita": 0.5236,
+                  "ev": -0.036,
+                  "cuota_minima": 1.98,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "888sport",
+                  "link": "https://www.888sport.com/american-football/united-states/nfl/los-angeles-chargers-miami-dolphins-e-7627901/"
+                },
+                {
+                  "seleccion": "Los Angeles Chargers -4.5 (1xBet)",
+                  "prob_estimada": 0.4953,
+                  "prob_push": 0.0,
+                  "cuota": 1.94,
+                  "prob_implicita": 0.5155,
+                  "ev": -0.0391,
+                  "cuota_minima": 2.02,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "1xBet",
+                  "link": "https://1xbet.com/en/line/football/68315-usa-nfl/400583709-miami-dolphins-los-angeles-chargers"
+                }
+              ]
+            },
+            {
+              "nombre": "Over/Under total de puntos",
+              "estado": "OK",
+              "nota": "Línea principal 41.5 · Referencia sin margen: Pinnacle.",
+              "opciones": [
+                {
+                  "seleccion": "Más de 41.5 (Matchbook)",
+                  "prob_estimada": 0.5155,
+                  "prob_push": 0.0,
+                  "cuota": 1.95,
+                  "prob_implicita": 0.5128,
+                  "ev": 0.0052,
+                  "cuota_minima": 1.94,
+                  "etiqueta": "Valor bajo",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828887187800023/"
+                },
+                {
+                  "seleccion": "Menos de 41.5 (Pinnacle)",
+                  "prob_estimada": 0.4845,
+                  "prob_push": 0.0,
+                  "cuota": 2.0,
+                  "prob_implicita": 0.5,
+                  "ev": -0.0309,
+                  "cuota_minima": 2.06,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Pinnacle",
+                  "link": "https://www.pinnacle.com/en/football/nfl/los-angeles-chargers-vs-miami-dolphins/1642065200/"
+                }
+              ]
+            },
+            {
+              "nombre": "Anotador de touchdown",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de pase",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de recepción",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de rushing",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            }
+          ],
+          "fuente_url": ""
+        },
+        {
+          "id": "669a7b568c2a64f9a136dadb0eda1da8",
+          "liga": "NFL",
+          "destacada": true,
+          "local": "New York Jets",
+          "visitante": "New England Patriots",
+          "fecha_utc": "2026-12-27T18:00:00Z",
+          "fecha_madrid": "2026-12-27",
+          "es_hoy": true,
+          "estadisticas_resumen": [
+            {
+              "label": "Prob. justa (sin margen)",
+              "local": "56.8%",
+              "visitante": "43.2%"
+            },
+            {
+              "label": "Mejor cuota H2H",
+              "local": "1.75",
+              "visitante": "2.28"
+            },
+            {
+              "label": "Casas comparadas",
+              "local": "21",
+              "visitante": "—"
+            }
+          ],
+          "jugadores": [],
+          "mejor_apuesta": {
+            "estado": "No apostar",
+            "mercados_activos": 3,
+            "mercados_totales": 7,
+            "opciones_evaluadas": 6,
+            "motivo": "No apostar: evaluadas 6 opciones en 3 mercados y ninguna alcanza +1.0% EV."
+          },
+          "mercados": [
+            {
+              "nombre": "Ganador del partido",
+              "estado": "OK",
+              "nota": "Referencia sin margen: Pinnacle",
+              "opciones": [
+                {
+                  "seleccion": "New York Jets (Matchbook)",
+                  "prob_estimada": 0.5682,
+                  "prob_push": 0.0,
+                  "cuota": 1.75,
+                  "prob_implicita": 0.5714,
+                  "ev": -0.0057,
+                  "cuota_minima": 1.76,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828910898800023/"
+                },
+                {
+                  "seleccion": "New England Patriots (Matchbook)",
+                  "prob_estimada": 0.4318,
+                  "prob_push": 0.0,
+                  "cuota": 2.28,
+                  "prob_implicita": 0.4386,
+                  "ev": -0.0155,
+                  "cuota_minima": 2.32,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828910898800023/"
+                }
+              ]
+            },
+            {
+              "nombre": "Hándicap",
+              "estado": "OK",
+              "nota": "Línea principal New York Jets -2.5 · Referencia sin margen: Pinnacle.",
+              "opciones": [
+                {
+                  "seleccion": "New York Jets -2.5 (Unibet (NL))",
+                  "prob_estimada": 0.5167,
+                  "prob_push": 0.0,
+                  "cuota": 1.92,
+                  "prob_implicita": 0.5208,
+                  "ev": -0.0079,
+                  "cuota_minima": 1.94,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Unibet (NL)",
+                  "link": ""
+                },
+                {
+                  "seleccion": "New England Patriots +2.5 (Matchbook)",
+                  "prob_estimada": 0.4833,
+                  "prob_push": 0.0,
+                  "cuota": 2.06,
+                  "prob_implicita": 0.4854,
+                  "ev": -0.0044,
+                  "cuota_minima": 2.07,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828910898800023/"
+                }
+              ]
+            },
+            {
+              "nombre": "Over/Under total de puntos",
+              "estado": "OK",
+              "nota": "Línea principal 41 · Referencia sin margen: Pinnacle. Línea entera: prob. condicional si no hay push.",
+              "opciones": [
+                {
+                  "seleccion": "Más de 41 (Coolbet)",
+                  "prob_estimada": 0.5155,
+                  "prob_push": 0.0,
+                  "cuota": 1.93,
+                  "prob_implicita": 0.5181,
+                  "ev": -0.0052,
+                  "cuota_minima": 1.94,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Coolbet",
+                  "link": "https://www.coolbet.com/en/sports/match/5832594"
+                },
+                {
+                  "seleccion": "Menos de 41 (Pinnacle)",
+                  "prob_estimada": 0.4845,
+                  "prob_push": 0.0,
+                  "cuota": 2.0,
+                  "prob_implicita": 0.5,
+                  "ev": -0.0309,
+                  "cuota_minima": 2.06,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Pinnacle",
+                  "link": "https://www.pinnacle.com/en/football/nfl/new-england-patriots-vs-new-york-jets/1642065199/"
+                }
+              ]
+            },
+            {
+              "nombre": "Anotador de touchdown",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de pase",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de recepción",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de rushing",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            }
+          ],
+          "fuente_url": ""
+        },
+        {
+          "id": "29425f5c68826d615277cf9be2b82e00",
+          "liga": "NFL",
+          "destacada": true,
+          "local": "Las Vegas Raiders",
+          "visitante": "Tennessee Titans",
+          "fecha_utc": "2026-12-27T21:05:00Z",
+          "fecha_madrid": "2026-12-27",
+          "es_hoy": true,
+          "estadisticas_resumen": [
+            {
+              "label": "Prob. justa (sin margen)",
+              "local": "59.2%",
+              "visitante": "40.8%"
+            },
+            {
+              "label": "Mejor cuota H2H",
+              "local": "1.67",
+              "visitante": "2.46"
+            },
+            {
+              "label": "Casas comparadas",
+              "local": "21",
+              "visitante": "—"
+            }
+          ],
+          "jugadores": [],
+          "mejor_apuesta": {
+            "estado": "No apostar",
+            "mercados_activos": 3,
+            "mercados_totales": 7,
+            "opciones_evaluadas": 6,
+            "motivo": "No apostar: evaluadas 6 opciones en 3 mercados y ninguna alcanza +1.0% EV."
+          },
+          "mercados": [
+            {
+              "nombre": "Ganador del partido",
+              "estado": "OK",
+              "nota": "Referencia sin margen: Pinnacle",
+              "opciones": [
+                {
+                  "seleccion": "Las Vegas Raiders (Matchbook)",
+                  "prob_estimada": 0.592,
+                  "prob_push": 0.0,
+                  "cuota": 1.67,
+                  "prob_implicita": 0.5988,
+                  "ev": -0.0113,
+                  "cuota_minima": 1.69,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828959468100023/"
+                },
+                {
+                  "seleccion": "Tennessee Titans (Matchbook)",
+                  "prob_estimada": 0.408,
+                  "prob_push": 0.0,
+                  "cuota": 2.46,
+                  "prob_implicita": 0.4065,
+                  "ev": 0.0036,
+                  "cuota_minima": 2.45,
+                  "etiqueta": "Valor bajo",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828959468100023/"
+                }
+              ]
+            },
+            {
+              "nombre": "Hándicap",
+              "estado": "OK",
+              "nota": "Línea principal Las Vegas Raiders -2.5 · Referencia sin margen: Pinnacle.",
+              "opciones": [
+                {
+                  "seleccion": "Las Vegas Raiders -2.5 (Coolbet)",
+                  "prob_estimada": 0.5396,
+                  "prob_push": 0.0,
+                  "cuota": 1.84,
+                  "prob_implicita": 0.5435,
+                  "ev": -0.0071,
+                  "cuota_minima": 1.85,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Coolbet",
+                  "link": "https://www.coolbet.com/en/sports/match/5603592"
+                },
+                {
+                  "seleccion": "Tennessee Titans +2.5 (Pinnacle)",
+                  "prob_estimada": 0.4604,
+                  "prob_push": 0.0,
+                  "cuota": 2.11,
+                  "prob_implicita": 0.4739,
+                  "ev": -0.0286,
+                  "cuota_minima": 2.17,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Pinnacle",
+                  "link": "https://www.pinnacle.com/en/football/nfl/tennessee-titans-vs-las-vegas-raiders/1642100863/"
+                }
+              ]
+            },
+            {
+              "nombre": "Over/Under total de puntos",
+              "estado": "OK",
+              "nota": "Línea principal 51.5 · Referencia sin margen: Pinnacle.",
+              "opciones": [
+                {
+                  "seleccion": "Más de 51.5 (Matchbook)",
+                  "prob_estimada": 0.4935,
+                  "prob_push": 0.0,
+                  "cuota": 1.98,
+                  "prob_implicita": 0.5051,
+                  "ev": -0.0228,
+                  "cuota_minima": 2.03,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828959468100023/"
+                },
+                {
+                  "seleccion": "Menos de 51.5 (Matchbook)",
+                  "prob_estimada": 0.5065,
+                  "prob_push": 0.0,
+                  "cuota": 1.97,
+                  "prob_implicita": 0.5076,
+                  "ev": -0.0023,
+                  "cuota_minima": 1.97,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828959468100023/"
+                }
+              ]
+            },
+            {
+              "nombre": "Anotador de touchdown",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de pase",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de recepción",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de rushing",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            }
+          ],
+          "fuente_url": ""
+        },
+        {
+          "id": "fc7cce3ae7c73cc7151357829e11b6d5",
+          "liga": "NFL",
+          "destacada": true,
+          "local": "Kansas City Chiefs",
+          "visitante": "San Francisco 49ers",
+          "fecha_utc": "2026-12-27T21:25:00Z",
+          "fecha_madrid": "2026-12-27",
+          "es_hoy": true,
+          "estadisticas_resumen": [
+            {
+              "label": "Prob. justa (sin margen)",
+              "local": "41.2%",
+              "visitante": "58.8%"
+            },
+            {
+              "label": "Mejor cuota H2H",
+              "local": "2.40",
+              "visitante": "1.70"
+            },
+            {
+              "label": "Casas comparadas",
+              "local": "21",
+              "visitante": "—"
+            }
+          ],
+          "jugadores": [],
+          "mejor_apuesta": {
+            "estado": "No apostar",
+            "mercados_activos": 3,
+            "mercados_totales": 7,
+            "opciones_evaluadas": 6,
+            "motivo": "No apostar: evaluadas 6 opciones en 3 mercados y ninguna alcanza +1.0% EV."
+          },
+          "mercados": [
+            {
+              "nombre": "Ganador del partido",
+              "estado": "OK",
+              "nota": "Referencia sin margen: Pinnacle",
+              "opciones": [
+                {
+                  "seleccion": "Kansas City Chiefs (Betfair)",
+                  "prob_estimada": 0.4125,
+                  "prob_push": 0.0,
+                  "cuota": 2.4,
+                  "prob_implicita": 0.4167,
+                  "ev": -0.01,
+                  "cuota_minima": 2.42,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Betfair",
+                  "link": ""
+                },
+                {
+                  "seleccion": "San Francisco 49ers (Betfair)",
+                  "prob_estimada": 0.5875,
+                  "prob_push": 0.0,
+                  "cuota": 1.7,
+                  "prob_implicita": 0.5882,
+                  "ev": -0.0012,
+                  "cuota_minima": 1.7,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Betfair",
+                  "link": ""
+                }
+              ]
+            },
+            {
+              "nombre": "Hándicap",
+              "estado": "OK",
+              "nota": "Línea principal Kansas City Chiefs +2.5 · Consenso sin margen (14 casas).",
+              "opciones": [
+                {
+                  "seleccion": "Kansas City Chiefs +2.5 (Matchbook)",
+                  "prob_estimada": 0.4827,
+                  "prob_push": 0.0,
+                  "cuota": 2.06,
+                  "prob_implicita": 0.4854,
+                  "ev": -0.0055,
+                  "cuota_minima": 2.07,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828979304500023/"
+                },
+                {
+                  "seleccion": "San Francisco 49ers -2.5 (Matchbook)",
+                  "prob_estimada": 0.5173,
+                  "prob_push": 0.0,
+                  "cuota": 1.9,
+                  "prob_implicita": 0.5263,
+                  "ev": -0.0172,
+                  "cuota_minima": 1.93,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828979304500023/"
+                }
+              ]
+            },
+            {
+              "nombre": "Over/Under total de puntos",
+              "estado": "OK",
+              "nota": "Línea principal 47 · Referencia sin margen: Pinnacle. Línea entera: prob. condicional si no hay push.",
+              "opciones": [
+                {
+                  "seleccion": "Más de 47 (Matchbook)",
+                  "prob_estimada": 0.4987,
+                  "prob_push": 0.0,
+                  "cuota": 1.94,
+                  "prob_implicita": 0.5155,
+                  "ev": -0.0325,
+                  "cuota_minima": 2.01,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828979304500023/"
+                },
+                {
+                  "seleccion": "Menos de 47 (Matchbook)",
+                  "prob_estimada": 0.5013,
+                  "prob_push": 0.0,
+                  "cuota": 1.93,
+                  "prob_implicita": 0.5181,
+                  "ev": -0.0325,
+                  "cuota_minima": 1.99,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828979304500023/"
+                }
+              ]
+            },
+            {
+              "nombre": "Anotador de touchdown",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de pase",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de recepción",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de rushing",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            }
+          ],
+          "fuente_url": ""
+        },
+        {
+          "id": "b1c4ec04c3398a9efa25492000858384",
+          "liga": "NFL",
+          "destacada": true,
+          "local": "Dallas Cowboys",
+          "visitante": "Jacksonville Jaguars",
+          "fecha_utc": "2026-12-28T01:20:00Z",
+          "fecha_madrid": "2026-12-28",
+          "es_hoy": true,
+          "estadisticas_resumen": [
+            {
+              "label": "Prob. justa (sin margen)",
+              "local": "37.0%",
+              "visitante": "63.0%"
+            },
+            {
+              "label": "Mejor cuota H2H",
+              "local": "2.74",
+              "visitante": "1.57"
+            },
+            {
+              "label": "Casas comparadas",
+              "local": "20",
+              "visitante": "—"
+            }
+          ],
+          "jugadores": [],
+          "mejor_apuesta": {
+            "estado": "Recomendada",
+            "mercado": "Ganador del partido",
+            "seleccion": "Dallas Cowboys (Matchbook)",
+            "cuota": 2.74,
+            "prob_estimada": 0.3696,
+            "prob_implicita": 0.365,
+            "prob_push": 0.0,
+            "ev": 0.0127,
+            "cuota_minima": 2.71,
+            "mercados_activos": 3,
+            "mercados_totales": 7,
+            "opciones_evaluadas": 6,
+            "motivo": "Con cuota 2.74 (prob. implícita 36.5%), el consenso sin margen estima 37.0% de acierto (+0.5 pp de ventaja → +1.3% EV). Supera al resto de mercados del partido; la siguiente opción fue Hándicap (Jacksonville Jaguars -3.5 (Matchbook), cuota 2.06, EV +0.5%).",
+            "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828997856900023/"
+          },
+          "mercados": [
+            {
+              "nombre": "Ganador del partido",
+              "estado": "OK",
+              "nota": "Consenso sin margen (20 casas)",
+              "opciones": [
+                {
+                  "seleccion": "Dallas Cowboys (Matchbook)",
+                  "prob_estimada": 0.3696,
+                  "prob_push": 0.0,
+                  "cuota": 2.74,
+                  "prob_implicita": 0.365,
+                  "ev": 0.0127,
+                  "cuota_minima": 2.71,
+                  "etiqueta": "Recomendada",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828997856900023/"
+                },
+                {
+                  "seleccion": "Jacksonville Jaguars (Matchbook)",
+                  "prob_estimada": 0.6304,
+                  "prob_push": 0.0,
+                  "cuota": 1.57,
+                  "prob_implicita": 0.6369,
+                  "ev": -0.0103,
+                  "cuota_minima": 1.59,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828997856900023/"
+                }
+              ]
+            },
+            {
+              "nombre": "Hándicap",
+              "estado": "OK",
+              "nota": "Línea principal Dallas Cowboys +3.5 · Consenso sin margen (13 casas).",
+              "opciones": [
+                {
+                  "seleccion": "Dallas Cowboys +3.5 (Marathon Bet)",
+                  "prob_estimada": 0.512,
+                  "prob_push": 0.0,
+                  "cuota": 1.94,
+                  "prob_implicita": 0.5155,
+                  "ev": -0.0067,
+                  "cuota_minima": 1.95,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Marathon Bet",
+                  "link": "https://www.marathonbet.com/en/betting/event/american-football/nfl/dallas-cowboys-vs-jacksonville-jaguars"
+                },
+                {
+                  "seleccion": "Jacksonville Jaguars -3.5 (Matchbook)",
+                  "prob_estimada": 0.488,
+                  "prob_push": 0.0,
+                  "cuota": 2.06,
+                  "prob_implicita": 0.4854,
+                  "ev": 0.0053,
+                  "cuota_minima": 2.05,
+                  "etiqueta": "Valor bajo",
+                  "casa": "Matchbook",
+                  "link": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828997856900023/"
+                }
+              ]
+            },
+            {
+              "nombre": "Over/Under total de puntos",
+              "estado": "OK",
+              "nota": "Línea principal 54.5 · Consenso sin margen (9 casas).",
+              "opciones": [
+                {
+                  "seleccion": "Más de 54.5 (888sport)",
+                  "prob_estimada": 0.5053,
+                  "prob_push": 0.0,
+                  "cuota": 1.91,
+                  "prob_implicita": 0.5236,
+                  "ev": -0.0349,
+                  "cuota_minima": 1.98,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "888sport",
+                  "link": "https://www.888sport.com/american-football/united-states/nfl/jacksonville-jaguars-dallas-cowboys-e-7627895/"
+                },
+                {
+                  "seleccion": "Menos de 54.5 (Everygame)",
+                  "prob_estimada": 0.4947,
+                  "prob_push": 0.0,
+                  "cuota": 1.95,
+                  "prob_implicita": 0.5128,
+                  "ev": -0.0353,
+                  "cuota_minima": 2.02,
+                  "etiqueta": "Sin ventaja",
+                  "casa": "Everygame",
+                  "link": "https://sports.everygame.eu/en/Bets/American-Football/NFL-Lines/Jacksonville-Jaguars-at-Dallas-Cowboys/2933169"
+                }
+              ]
+            },
+            {
+              "nombre": "Anotador de touchdown",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de pase",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de recepción",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            },
+            {
+              "nombre": "Yardas de rushing",
+              "estado": "Sin datos",
+              "nota": "Requiere props de jugadores por evento y API de stats.",
+              "opciones": []
+            }
+          ],
+          "fuente_url": "https://www.matchbook.com/events/american-football/united-states-of-america/nfl/33828997856900023/"
         }
       ]
     },
